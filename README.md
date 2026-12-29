@@ -1,10 +1,28 @@
+<div align="center">
+
 # Mzansi Threads 🧵
 
-> **Good clothes. Tiny prices.** A South African online clothing shop where nothing costs more than **R5**.
+**Good clothes. Tiny prices.** A South African online clothing shop where nothing costs more than **R5**.
 
 A full e-commerce web app built as a portfolio project with **Angular** and **Firebase**.
 
-🌐 **Live site:** https://mzansi-thread.web.app
+[![Live demo](https://img.shields.io/badge/▶_Live_demo-mzansi--thread.web.app-B4532E?style=for-the-badge)](https://mzansi-thread.web.app)
+
+![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat&logo=angular&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat&logo=sass&logoColor=white)
+![PWA](https://img.shields.io/badge/Installable_app-5A0FC8?style=flat&logo=pwa&logoColor=white)
+
+</div>
+
+## 👀 Try the demo
+
+1. Open **[mzansi-thread.web.app](https://mzansi-thread.web.app)** on your phone or computer.
+2. Browse **Women**, **Men** or **Shoes**, or search for something like *"men shoes"* or *"dresses"*.
+3. Open a product to see it from the **front, back and side**, pick a size and add it to your bag.
+4. Create an account (any email works) and check out. It's a **demo checkout**: no money is taken.
+5. Watch your order on the **live order tracker**.
 
 ---
 
@@ -26,8 +44,9 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 **For the shop owner (admin)**
 - Dashboard with revenue, order count and orders waiting to be packed
 - Live orders table: change an order's status, filter by status
-- Product manager: add, edit or delete products, with live preview of the drawing and colours
-- One click loads the 24-piece sample collection
+- Product manager: add, edit or delete products, with photos from several angles and a live preview
+- One click loads the sample collection
+- The shop owner signs up as admin with a secret admin code (checked by Firestore rules, never visible on the site)
 
 ## 🛠️ Tech stack
 
@@ -43,15 +62,16 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 ## 🔒 Security rules in short
 
 - Anyone can browse products. Only admins can add or change them, and a product's price must be between R0.01 and **R5.00**.
-- Every new account is a customer. Nobody can make themselves an admin.
+- New accounts are customers. Becoming an admin needs the secret admin code, which the website can never read.
 - Customers can only read and create **their own** orders, and an order's total must equal its subtotal plus delivery.
 - Only admins can move an order along. Customers can only cancel their own order while it is still "placed".
 
-## 🎨 No photos needed
+## 📸 Real photos, several angles
 
-Every garment is an SVG drawing (`src/app/shared/garment.ts`): tees, hoodies, jackets, dresses, trousers, shorts,
-skirts, caps, beanies, sneakers, socks and totes. Each is coloured from the product data, so new colours need no new images.
-This also keeps the shop on Firebase's free plan, which has no file storage.
+All 44 pieces use real photographs from [Pexels](https://www.pexels.com) (free to use, credited on the site's Help page),
+chosen so each piece can be seen from the front, back and side where available. Every set was checked for camera
+details (so no AI images) and for brand logos. Photos are resized for the web and served from Firebase Hosting,
+which keeps the shop on Firebase's free plan.
 
 ## 🚀 Run it yourself
 
@@ -72,7 +92,7 @@ npm run build
 firebase deploy --only hosting,firestore,auth
 ```
 
-**Make someone an admin:** in the Firebase console, open Firestore → `users` → their document, and set `role` to `admin`.
+**Admin code:** stored in Firestore at `config/staff` (`adminCode`). Change it in the Firebase console.
 
 ---
 
