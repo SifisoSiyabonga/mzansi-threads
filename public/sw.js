@@ -1,8 +1,8 @@
-// Offline helper for the Siya Threads app.
+// Offline helper for the Mzansi Threads app.
 // Pages: try the network first so people always get the latest version; fall back to the saved app, then offline.html.
 // Firebase (login and tasks) is on other addresses and is never cached here: Firestore keeps its own offline copy.
 
-const CACHE = 'siya-threads-v1'; // change this whenever files in public/ change, so devices fetch fresh copies
+const CACHE = 'mzansi-threads-v1'; // change this whenever files in public/ change, so devices fetch fresh copies
 const PRECACHE = [
   '/',
   '/offline.html',

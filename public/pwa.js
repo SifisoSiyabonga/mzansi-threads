@@ -1,4 +1,4 @@
-// Registers the offline helper so Siya Threads can be installed as an app,
+// Registers the offline helper so Mzansi Threads can be installed as an app,
 // and shows an "Install" bar so people don't have to hunt for it in the browser menu.
 // Works on Android, iPhone/iPad, Windows, Mac and Linux:
 //  - Chrome, Edge, Samsung Internet, Opera: one tap/click installs it.
@@ -34,7 +34,7 @@ if ('serviceWorker' in navigator) {
     bar.style.cssText = 'position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:100001;' +
       'background:#B4532E;color:#fff;padding:10px 16px;border-radius:10px;font:600 14px system-ui,sans-serif;' +
       'box-shadow:0 6px 20px rgba(0,0,0,.2);cursor:pointer;max-width:90%;text-align:center;';
-    bar.textContent = 'A new version of Siya Threads is ready. Tap here to update.';
+    bar.textContent = 'A new version of Mzansi Threads is ready. Tap here to update.';
     bar.addEventListener('click', () => { reloading = true; window.location.reload(); });
     document.body.appendChild(bar);
   });
@@ -168,7 +168,7 @@ if ('serviceWorker' in navigator) {
     }
     return [
       'Click the install icon at the right end of the address bar, or open the browser\'s <b>&#8942;</b> menu.',
-      'Choose <b>Install Siya Threads</b> (in Chrome: <b>Cast, save and share</b> &rarr; <b>Install page as app</b>).',
+      'Choose <b>Install Mzansi Threads</b> (in Chrome: <b>Cast, save and share</b> &rarr; <b>Install page as app</b>).',
       'Click <b>Install</b>.',
     ];
   }
@@ -179,9 +179,9 @@ if ('serviceWorker' in navigator) {
     const guide = document.createElement('div');
     guide.id = 'install-guide';
     guide.innerHTML =
-      '<div class="ig-card" role="dialog" aria-modal="true" aria-label="How to install Siya Threads">' +
+      '<div class="ig-card" role="dialog" aria-modal="true" aria-label="How to install Mzansi Threads">' +
       '<img src="/icons/icon-192.png" alt="">' +
-      '<h2>Install Siya Threads</h2>' +
+      '<h2>Install Mzansi Threads</h2>' +
       '<ol>' + guideSteps().map((s) => '<li>' + s + '</li>').join('') + '</ol>' +
       '<p>The green tick icon will appear on your ' + where + '.</p>' +
       '<button type="button" class="ig-ok">Got it</button>' +
@@ -199,12 +199,12 @@ if ('serviceWorker' in navigator) {
     bar = document.createElement('div');
     bar.id = 'install-bar';
     bar.setAttribute('role', 'dialog');
-    bar.setAttribute('aria-label', 'Install the Siya Threads app');
+    bar.setAttribute('aria-label', 'Install the Mzansi Threads app');
     bar.innerHTML =
       '<img src="/icons/icon-192.png" alt="">' +
-      '<div class="ib-text"><span class="ib-title">Install Siya Threads</span>' +
+      '<div class="ib-text"><span class="ib-title">Install Mzansi Threads</span>' +
       (onPhone ? 'Get the app on your home screen. It\'s free and quick.'
-               : 'Use Siya Threads as an app on your computer. It\'s free.') + '</div>' +
+               : 'Use Mzansi Threads as an app on your computer. It\'s free.') + '</div>' +
       '<button type="button" class="ib-install">Install</button>' +
       '<button type="button" class="ib-close" aria-label="Close">&times;</button>';
 

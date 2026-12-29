@@ -1,6 +1,6 @@
 // Firebase settings for this website. These are meant to be public (every Firebase website
 // has them); what protects the data is firestore.rules.
-// (The Firebase project's internal ID differs from the site name; the site lives at siya-threads.web.app.)
+// (The Firebase project's internal ID differs from the site name; the site lives at mzansi-thread.web.app.)
 export const firebaseConfig = {
   apiKey: 'AIzaSyAD8jtTKfJE8_u-YMNimgC-d2fo-xpxWeY',
   authDomain: 'sibanyoni-rentals-app.firebaseapp.com',

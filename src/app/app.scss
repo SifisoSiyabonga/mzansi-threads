@@ -66,6 +66,7 @@
 
 .menu-btn {
   display: none;
+  flex-shrink: 0;
 }
 
 .logo {
@@ -243,6 +244,11 @@
 
   .logo-mark {
     display: none;
+  }
+
+  .logo-word {
+    font-size: 20px;
+    white-space: nowrap;
   }
 
   .admin-pill {

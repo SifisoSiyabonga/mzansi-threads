@@ -138,7 +138,7 @@ export class Account {
   protected isOwner = false;
   protected adminCode = '';
 
-  protected readonly title = computed(() => ({ login: 'Welcome back', register: 'Join Siya Threads', reset: 'Reset your password' })[this.mode()]);
+  protected readonly title = computed(() => ({ login: 'Welcome back', register: 'Join Mzansi Threads', reset: 'Reset your password' })[this.mode()]);
   protected readonly subtitle = computed(() => ({
     login: 'Sign in to check out and track your orders.',
     register: 'Create an account to check out and keep track of your orders.',
@@ -170,7 +170,7 @@ export class Account {
       }
       if (this.mode() === 'register') {
         await this.auth.register(this.name, this.email, this.password, this.isOwner ? this.adminCode : '');
-        this.toast.show(`Welcome to Siya Threads, ${this.name.split(' ')[0]}!`);
+        this.toast.show(`Welcome to Mzansi Threads, ${this.name.split(' ')[0]}!`);
       } else {
         await this.auth.login(this.email, this.password);
         this.toast.show(`Welcome back${this.auth.firstName() ? ', ' + this.auth.firstName() : ''}!`);

@@ -260,7 +260,7 @@ export class ProductPage {
     const title = inject(Title);
     effect(() => {
       const p = this.product();
-      if (p) title.setTitle(`${p.name} · Siya Threads`);
+      if (p) title.setTitle(`${p.name} · Mzansi Threads`);
     });
     // Open on the colour that was clicked in the shop, and start fresh when moving to another product.
     effect(() => {

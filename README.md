@@ -1,10 +1,10 @@
-# Siya Threads 🧵
+# Mzansi Threads 🧵
 
 > **Good clothes. Tiny prices.** A South African online clothing shop where nothing costs more than **R5**.
 
 A full e-commerce web app built as a portfolio project with **Angular** and **Firebase**.
 
-🌐 **Live site:** https://siya-threads.web.app
+🌐 **Live site:** https://mzansi-thread.web.app
 
 ---
 

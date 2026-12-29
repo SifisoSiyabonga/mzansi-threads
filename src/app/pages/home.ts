@@ -115,7 +115,7 @@ import { Icon, RandPipe } from '../shared/ui';
     <section class="promise">
       <div class="container promise-grid">
         <div class="promise-big">
-          <span class="eyebrow light">The Siya promise</span>
+          <span class="eyebrow light">The Mzansi promise</span>
           <h2>Nothing in this shop<br />costs more than <em>R5.</em></h2>
           <p>Not the jackets. Not the sneakers. Not even the hoodies. It's a portfolio project, so prices are
             playful, but everything else is real: live stock, accounts, a bag that remembers you, and orders you can track.</p>

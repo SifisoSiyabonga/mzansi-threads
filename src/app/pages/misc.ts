@@ -51,7 +51,7 @@ export class Wishlist {
 
       <article id="about">
         <h2>About this project</h2>
-        <p>Siya Threads is a portfolio project by <strong>Sifiso Siyabonga</strong>, a Computer Systems Engineering student in Pretoria.
+        <p>Mzansi Threads is a portfolio project by <strong>Sifiso Siyabonga</strong>, a Computer Systems Engineering student in Pretoria.
           It is a complete online shop built with <strong>Angular</strong> (standalone components and signals) and <strong>Firebase</strong>
           (Authentication, Cloud Firestore with security rules, and Hosting).</p>
         <ul>

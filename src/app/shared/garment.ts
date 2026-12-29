@@ -163,7 +163,7 @@ function isLight(hex: string): boolean {
             <path [attr.fill]="'url(#' + id + 'light)'" stroke="none" d="M42 92 L158 92 L166 216 L34 216 Z" />
             <path fill="none" [attr.stroke]="stitch()" stroke-dasharray="3 3" d="M46 102 L154 102" />
             <path class="art" [attr.fill]="dark()" d="M70 92 L78 92 L78 118 L70 118 Z M122 92 L130 92 L130 118 L122 118 Z" />
-            <text x="100" y="168" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" [attr.fill]="stitch()" stroke="none">siya</text>
+            <text x="100" y="168" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="22" [attr.fill]="stitch()" stroke="none">mzansi</text>
           }
         }
       </g>

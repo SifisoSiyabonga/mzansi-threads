@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Security rules for Siya Threads. Every read and write from the website is checked here.
+// Security rules for Mzansi Threads. Every read and write from the website is checked here.
 //
 //   products/{id}  the shop: anyone can look, only admins can change. Nothing costs more than R5.
 //   users/{uid}    one profile per account. Everyone starts as a customer.
