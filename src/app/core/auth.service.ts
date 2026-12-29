@@ -28,6 +28,8 @@ export function friendlyAuthError(err: unknown): string {
       return 'Please use a password of at least 6 characters.';
     case 'auth/too-many-requests':
       return 'Too many attempts. Please wait a few minutes and try again.';
+    case 'siya/wrong-admin-code':
+      return 'That admin code is not right. Leave the box unticked to create a normal account.';
     case 'auth/network-request-failed':
       return 'No connection. Check your internet and try again.';
     default:
@@ -74,12 +76,28 @@ export class AuthService {
     }
   }
 
-  async register(name: string, email: string, password: string): Promise<void> {
+  /**
+   * Creates an account. Customers need nothing extra. The shop owner ticks "admin" and types the
+   * secret admin code; firestore.rules compare it with the code saved in config/staff, which
+   * nobody can read from the website. A wrong code removes the half-made account again.
+   */
+  async register(name: string, email: string, password: string, adminCode = ''): Promise<void> {
     const cred = await createUserWithEmailAndPassword(auth, email.trim(), password);
     await updateProfile(cred.user, { displayName: name.trim() });
-    // Every new account is a customer; only the shop owner can make someone an admin.
-    const profile: Profile = { name: name.trim(), email: cred.user.email ?? email.trim(), role: 'customer' };
-    await setDoc(doc(db, 'users', cred.user.uid), { ...profile, createdAt: serverTimestamp() });
+    const profile: Profile = { name: name.trim(), email: cred.user.email ?? email.trim(), role: adminCode ? 'admin' : 'customer' };
+    try {
+      await setDoc(doc(db, 'users', cred.user.uid), {
+        ...profile,
+        ...(adminCode ? { staffCode: adminCode.trim() } : {}),
+        createdAt: serverTimestamp(),
+      });
+    } catch (err) {
+      await cred.user.delete().catch(() => {});
+      if ((err as { code?: string }).code === 'permission-denied') {
+        throw Object.assign(new Error('wrong admin code'), { code: 'siya/wrong-admin-code' });
+      }
+      throw err;
+    }
     this.profile.set(profile);
   }
 

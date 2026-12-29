@@ -33,16 +33,28 @@ service cloud.firestore {
                 && request.resource.data.was > request.resource.data.price))
         && request.resource.data.category in ['Tops', 'Bottoms', 'Outerwear', 'Dresses', 'Footwear', 'Accessories']
         && request.resource.data.colours is list && request.resource.data.colours.size() >= 1 && request.resource.data.colours.size() <= 5
-        && request.resource.data.sizes is list && request.resource.data.sizes.size() >= 1;
+        && request.resource.data.sizes is list && request.resource.data.sizes.size() >= 1
+        && request.resource.data.photos is list && request.resource.data.photos.size() >= 1 && request.resource.data.photos.size() <= 6;
       allow delete: if isAdmin();
+    }
+
+    // ---------- the secret admin code (nobody can read or change it from the website) ----------
+    match /config/{doc} {
+      allow read, write: if false;
     }
 
     // ---------- users ----------
     match /users/{uid} {
       allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
       allow create: if signedIn() && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['name', 'email', 'role', 'createdAt'])
-        && request.resource.data.role == 'customer'      // nobody can sign up as an admin
+        && request.resource.data.keys().hasOnly(['name', 'email', 'role', 'staffCode', 'createdAt'])
+        && (
+          // Customers: nothing extra.
+          (request.resource.data.role == 'customer' && !('staffCode' in request.resource.data))
+          // The shop owner: needs the secret admin code saved in config/staff.
+          || (request.resource.data.role == 'admin'
+              && request.resource.data.staffCode == get(/databases/$(database)/documents/config/staff).data.adminCode)
+        )
         && text(request.resource.data.name, 80)
         && request.resource.data.email == request.auth.token.email;
       allow update: if signedIn() && request.auth.uid == uid

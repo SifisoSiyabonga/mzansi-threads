@@ -5,7 +5,6 @@ import { onSnapshot, doc } from 'firebase/firestore';
 import { db } from '../core/firebase';
 import { Order, OrderStatus } from '../core/models';
 import { OrdersService } from '../core/orders.service';
-import { Garment, tint } from '../shared/garment';
 import { Icon, RandPipe, ToastService } from '../shared/ui';
 
 export const STATUS_STEPS: OrderStatus[] = ['placed', 'packed', 'shipped', 'delivered'];
@@ -17,7 +16,7 @@ export const STATUS_LABEL: Record<OrderStatus, string> = {
 @Component({
   selector: 'app-orders',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, DatePipe, Garment, RandPipe],
+  imports: [RouterLink, DatePipe, RandPipe],
   template: `
     <section class="container page">
       <span class="eyebrow">Your account</span>
@@ -33,7 +32,7 @@ export const STATUS_LABEL: Record<OrderStatus, string> = {
             <a class="order" [routerLink]="['/orders', o.id]">
               <div class="thumbs">
                 @for (l of o.items.slice(0, 3); track $index) {
-                  <div class="t" [style.background]="bg(l.colour.hex)"><app-garment [kind]="l.kind" [colour]="l.colour.hex" /></div>
+                  <img class="t" [src]="l.image" [alt]="l.name" />
                 }
               </div>
               <div class="info">
@@ -59,7 +58,7 @@ export const STATUS_LABEL: Record<OrderStatus, string> = {
     .order { display: grid; grid-template-columns: auto 1fr auto auto; gap: 20px; align-items: center; padding: 18px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); transition: border-color 0.2s, transform 0.3s var(--ease); }
     .order:hover { border-color: var(--ink); transform: translateY(-2px); }
     .thumbs { display: flex; }
-    .t { width: 56px; height: 66px; padding: 6px; margin-left: -12px; border-radius: 12px; border: 2px solid var(--white); }
+    .t { width: 56px; height: 70px; object-fit: cover; object-position: center 30%; margin-left: -12px; border-radius: 12px; border: 2px solid var(--white); background: var(--cream); }
     .t:first-child { margin-left: 0; }
     .info { display: grid; }
     .info .muted { font-size: 14px; }
@@ -81,7 +80,6 @@ export class Orders {
   protected readonly loading = signal(true);
   protected readonly error = signal('');
   protected readonly label = STATUS_LABEL;
-  protected bg = tint;
   protected count = (o: Order) => o.items.reduce((n, l) => n + l.qty, 0);
 
   constructor() {
@@ -97,7 +95,7 @@ export class Orders {
 @Component({
   selector: 'app-order-detail',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, DatePipe, Garment, Icon, RandPipe],
+  imports: [RouterLink, DatePipe, Icon, RandPipe],
   template: `
     <section class="container page">
       @if (order(); as o) {
@@ -136,7 +134,7 @@ export class Orders {
             <ul class="items card">
               @for (l of o.items; track $index) {
                 <li>
-                  <div class="thumb" [style.background]="bg(l.colour.hex)"><app-garment [kind]="l.kind" [colour]="l.colour.hex" /></div>
+                  <img class="thumb" [src]="l.image" [alt]="l.name" />
                   <div class="li-info">
                     <a [routerLink]="['/product', l.productId]"><strong>{{ l.name }}</strong></a>
                     <span class="muted">{{ l.colour.name }} · {{ l.size }} · Qty {{ l.qty }}</span>
@@ -196,7 +194,7 @@ export class Orders {
     .items { margin: 0; padding: 8px 22px; list-style: none; }
     .items li { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); }
     .items li:last-child { border: 0; }
-    .thumb { flex-shrink: 0; width: 70px; height: 84px; padding: 8px; border-radius: 12px; }
+    .thumb { flex-shrink: 0; width: 70px; height: 88px; object-fit: cover; object-position: center 30%; border-radius: 12px; background: var(--cream); }
     .li-info { flex: 1; display: grid; font-size: 15px; }
     .li-info .muted { font-size: 14px; }
     .box { display: grid; gap: 10px; padding: 22px; }
@@ -223,7 +221,6 @@ export class OrderDetail {
   protected readonly busy = signal(false);
   protected readonly steps = STATUS_STEPS;
   protected readonly label = STATUS_LABEL;
-  protected bg = tint;
   protected placed = () => this.placedParam() === '1';
   protected stepIndex = (o: Order) => STATUS_STEPS.indexOf(o.status);
 

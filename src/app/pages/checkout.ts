@@ -5,7 +5,6 @@ import { AuthService } from '../core/auth.service';
 import { CartService } from '../core/cart.service';
 import { Address, PROVINCES } from '../core/models';
 import { OrdersService } from '../core/orders.service';
-import { Garment, tint } from '../shared/garment';
 import { Icon, RandPipe } from '../shared/ui';
 
 const ADDRESS_KEY = 'siya-address';
@@ -13,7 +12,7 @@ const ADDRESS_KEY = 'siya-address';
 @Component({
   selector: 'app-checkout',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, RouterLink, Garment, Icon, RandPipe],
+  imports: [FormsModule, RouterLink, Icon, RandPipe],
   template: `
     <section class="container page">
       <a routerLink="/shop" class="back"><app-icon name="back" [size]="18" /> Keep shopping</a>
@@ -77,8 +76,8 @@ const ADDRESS_KEY = 'siya-address';
             <ul>
               @for (l of cart.lines(); track l.productId + l.colour.name + l.size) {
                 <li>
-                  <div class="thumb" [style.background]="bg(l.colour.hex)">
-                    <app-garment [kind]="l.kind" [colour]="l.colour.hex" />
+                  <div class="thumb">
+                    <img [src]="l.image" [alt]="l.name" />
                     <span class="q">{{ l.qty }}</span>
                   </div>
                   <div class="li-info"><strong>{{ l.name }}</strong><span class="muted">{{ l.colour.name }} · {{ l.size }}</span></div>
@@ -114,7 +113,8 @@ const ADDRESS_KEY = 'siya-address';
     .summary h2 { font-size: 26px; }
     .summary ul { display: grid; gap: 14px; margin: 0 0 6px; padding: 0 0 18px; list-style: none; border-bottom: 1px solid var(--sand); }
     .summary li { display: flex; align-items: center; gap: 14px; }
-    .thumb { position: relative; flex-shrink: 0; width: 64px; height: 76px; padding: 8px; border-radius: 12px; }
+    .thumb { position: relative; flex-shrink: 0; width: 64px; height: 80px; border-radius: 12px; background: var(--white); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; border-radius: 12px; }
     .q { position: absolute; top: -6px; right: -6px; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 700; }
     .li-info { flex: 1; display: grid; font-size: 14px; }
     .row { display: flex; justify-content: space-between; color: var(--ink-soft); }
@@ -139,7 +139,6 @@ export class Checkout {
   protected readonly provinces = PROVINCES;
   protected readonly busy = signal(false);
   protected readonly error = signal('');
-  protected bg = tint;
 
   // Remembers the last address on this device to save typing next time.
   protected a: Address = (() => {

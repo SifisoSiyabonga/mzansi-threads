@@ -57,12 +57,23 @@ export class Wishlist {
         <ul>
           <li>Products load live from Firestore. When the admin changes one, every open page updates instantly.</li>
           <li>The bag and wishlist are saved on your device. Accounts, orders and order tracking are saved in Firestore.</li>
-          <li>Every garment picture is an SVG drawing, recoloured on the fly when you choose a colour.</li>
+          <li>Every piece has real photos from several angles (front, back, side), with a swipeable, zoomable gallery.</li>
           <li>Security rules make sure customers only ever see their own orders, nobody can change prices except the admin,
             and no item can cost more than R5.</li>
           <li>It installs as an app on phones and computers.</li>
         </ul>
         <p class="note">Checkout is a demo: no payment is taken and nothing is shipped.</p>
+      </article>
+
+      <article id="photos">
+        <h2>Photo credits</h2>
+        <p>All product photos are real photographs from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>,
+          free to use under the Pexels licence. Thank you to the photographers:</p>
+        <ul>
+          @for (c of credits(); track c.by) {
+            <li><a [href]="c.url" target="_blank" rel="noopener">{{ c.by }}</a>: {{ c.items }}</li>
+          }
+        </ul>
       </article>
 
       <article id="delivery">
@@ -112,7 +123,20 @@ export class Wishlist {
     td:first-child { font-weight: 700; }
   `,
 })
-export class Help {}
+export class Help {
+  private readonly shop = inject(ProductsService);
+  /** One line per photographer, with the pieces they shot. */
+  protected readonly credits = computed(() => {
+    const map = new Map<string, { by: string; url: string; items: string[] }>();
+    for (const p of this.shop.products()) {
+      if (!p.credit) continue;
+      const c = map.get(p.credit.by) ?? { by: p.credit.by, url: p.credit.url, items: [] };
+      c.items.push(p.name);
+      map.set(p.credit.by, c);
+    }
+    return [...map.values()].map((c) => ({ ...c, items: c.items.join(', ') }));
+  });
+}
 
 /** Any unknown address. */
 @Component({

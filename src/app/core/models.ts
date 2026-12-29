@@ -6,7 +6,7 @@ export const MAX_PRICE_CENTS = 500;
 export const CATEGORIES = ['Tops', 'Bottoms', 'Outerwear', 'Dresses', 'Footwear', 'Accessories'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
-/** Which drawing the shop uses for a product (there are no photos: every garment is drawn). */
+/** The kind of garment (used for small fallback drawings, e.g. the empty bag). */
 export const GARMENT_KINDS = [
   'tee', 'hoodie', 'jacket', 'dress', 'trousers', 'shorts',
   'skirt', 'cap', 'beanie', 'sneaker', 'socks', 'tote',
@@ -20,6 +20,12 @@ export interface Colour {
   hex: string;
 }
 
+/** A product photo: the file and which angle it shows. */
+export interface Photo {
+  src: string;            // e.g. /photos/denim-jacket-1.jpg (a smaller copy sits next to it as -1-sm.jpg)
+  view: string;           // Front, Back, Side, Detail...
+}
+
 export interface Product {
   id: string;
   name: string;
@@ -27,7 +33,9 @@ export interface Product {
   price: number;          // cents, 1..500
   was?: number | null;    // old price in cents, for items on sale
   category: Category;
-  kind: GarmentKind;
+  kind: GarmentKind;      // only used for small drawings where there is no photo
+  photos: Photo[];        // real photos from several angles, first one is the main photo
+  credit?: { by: string; url: string } | null;
   colours: Colour[];
   sizes: string[];
   badge?: 'New' | 'Bestseller' | 'Sale' | null;
@@ -40,6 +48,7 @@ export interface CartLine {
   productId: string;
   name: string;
   kind: GarmentKind;
+  image: string;
   colour: Colour;
   size: string;
   price: number;
@@ -85,4 +94,9 @@ export const PROVINCES = [
 /** Shipping is a flat R1.00, free from R10.00. */
 export function shippingFor(subtotal: number): number {
   return subtotal === 0 || subtotal >= 1000 ? 0 : 100;
+}
+
+/** The small copy of a photo, for cards, the bag and thumbnails. */
+export function smallPhoto(src: string): string {
+  return src.startsWith('/photos/') ? src.replace(/\.jpg$/, '-sm.jpg') : src;
 }

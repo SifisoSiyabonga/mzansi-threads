@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, HostListener, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CartService } from '../core/cart.service';
-import { Garment, tint } from './garment';
+import { Garment } from './garment';
 import { Icon, RandPipe } from './ui';
 
 @Component({
@@ -30,8 +30,8 @@ import { Icon, RandPipe } from './ui';
           <ul class="lines">
             @for (l of cart.lines(); track l.productId + l.colour.name + l.size) {
               <li class="line">
-                <a class="thumb" [routerLink]="['/product', l.productId]" [style.background]="bg(l.colour.hex)">
-                  <app-garment [kind]="l.kind" [colour]="l.colour.hex" />
+                <a class="thumb" [routerLink]="['/product', l.productId]">
+                  <img [src]="l.image" [alt]="l.name" loading="lazy" />
                 </a>
                 <div class="info">
                   <div class="top">
@@ -89,7 +89,8 @@ import { Icon, RandPipe } from './ui';
     .meter span { display: block; height: 100%; background: var(--clay); border-radius: 99px; transition: width 0.6s var(--ease); }
     .lines { flex: 1; overflow-y: auto; margin: 0; padding: 8px 22px; list-style: none; }
     .line { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-    .thumb { flex-shrink: 0; display: grid; place-items: center; width: 92px; height: 112px; padding: 10px; border-radius: 14px; }
+    .thumb { flex-shrink: 0; width: 92px; height: 115px; border-radius: 14px; overflow: hidden; background: var(--cream); }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
     .info { flex: 1; display: grid; gap: 4px; align-content: start; }
     .top { display: flex; justify-content: space-between; gap: 12px; }
     .name { font-weight: 600; line-height: 1.3; }
@@ -111,7 +112,6 @@ import { Icon, RandPipe } from './ui';
 export class CartDrawer {
   protected readonly cart = inject(CartService);
   protected readonly progress = computed(() => Math.min(100, (this.cart.subtotal() / 1000) * 100));
-  protected bg = tint;
 
   protected close() {
     this.cart.drawerOpen.set(false);

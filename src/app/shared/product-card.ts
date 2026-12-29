@@ -1,24 +1,28 @@
-import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { CartService } from '../core/cart.service';
-import { Product } from '../core/models';
-import { Garment, tint } from './garment';
+import { Product, smallPhoto } from '../core/models';
 import { Icon, RandPipe, ToastService } from './ui';
 
 @Component({
   selector: 'app-product-card',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Garment, Icon, RandPipe],
+  imports: [RouterLink, Icon, RandPipe],
   template: `
     @let p = product();
     <article class="card-p">
-      <a class="tile" [routerLink]="['/product', p.id]" [queryParams]="{ colour: colour().name }"
-         [style.background]="bg()" [attr.aria-label]="p.name + ', ' + (p.price | rand)">
-        <div class="art"><app-garment [kind]="p.kind" [colour]="colour().hex" /></div>
+      <a class="tile" [routerLink]="['/product', p.id]" [attr.aria-label]="p.name + ', ' + (p.price | rand)">
+        <img class="main" [src]="first()" [alt]="p.name + ', ' + (p.photos[0]?.view || 'front') + ' view'" loading="lazy" decoding="async" />
+        @if (second(); as s) {
+          <!-- On hover the card turns to the next angle (usually the back), like big online shops. -->
+          <img class="alt" [src]="s" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+        }
         @if (p.badge) {
           <span class="badge" [class.clay]="p.badge === 'Sale'" [class.olive]="p.badge === 'New'">{{ p.badge }}</span>
         }
-        <span class="quick">View</span>
+        @if (p.photos.length > 1) {
+          <span class="views">{{ p.photos.length }} views</span>
+        }
       </a>
       <button class="wish" type="button" (click)="toggleWish()" [class.on]="wished()"
               [attr.aria-label]="wished() ? 'Remove from wishlist' : 'Save to wishlist'" [attr.aria-pressed]="wished()">
@@ -35,13 +39,7 @@ import { Icon, RandPipe, ToastService } from './ui';
         </div>
         <div class="row">
           <span class="cat">{{ p.category }}</span>
-          <div class="dots" role="group" [attr.aria-label]="'Colours of ' + p.name">
-            @for (c of p.colours; track c.name; let i = $index) {
-              <button type="button" class="dot" [style.background]="c.hex" [class.active]="i === picked()"
-                      (click)="picked.set(i)" (mouseenter)="picked.set(i)" [attr.aria-label]="c.name"
-                      [attr.aria-pressed]="i === picked()"></button>
-            }
-          </div>
+          <span class="colour"><i [style.background]="p.colours[0]?.hex"></i>{{ p.colours[0]?.name }}</span>
         </div>
       </div>
     </article>
@@ -50,29 +48,28 @@ import { Icon, RandPipe, ToastService } from './ui';
     :host { display: block; }
     .card-p { position: relative; }
     .tile {
-      position: relative; display: grid; place-items: center;
+      position: relative; display: block;
       aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden;
-      transition: background 0.5s var(--ease);
+      background: var(--cream);
     }
-    .art {
-      width: 68%; height: 78%;
-      transition: transform 0.7s var(--ease);
-      filter: drop-shadow(0 18px 18px rgba(28, 26, 23, 0.12));
+    .tile img {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center 30%;
+      transition: opacity 0.6s var(--ease), transform 1.2s var(--ease);
     }
-    .tile:hover .art { transform: scale(1.06) rotate(-2deg); }
-    .badge { position: absolute; top: 14px; left: 14px; }
-    .quick {
-      position: absolute; left: 14px; right: 14px; bottom: 14px;
-      display: grid; place-items: center; min-height: 44px;
-      border-radius: 999px; background: rgba(251, 248, 243, 0.92); backdrop-filter: blur(6px);
-      font-weight: 600; font-size: 14px;
-      opacity: 0; transform: translateY(10px); transition: all 0.35s var(--ease);
+    .alt { opacity: 0; }
+    .tile:hover .main { transform: scale(1.04); }
+    .tile:hover .alt { opacity: 1; transform: scale(1.04); }
+    .badge { position: absolute; top: 14px; left: 14px; z-index: 1; }
+    .views {
+      position: absolute; left: 12px; bottom: 12px; z-index: 1;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(251, 248, 243, 0.9); font-size: 12px; font-weight: 600;
     }
-    .tile:hover .quick, .tile:focus-visible .quick { opacity: 1; transform: none; }
     .wish {
-      position: absolute; top: 10px; right: 10px;
+      position: absolute; top: 10px; right: 10px; z-index: 1;
       display: grid; place-items: center; width: 40px; height: 40px;
-      border: 0; border-radius: 50%; background: rgba(251, 248, 243, 0.85);
+      border: 0; border-radius: 50%; background: rgba(251, 248, 243, 0.9);
       color: var(--ink); transition: transform 0.25s var(--ease), color 0.2s;
     }
     .wish:hover { transform: scale(1.1); }
@@ -84,15 +81,10 @@ import { Icon, RandPipe, ToastService } from './ui';
     .price { display: flex; gap: 8px; align-items: baseline; white-space: nowrap; font-size: 15px; }
     .price s { color: var(--muted); font-size: 13px; }
     .price .sale { color: var(--clay); }
-    .cat { font-size: 13px; color: var(--muted); }
-    .dots { display: flex; gap: 6px; }
-    .dot {
-      width: 16px; height: 16px; padding: 0; border-radius: 50%;
-      border: 1px solid rgba(28, 26, 23, 0.18); box-shadow: 0 0 0 2px var(--paper);
-      transition: box-shadow 0.2s;
-    }
-    .dot.active { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--ink); }
-    @media (hover: none) { .quick { display: none; } }
+    .cat, .colour { font-size: 13px; color: var(--muted); }
+    .colour { display: inline-flex; align-items: center; gap: 6px; }
+    .colour i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid rgba(28, 26, 23, 0.2); }
+    @media (hover: none) { .alt { display: none; } }
   `,
 })
 export class ProductCard {
@@ -100,9 +92,11 @@ export class ProductCard {
   private readonly toast = inject(ToastService);
 
   readonly product = input.required<Product>();
-  protected readonly picked = signal(0);
-  protected readonly colour = computed(() => this.product().colours[this.picked()] ?? this.product().colours[0]);
-  protected readonly bg = computed(() => tint(this.colour().hex));
+  protected readonly first = computed(() => smallPhoto(this.product().photos[0]?.src ?? ''));
+  protected readonly second = computed(() => {
+    const p = this.product().photos[1];
+    return p ? smallPhoto(p.src) : null;
+  });
   protected readonly wished = computed(() => this.cart.wishlist().includes(this.product().id));
 
   protected toggleWish() {

@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { ALL_SIZES, CATEGORIES, Category, GARMENT_KINDS, MAX_PRICE_CENTS, Order, OrderStatus, Product } from '../core/models';
+import { ALL_SIZES, CATEGORIES, Category, GARMENT_KINDS, MAX_PRICE_CENTS, Order, OrderStatus, Product, smallPhoto } from '../core/models';
 import { OrdersService } from '../core/orders.service';
-import { ProductsService } from '../core/products.service';
-import { Garment, tint } from '../shared/garment';
+import { ProductsService, SAMPLE_CATALOG } from '../core/products.service';
+
+const SAMPLE_COUNT = SAMPLE_CATALOG.length;
 import { Icon, RandPipe, ToastService } from '../shared/ui';
 import { STATUS_LABEL } from './orders';
 
@@ -21,6 +22,7 @@ interface Draft {
   badge: '' | 'New' | 'Bestseller' | 'Sale';
   featured: boolean;
   detailsText: string;
+  photosText: string;
   createdAt?: number;
 }
 
@@ -31,7 +33,7 @@ function slug(text: string): string {
 @Component({
   selector: 'app-admin',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, DatePipe, Garment, Icon, RandPipe],
+  imports: [FormsModule, DatePipe, Icon, RandPipe],
   template: `
     <section class="container page">
       <div class="head">
@@ -72,7 +74,7 @@ function slug(text: string): string {
                     <td>
                       <div class="mini">
                         @for (l of o.items.slice(0, 4); track $index) {
-                          <span class="mt" [style.background]="bg(l.colour.hex)" [title]="l.qty + ' × ' + l.name"><app-garment [kind]="l.kind" [colour]="l.colour.hex" /></span>
+                          <img class="mt" [src]="l.image" [alt]="l.name" [title]="l.qty + ' × ' + l.name" />
                         }
                       </div>
                     </td>
@@ -95,14 +97,14 @@ function slug(text: string): string {
           <button type="button" class="btn btn-clay btn-sm" (click)="edit(null)"><app-icon name="plus" [size]="18" /> Add a product</button>
           @if (!shop.products().length) {
             <button type="button" class="btn btn-ghost btn-sm" (click)="loadSamples()" [disabled]="busy()">
-              <app-icon name="download" [size]="18" /> Load the sample collection (24 pieces)
+              <app-icon name="download" [size]="18" /> Load the sample collection ({{ sampleCount }} pieces)
             </button>
           }
         </div>
         <div class="prod-grid">
           @for (p of shop.products(); track p.id) {
             <div class="prod card">
-              <div class="pt" [style.background]="bg(p.colours[0].hex)"><app-garment [kind]="p.kind" [colour]="p.colours[0].hex" /></div>
+              <img class="pt" [src]="small(p.photos[0]?.src || '')" [alt]="p.name" />
               <div class="pi">
                 <strong>{{ p.name }}</strong>
                 <span class="muted">{{ p.category }} · {{ p.price | rand }} @if (p.badge) { · {{ p.badge }} }</span>
@@ -126,11 +128,17 @@ function slug(text: string): string {
           <button type="button" class="icon-btn" (click)="draft.set(null)" aria-label="Close"><app-icon name="close" /></button>
         </header>
         <form #f="ngForm" (ngSubmit)="save(d, f.valid)" novalidate>
-          <div class="preview" [style.background]="bg(d.colours[0]?.hex || '#d8c8ac')">
-            <app-garment [kind]="d.kind" [colour]="d.colours[0]?.hex || '#d8c8ac'" />
+          <div class="preview">
+            @for (ph of draftPhotos(d); track $index) {
+              <figure><img [src]="ph.src" [alt]="ph.view" (error)="$any($event.target).style.opacity = 0.2" /><figcaption>{{ ph.view }}</figcaption></figure>
+            } @empty { <p class="muted">Add at least one photo below.</p> }
           </div>
           <div class="field"><label for="p-name">Name</label>
             <input id="p-name" name="name" class="input" [(ngModel)]="d.name" required maxlength="60" /></div>
+          <div class="field"><label for="p-photos">Photos, one per line: address | angle</label>
+            <textarea id="p-photos" name="photos" class="textarea" [(ngModel)]="d.photosText" required
+                      placeholder="/photos/denim-jacket-1.jpg | Front&#10;/photos/denim-jacket-2.jpg | Back"></textarea>
+            <small class="muted">Put the photo files in the website's public/photos folder (free Firebase has no upload space), or paste a full https:// address.</small></div>
           <div class="field"><label for="p-desc">Description</label>
             <textarea id="p-desc" name="description" class="textarea" [(ngModel)]="d.description" required maxlength="400"></textarea></div>
           <div class="two">
@@ -207,7 +215,7 @@ function slug(text: string): string {
     tbody tr:last-child td { border: 0; }
     th { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
     .mini { display: flex; gap: 4px; }
-    .mt { display: block; width: 36px; height: 42px; padding: 4px; border-radius: 8px; }
+    .mt { display: block; width: 36px; height: 45px; object-fit: cover; border-radius: 8px; background: var(--cream); }
     .status { min-height: 38px; width: auto; padding: 6px 10px; font-size: 14px; font-weight: 600; }
     .status[data-s='placed'] { background: var(--clay-soft); }
     .status[data-s='packed'], .status[data-s='shipped'] { background: #f6ecd2; }
@@ -217,7 +225,7 @@ function slug(text: string): string {
     .prod-bar { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
     .prod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
     .prod { display: flex; align-items: center; gap: 14px; padding: 10px 10px 10px 10px; }
-    .pt { flex-shrink: 0; width: 60px; height: 70px; padding: 6px; border-radius: 10px; }
+    .pt { flex-shrink: 0; width: 60px; height: 75px; object-fit: cover; object-position: center 30%; border-radius: 10px; background: var(--cream); }
     .pi { flex: 1; display: grid; font-size: 14px; line-height: 1.4; }
     .pa { display: flex; }
     .scrim { position: fixed; inset: 0; z-index: 70; background: rgba(28, 26, 23, 0.45); }
@@ -226,8 +234,10 @@ function slug(text: string): string {
     .editor header { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 16px 22px; background: var(--paper); border-bottom: 1px solid var(--line); }
     .editor h2 { font-size: 28px; }
     .editor form { display: grid; gap: 16px; padding: 22px; }
-    .preview { display: grid; place-items: center; height: 200px; padding: 18px; border-radius: var(--radius); transition: background 0.4s; }
-    .preview app-garment { width: 140px; }
+    .preview { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0; }
+    .preview figure { flex: 0 0 96px; margin: 0; }
+    .preview img { width: 96px; height: 120px; object-fit: cover; border-radius: 10px; background: var(--cream); }
+    .preview figcaption { font-size: 12px; text-align: center; color: var(--muted); }
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
     .colour-row { display: flex; gap: 8px; align-items: center; }
     .colour-row input[type='color'] { flex-shrink: 0; width: 50px; height: 50px; padding: 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
@@ -259,7 +269,8 @@ export class Admin {
   protected readonly kinds = GARMENT_KINDS;
   protected readonly allSizes = ALL_SIZES;
   protected readonly maxRand = MAX_PRICE_CENTS / 100;
-  protected bg = tint;
+  protected readonly sampleCount = SAMPLE_COUNT;
+  protected small = smallPhoto;
 
   protected readonly activeOrders = computed(() => this.orders().filter((o) => o.status !== 'cancelled'));
   protected readonly revenue = computed(() => this.activeOrders().reduce((n, o) => n + o.total, 0));
@@ -292,11 +303,20 @@ export class Admin {
       priceRand: p.price / 100, wasRand: p.was ? p.was / 100 : null,
       category: p.category, kind: p.kind, colours: p.colours.map((c) => ({ ...c })), sizes: [...p.sizes],
       badge: p.badge ?? '', featured: p.featured, detailsText: p.details.join('\n'), createdAt: p.createdAt,
+      photosText: p.photos.map((ph) => ph.src + ' | ' + ph.view).join('\n'),
     } : {
       id: '', name: '', description: '', priceRand: null, wasRand: null,
       category: 'Tops', kind: 'tee', colours: [{ name: 'Clay', hex: '#b4532e' }], sizes: ['S', 'M', 'L'],
-      badge: 'New', featured: false, detailsText: '',
+      badge: 'New', featured: false, detailsText: '', photosText: '',
     });
+  }
+
+  /** The photos typed in the editor: one per line, "address | angle". */
+  protected draftPhotos(d: Draft) {
+    return d.photosText.split('\n').map((line) => line.trim()).filter(Boolean).slice(0, 6).map((line, i) => {
+      const [src, view] = line.split('|').map((x) => x.trim());
+      return { src, view: view || (i ? 'View ' + (i + 1) : 'Front') };
+    }).filter((ph) => ph.src.startsWith('/photos/') || ph.src.startsWith('https://'));
   }
 
   /** A product id not used yet, so a new product never replaces an existing one. */
@@ -319,6 +339,10 @@ export class Admin {
       this.formError.set('The price must be between R0.01 and R5.00. Nothing in this shop costs more than R5!');
       return;
     }
+    if (!this.draftPhotos(d).length) {
+      this.formError.set('Please add at least one photo.');
+      return;
+    }
     if (!valid || !d.sizes.length || d.colours.some((c) => !c.name.trim())) {
       this.formError.set('Please fill in the name, description, price, every colour name and at least one size.');
       return;
@@ -336,6 +360,8 @@ export class Admin {
         colours: d.colours.map((c) => ({ name: c.name.trim(), hex: c.hex })),
         sizes: d.sizes, badge: d.badge || null, featured: d.featured,
         details: d.detailsText.split('\n').map((x) => x.trim()).filter(Boolean),
+        photos: this.draftPhotos(d),
+        credit: this.shop.byId(d.id)?.credit ?? null,
         createdAt: d.createdAt,
       });
       this.toast.show(`${d.name} saved`);
@@ -361,7 +387,7 @@ export class Admin {
     this.busy.set(true);
     try {
       await this.shop.loadSamples();
-      this.toast.show('24 sample pieces added to the shop');
+      this.toast.show(`${SAMPLE_COUNT} sample pieces added to the shop`);
     } catch {
       this.toast.show('Could not add the samples', 'error');
     } finally {

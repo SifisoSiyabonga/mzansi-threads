@@ -1,16 +1,16 @@
-import { ChangeDetectionStrategy, Component, computed, effect, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, computed, effect, inject, input, signal, viewChild } from '@angular/core';
 import { Title } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
 import { CartService } from '../core/cart.service';
 import { ProductsService } from '../core/products.service';
-import { Garment, tint } from '../shared/garment';
+import { smallPhoto } from '../core/models';
 import { ProductCard } from '../shared/product-card';
 import { Icon, RandPipe, ToastService } from '../shared/ui';
 
 @Component({
   selector: 'app-product',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Garment, ProductCard, Icon, RandPipe],
+  imports: [RouterLink, ProductCard, Icon, RandPipe],
   template: `
     <section class="container page">
       @if (product(); as p) {
@@ -22,21 +22,37 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
 
         <div class="pdp">
           <div class="gallery">
-            <div class="stage" [style.background]="bg()">
-              <div class="stage-art" [class.zoom]="zoom()" (click)="zoom.set(!zoom())">
-                <app-garment [kind]="p.kind" [colour]="colour().hex" [label]="p.name + ' in ' + colour().name" />
-              </div>
-              @if (p.badge) { <span class="badge" [class.clay]="p.badge === 'Sale'" [class.olive]="p.badge === 'New'">{{ p.badge }}</span> }
-              <span class="hint muted">Tap to {{ zoom() ? 'zoom out' : 'zoom in' }}</span>
-            </div>
-            <div class="thumbs" role="group" aria-label="Colours">
-              @for (c of p.colours; track c.name; let i = $index) {
-                <button type="button" class="thumb" [class.active]="i === picked()" [style.background]="tintOf(c.hex)"
-                        (click)="picked.set(i)" [attr.aria-label]="c.name" [attr.aria-pressed]="i === picked()">
-                  <app-garment [kind]="p.kind" [colour]="c.hex" />
+            <div class="thumbs" role="tablist" aria-label="Photos">
+              @for (ph of p.photos; track ph.src; let i = $index) {
+                <button type="button" role="tab" class="thumb" [class.active]="i === view()" (click)="show(i)"
+                        [attr.aria-selected]="i === view()" [attr.aria-label]="ph.view + ' view'">
+                  <img [src]="small(ph.src)" alt="" loading="lazy" />
+                  <span>{{ ph.view }}</span>
                 </button>
               }
             </div>
+
+            <div class="stage" (keydown.arrowleft)="step(-1)" (keydown.arrowright)="step(1)" tabindex="0"
+                 aria-roledescription="carousel" [attr.aria-label]="p.name + ' photos'">
+              <div class="track" #track (scroll)="onScroll(track)">
+                @for (ph of p.photos; track ph.src; let i = $index) {
+                  <figure class="slide" [class.zoom]="zoom() && i === view()" (click)="toggleZoom($event)"
+                          (mousemove)="pan($event)" [style.--zx]="zx()" [style.--zy]="zy()">
+                    <img [src]="ph.src" [alt]="p.name + ', ' + ph.view + ' view'" [attr.loading]="i ? 'lazy' : 'eager'" />
+                  </figure>
+                }
+              </div>
+              @if (p.badge) { <span class="badge" [class.clay]="p.badge === 'Sale'" [class.olive]="p.badge === 'New'">{{ p.badge }}</span> }
+              <span class="view-label">{{ p.photos[view()]?.view }} · {{ view() + 1 }}/{{ p.photos.length }}</span>
+              @if (p.photos.length > 1) {
+                <button type="button" class="nav prev" (click)="step(-1)" aria-label="Previous photo"><app-icon name="back" [size]="20" /></button>
+                <button type="button" class="nav next" (click)="step(1)" aria-label="Next photo"><app-icon name="arrow" [size]="20" /></button>
+              }
+              <span class="hint">{{ zoom() ? 'Click to zoom out' : 'Click to zoom' }}</span>
+            </div>
+            @if (p.credit) {
+              <p class="credit">Photos: <a [href]="p.credit.url" target="_blank" rel="noopener">{{ p.credit.by }}</a> on Pexels</p>
+            }
           </div>
 
           <div class="buy">
@@ -130,16 +146,28 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
     .crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; font-size: 14px; color: var(--muted); }
     .crumbs a:hover { color: var(--ink); text-decoration: underline; }
     .pdp { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: start; }
-    .gallery { position: sticky; top: calc(var(--header-h) + 20px); display: grid; gap: 14px; }
-    .stage { position: relative; display: grid; place-items: center; aspect-ratio: 1 / 1.05; border-radius: var(--radius-lg); overflow: hidden; transition: background 0.6s var(--ease); }
-    .stage-art { width: 62%; height: 74%; cursor: zoom-in; transition: transform 0.6s var(--ease); filter: drop-shadow(0 30px 26px rgba(28, 26, 23, 0.16)); animation: rise 0.8s var(--ease) both; }
-    .stage-art.zoom { transform: scale(1.45); cursor: zoom-out; }
+    .gallery { position: sticky; top: calc(var(--header-h) + 20px); display: grid; grid-template-columns: 84px 1fr; gap: 14px; align-items: start; }
+    .thumbs { display: grid; gap: 10px; }
+    .thumb { position: relative; padding: 0; aspect-ratio: 4 / 5; border: 2px solid transparent; border-radius: 12px; overflow: hidden; background: var(--cream); transition: border-color 0.2s, opacity 0.2s; opacity: 0.7; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+    .thumb span { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 0; background: rgba(251, 248, 243, 0.88); font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+    .thumb:hover { opacity: 1; }
+    .thumb.active { border-color: var(--ink); opacity: 1; }
+    .stage { position: relative; border-radius: var(--radius-lg); overflow: hidden; background: var(--cream); outline-offset: 4px; }
+    .track { display: flex; aspect-ratio: 4 / 5; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .track::-webkit-scrollbar { display: none; }
+    .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: center; overflow: hidden; cursor: zoom-in; }
+    .slide img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; transition: transform 0.5s var(--ease); }
+    .slide.zoom { cursor: zoom-out; }
+    .slide.zoom img { transform: scale(2); transform-origin: var(--zx, 50%) var(--zy, 50%); transition: transform 0.35s var(--ease); }
     .stage .badge { position: absolute; top: 18px; left: 18px; }
-    .hint { position: absolute; bottom: 14px; right: 18px; font-size: 12px; }
-    .thumbs { display: flex; gap: 10px; }
-    .thumb { width: 84px; height: 96px; padding: 10px; border: 2px solid transparent; border-radius: 14px; transition: border-color 0.2s; }
-    .thumb.active { border-color: var(--ink); }
-
+    .view-label { position: absolute; left: 16px; bottom: 16px; padding: 6px 12px; border-radius: 999px; background: rgba(251, 248, 243, 0.92); font-size: 13px; font-weight: 600; }
+    .hint { position: absolute; right: 16px; bottom: 16px; padding: 6px 12px; border-radius: 999px; background: rgba(28, 26, 23, 0.55); color: var(--white); font-size: 12px; }
+    .nav { position: absolute; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(251, 248, 243, 0.92); box-shadow: var(--shadow-sm); transition: transform 0.2s; }
+    .nav:hover { transform: translateY(-50%) scale(1.08); }
+    .prev { left: 14px; } .next { right: 14px; }
+    .credit { grid-column: 2; font-size: 12px; color: var(--muted); }
+    .credit a { text-decoration: underline; }
     .buy { display: grid; gap: 22px; }
     h1 { font-size: clamp(38px, 4.6vw, 58px); }
     .price { display: flex; align-items: center; gap: 12px; }
@@ -182,11 +210,13 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
     .missing { display: grid; justify-items: start; gap: 16px; padding: 64px 0; }
     @media (max-width: 960px) {
       .pdp { grid-template-columns: 1fr; gap: 32px; }
-      .gallery { position: static; }
+      .gallery { position: static; grid-template-columns: 1fr; }
+      .thumbs { order: 2; grid-template-columns: repeat(auto-fill, 64px); }
+      .credit { grid-column: 1; }
       .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
     }
     @media (max-width: 600px) {
-      .thumb { width: 68px; height: 80px; }
+      .hint, .nav { display: none; }
       .add-row { flex-wrap: wrap; }
       .add { order: 3; flex-basis: 100%; }
       .qty { flex: 1; justify-content: space-between; }
@@ -207,10 +237,13 @@ export class ProductPage {
   protected readonly size = signal<string | null>(null);
   protected readonly qty = signal(1);
   protected readonly zoom = signal(false);
+  protected readonly view = signal(0);
+  protected readonly zx = signal('50%');
+  protected readonly zy = signal('50%');
+  private readonly trackEl = viewChild<ElementRef<HTMLElement>>('track');
   protected readonly sizeError = signal(false);
 
   protected readonly colour = computed(() => this.product()!.colours[this.picked()] ?? this.product()!.colours[0]);
-  protected readonly bg = computed(() => tint(this.colour().hex));
   protected readonly onSale = computed(() => (this.product()?.was ?? 0) > (this.product()?.price ?? 0));
   protected readonly wished = computed(() => this.cart.wishlist().includes(this.id()));
   protected readonly related = computed(() => {
@@ -221,7 +254,7 @@ export class ProductPage {
       .slice(0, 4);
   });
 
-  protected tintOf = tint;
+  protected small = smallPhoto;
 
   constructor() {
     const title = inject(Title);
@@ -238,7 +271,41 @@ export class ProductPage {
       this.size.set(p.sizes.length === 1 ? p.sizes[0] : null);
       this.qty.set(1);
       this.zoom.set(false);
+      this.view.set(0);
+      this.trackEl()?.nativeElement.scrollTo({ left: 0 });
     });
+  }
+
+  /** Show photo i (thumbnail click, arrows, keyboard). */
+  protected show(i: number) {
+    const count = this.product()?.photos.length ?? 0;
+    if (!count) return;
+    const next = (i + count) % count;
+    this.zoom.set(false);
+    this.view.set(next);
+    const el = this.trackEl()?.nativeElement;
+    el?.scrollTo({ left: el.clientWidth * next, behavior: 'smooth' });
+  }
+
+  protected step(d: number) {
+    this.show(this.view() + d);
+  }
+
+  /** Swiping on a phone moves the track: keep the thumbnails in step. */
+  protected onScroll(el: HTMLElement) {
+    const i = Math.round(el.scrollLeft / Math.max(1, el.clientWidth));
+    if (i !== this.view()) { this.view.set(i); this.zoom.set(false); }
+  }
+
+  protected toggleZoom(e: MouseEvent) {
+    this.pan(e);
+    this.zoom.set(!this.zoom());
+  }
+
+  protected pan(e: MouseEvent) {
+    const r = (e.currentTarget as HTMLElement).getBoundingClientRect();
+    this.zx.set(((e.clientX - r.left) / r.width) * 100 + '%');
+    this.zy.set(((e.clientY - r.top) / r.height) * 100 + '%');
   }
 
   protected add() {

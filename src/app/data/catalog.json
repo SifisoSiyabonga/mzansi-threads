@@ -1,218 +1,491 @@
 [
-  {
-    "id": "everyday-cotton-tee",
-    "name": "Everyday Cotton Tee",
-    "description": "A soft, heavyweight tee with a relaxed shoulder. The one you will reach for every single morning.",
-    "price": 250, "was": null, "category": "Tops", "kind": "tee",
-    "colours": [{ "name": "Bone", "hex": "#EDE4D3" }, { "name": "Ink", "hex": "#24211D" }, { "name": "Clay", "hex": "#B4532E" }, { "name": "Sage", "hex": "#9AA889" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": "Bestseller", "featured": true,
-    "details": ["100% combed cotton, 220 gsm", "Relaxed, boxy fit", "Machine wash cold"]
+ {
+  "id": "sunday-hoodie",
+  "name": "Sunday Hoodie",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "kind": "hoodie",
+  "description": "A soft, roomy hoodie in warm oat with a deep hood. The one you live in from Friday night to Sunday afternoon.",
+  "photos": [
+   {
+    "src": "/photos/sunday-hoodie-3.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/sunday-hoodie-2.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/sunday-hoodie-1.jpg",
+    "view": "Hood up"
+   }
+  ],
+  "credit": {
+   "by": "Angela Roma",
+   "url": "https://www.pexels.com/photo/7479820/"
   },
-  {
-    "id": "jozi-pocket-tee",
-    "name": "Jozi Pocket Tee",
-    "description": "Classic crew neck with a chest pocket and a slightly cropped hem. Made for warm Highveld afternoons.",
-    "price": 199, "was": 280, "category": "Tops", "kind": "tee",
-    "colours": [{ "name": "Mustard", "hex": "#D9A441" }, { "name": "Navy", "hex": "#26324A" }, { "name": "White", "hex": "#F7F4EE" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "Sale", "featured": false,
-    "details": ["Cotton and linen blend", "Cropped regular fit", "Chest pocket"]
+  "colours": [
+   {
+    "name": "Oat",
+    "hex": "#D9CCB6"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Brushed cotton fleece",
+   "Relaxed fit with dropped shoulders",
+   "Ribbed cuffs and hem"
+  ]
+ },
+ {
+  "id": "cloud-hoodie",
+  "name": "Cloud Hoodie",
+  "price": 480,
+  "was": null,
+  "category": "Outerwear",
+  "kind": "hoodie",
+  "description": "A clean white hoodie with a tidy hood and a straight fit. Goes with everything you own.",
+  "photos": [
+   {
+    "src": "/photos/studio-hoodie-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/studio-hoodie-2.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311331/"
   },
-  {
-    "id": "sunday-hoodie",
-    "name": "Sunday Hoodie",
-    "description": "Brushed fleece inside, a roomy hood and a kangaroo pocket deep enough for your phone and keys.",
-    "price": 500, "was": null, "category": "Outerwear", "kind": "hoodie",
-    "colours": [{ "name": "Oat", "hex": "#D8C8AC" }, { "name": "Forest", "hex": "#2F4A3A" }, { "name": "Charcoal", "hex": "#3B3936" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": "Bestseller", "featured": true,
-    "details": ["Brushed-back fleece, 380 gsm", "Ribbed cuffs and hem", "Flat drawcords"]
+  "colours": [
+   {
+    "name": "Cloud White",
+    "hex": "#EEEAE2"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Cotton-blend loopback",
+   "Regular fit",
+   "Lined hood"
+  ]
+ },
+ {
+  "id": "classic-denim-jacket",
+  "name": "Classic Denim Jacket",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "kind": "jacket",
+  "description": "An oversized light-wash denim jacket with chest pockets and a sturdy collar. Wear it open over anything.",
+  "photos": [
+   {
+    "src": "/photos/denim-jacket-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/denim-jacket-2.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/denim-jacket-4.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/6769352/"
   },
-  {
-    "id": "fynbos-hoodie",
-    "name": "Fynbos Hoodie",
-    "description": "A lighter hoodie in a dusty pink, named after the Cape's wild flowers. Perfect over a tee on cool evenings.",
-    "price": 450, "was": null, "category": "Outerwear", "kind": "hoodie",
-    "colours": [{ "name": "Protea", "hex": "#D79A93" }, { "name": "Stone", "hex": "#B9B2A6" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "New", "featured": true,
-    "details": ["Loopback cotton", "Regular fit", "Garment dyed"]
+  "colours": [
+   {
+    "name": "Light Wash",
+    "hex": "#8FB0D0"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "100% cotton denim",
+   "Oversized fit",
+   "Button front and chest pockets"
+  ]
+ },
+ {
+  "id": "butterfly-print-shirt",
+  "name": "Butterfly Print Shirt",
+  "price": 420,
+  "was": null,
+  "category": "Tops",
+  "kind": "tee",
+  "description": "A boxy short-sleeve shirt with a bold butterfly print across the back. Made to be seen walking away.",
+  "photos": [
+   {
+    "src": "/photos/butterfly-print-shirt-3.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/butterfly-print-shirt-2.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/butterfly-print-shirt-4.jpg",
+    "view": "Back close-up"
+   },
+   {
+    "src": "/photos/butterfly-print-shirt-1.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "addy bronzzz",
+   "url": "https://www.pexels.com/photo/19461507/"
   },
-  {
-    "id": "workwear-jacket",
-    "name": "Workwear Jacket",
-    "description": "A sturdy canvas jacket with a cord collar and four pockets. Gets better with every wear.",
-    "price": 500, "was": null, "category": "Outerwear", "kind": "jacket",
-    "colours": [{ "name": "Tobacco", "hex": "#8A5A34" }, { "name": "Indigo", "hex": "#33415E" }, { "name": "Olive", "hex": "#56633A" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "New", "featured": true,
-    "details": ["12 oz cotton canvas", "Corduroy collar", "Metal snap buttons"]
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F1EFE9"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Cotton poplin",
+   "Boxy oversized fit",
+   "Large back print"
+  ]
+ },
+ {
+  "id": "boxy-oversized-tee",
+  "name": "Boxy Oversized Tee",
+  "price": 300,
+  "was": null,
+  "category": "Tops",
+  "kind": "tee",
+  "description": "A heavyweight black tee with dropped shoulders and a wide, boxy body. Tuck it in or let it hang.",
+  "photos": [
+   {
+    "src": "/photos/black-oversized-tee-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/black-oversized-tee-3.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/black-oversized-tee-2.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/black-oversized-tee-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558593/"
   },
-  {
-    "id": "rain-shell",
-    "name": "Karoo Rain Shell",
-    "description": "A light, water-resistant shell that packs into its own pocket. For the afternoon thunderstorms.",
-    "price": 480, "was": null, "category": "Outerwear", "kind": "jacket",
-    "colours": [{ "name": "Ochre", "hex": "#C98B2B" }, { "name": "Black", "hex": "#1F1E1C" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": null, "featured": false,
-    "details": ["Recycled nylon", "Water resistant", "Packs into chest pocket"]
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1F1E1C"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": false,
+  "details": [
+   "Heavy cotton, 240 gsm",
+   "Oversized fit",
+   "Ribbed crew neck"
+  ]
+ },
+ {
+  "id": "dusty-rose-tee",
+  "name": "Dusty Rose Tee",
+  "price": 280,
+  "was": 350,
+  "category": "Tops",
+  "kind": "tee",
+  "description": "The same easy oversized cut in a soft, washed rose. Looks good with denim, looks better in the sun.",
+  "photos": [
+   {
+    "src": "/photos/pink-oversized-tee-2.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/pink-oversized-tee-3.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/pink-oversized-tee-4.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/pink-oversized-tee-1.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558899/"
   },
-  {
-    "id": "linen-slip-dress",
-    "name": "Linen Slip Dress",
-    "description": "An easy, breezy midi in washed linen with thin straps and a gentle A-line.",
-    "price": 450, "was": null, "category": "Dresses", "kind": "dress",
-    "colours": [{ "name": "Terracotta", "hex": "#C0623F" }, { "name": "Sand", "hex": "#DCC9A8" }, { "name": "Black", "hex": "#22201D" }],
-    "sizes": ["XS", "S", "M", "L"], "badge": "Bestseller", "featured": true,
-    "details": ["100% washed linen", "Midi length", "Adjustable straps"]
+  "colours": [
+   {
+    "name": "Dusty Rose",
+    "hex": "#C9787B"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Garment-dyed cotton",
+   "Oversized fit",
+   "Dropped shoulders"
+  ]
+ },
+ {
+  "id": "little-black-dress",
+  "name": "Little Black Dress",
+  "price": 450,
+  "was": null,
+  "category": "Dresses",
+  "kind": "dress",
+  "description": "A sleek halter-neck dress with an open back. Simple at the front, a surprise at the back.",
+  "photos": [
+   {
+    "src": "/photos/little-black-dress-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/little-black-dress-2.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/little-black-dress-3.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/little-black-dress-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Yaret Coronado",
+   "url": "https://www.pexels.com/photo/40761345/"
   },
-  {
-    "id": "shweshwe-sundress",
-    "name": "Indigo Sundress",
-    "description": "A deep indigo sundress with a fitted waist band, inspired by classic South African print cloth.",
-    "price": 390, "was": 490, "category": "Dresses", "kind": "dress",
-    "colours": [{ "name": "Indigo", "hex": "#2D3E73" }, { "name": "Rust", "hex": "#9C4A2A" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "Sale", "featured": false,
-    "details": ["Cotton poplin", "Fitted waist", "Side pockets"]
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#222120"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Stretch jersey",
+   "Halter neck, open back",
+   "Knee length"
+  ]
+ },
+ {
+  "id": "white-tiered-dress",
+  "name": "White Tiered Dress",
+  "price": 490,
+  "was": null,
+  "category": "Dresses",
+  "kind": "dress",
+  "description": "A romantic white dress with puff sleeves, a tie front and a tiered skirt. Made for long summer days.",
+  "photos": [
+   {
+    "src": "/photos/white-tiered-dress-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/white-tiered-dress-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/white-tiered-dress-3.jpg",
+    "view": "Turn"
+   },
+   {
+    "src": "/photos/white-tiered-dress-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Yaret Coronado",
+   "url": "https://www.pexels.com/photo/40761331/"
   },
-  {
-    "id": "wide-leg-trousers",
-    "name": "Wide-Leg Trousers",
-    "description": "High-waisted trousers with a generous wide leg and a front crease. Smart enough for the office.",
-    "price": 420, "was": null, "category": "Bottoms", "kind": "trousers",
-    "colours": [{ "name": "Camel", "hex": "#B88A5A" }, { "name": "Ink", "hex": "#24211D" }, { "name": "Cream", "hex": "#E9DFCC" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": null, "featured": true,
-    "details": ["Tencel and cotton twill", "High rise", "Pressed front crease"]
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F4F1EA"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Cotton with broderie trim",
+   "Puff sleeves, tie front",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "straight-leg-jeans",
+  "name": "Straight-Leg Jeans",
+  "price": 450,
+  "was": null,
+  "category": "Bottoms",
+  "kind": "trousers",
+  "description": "High-rise jeans in a classic mid-blue wash with a straight leg. Your new everyday pair.",
+  "photos": [
+   {
+    "src": "/photos/straight-leg-jeans-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/straight-leg-jeans-3.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/straight-leg-jeans-2.jpg",
+    "view": "Side view"
+   },
+   {
+    "src": "/photos/straight-leg-jeans-4.jpg",
+    "view": "Fit"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/6769359/"
   },
-  {
-    "id": "carpenter-pants",
-    "name": "Carpenter Pants",
-    "description": "Loose, tough cotton pants with a hammer loop and tool pocket. Workwear that works on weekends.",
-    "price": 400, "was": null, "category": "Bottoms", "kind": "trousers",
-    "colours": [{ "name": "Khaki", "hex": "#A89A6E" }, { "name": "Denim", "hex": "#4B5F80" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "New", "featured": false,
-    "details": ["Heavy cotton duck", "Relaxed straight leg", "Hammer loop"]
+  "colours": [
+   {
+    "name": "Mid Blue",
+    "hex": "#5D7FA8"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Rigid cotton denim",
+   "High rise, straight leg",
+   "Five pockets"
+  ]
+ },
+ {
+  "id": "metallic-pleated-skirt",
+  "name": "Metallic Pleated Skirt",
+  "price": 390,
+  "was": 490,
+  "category": "Bottoms",
+  "kind": "skirt",
+  "description": "A shimmering plum midi skirt with knife pleats that catch the light every time you move.",
+  "photos": [
+   {
+    "src": "/photos/pleated-party-skirt-3.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/pleated-party-skirt-2.jpg",
+    "view": "Swing"
+   },
+   {
+    "src": "/photos/pleated-party-skirt-1.jpg",
+    "view": "Movement"
+   },
+   {
+    "src": "/photos/pleated-party-skirt-4.jpg",
+    "view": "Twirl"
+   }
+  ],
+  "credit": {
+   "by": "Aliyu jooney",
+   "url": "https://www.pexels.com/photo/32174987/"
   },
-  {
-    "id": "boardwalk-shorts",
-    "name": "Boardwalk Shorts",
-    "description": "Mid-length shorts with an elastic waist and a soft drawstring. Durban beach days sorted.",
-    "price": 220, "was": null, "category": "Bottoms", "kind": "shorts",
-    "colours": [{ "name": "Sea", "hex": "#5E8C8A" }, { "name": "Sand", "hex": "#D6C3A0" }, { "name": "Coral", "hex": "#E07A5F" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": null, "featured": false,
-    "details": ["Quick-dry cotton", "Elastic waist", "Two side pockets"]
-  },
-  {
-    "id": "pleated-midi-skirt",
-    "name": "Pleated Midi Skirt",
-    "description": "A soft pleated skirt that moves when you walk. Pair it with a tee or a chunky jersey.",
-    "price": 350, "was": null, "category": "Bottoms", "kind": "skirt",
-    "colours": [{ "name": "Olive", "hex": "#6B7445" }, { "name": "Blush", "hex": "#E4B7A6" }],
-    "sizes": ["XS", "S", "M", "L"], "badge": null, "featured": false,
-    "details": ["Recycled satin", "Elastic waist", "Midi length"]
-  },
-  {
-    "id": "canvas-low-sneaker",
-    "name": "Canvas Low Sneaker",
-    "description": "A clean low-top with a gum sole. Goes with everything in this shop, and probably your whole cupboard.",
-    "price": 500, "was": null, "category": "Footwear", "kind": "sneaker",
-    "colours": [{ "name": "Chalk", "hex": "#EFEBE2" }, { "name": "Black", "hex": "#232120" }, { "name": "Clay", "hex": "#B4532E" }],
-    "sizes": ["4", "5", "6", "7", "8", "9", "10"], "badge": "Bestseller", "featured": true,
-    "details": ["Organic cotton canvas", "Natural rubber sole", "Cushioned insole"]
-  },
-  {
-    "id": "court-sneaker",
-    "name": "Township Court Sneaker",
-    "description": "A retro court shoe with a bold side stripe, built for the streets and the five-a-side.",
-    "price": 480, "was": null, "category": "Footwear", "kind": "sneaker",
-    "colours": [{ "name": "Forest", "hex": "#2F4A3A" }, { "name": "Navy", "hex": "#26324A" }],
-    "sizes": ["5", "6", "7", "8", "9", "10"], "badge": "New", "featured": false,
-    "details": ["Suede panels", "Padded collar", "Grippy cup sole"]
-  },
-  {
-    "id": "everyday-crew-socks",
-    "name": "Everyday Crew Socks",
-    "description": "Thick ribbed crew socks with a cushioned sole. Pull them up, fold them down, your call.",
-    "price": 99, "was": null, "category": "Accessories", "kind": "socks",
-    "colours": [{ "name": "White", "hex": "#F3EFE7" }, { "name": "Mustard", "hex": "#D9A441" }, { "name": "Sage", "hex": "#9AA889" }],
-    "sizes": ["One size"], "badge": null, "featured": false,
-    "details": ["Combed cotton blend", "Cushioned sole", "Fits sizes 4 to 10"]
-  },
-  {
-    "id": "market-tote",
-    "name": "Market Tote",
-    "description": "A big, strong canvas tote for groceries, laptops and everything in between.",
-    "price": 150, "was": null, "category": "Accessories", "kind": "tote",
-    "colours": [{ "name": "Natural", "hex": "#E3D5B8" }, { "name": "Black", "hex": "#24211D" }],
-    "sizes": ["One size"], "badge": "Bestseller", "featured": true,
-    "details": ["16 oz canvas", "Inside pocket", "Carries up to 15 kg"]
-  },
-  {
-    "id": "six-panel-cap",
-    "name": "Six-Panel Cap",
-    "description": "A washed cotton cap with a curved brim and an adjustable strap. Shade for the Joburg sun.",
-    "price": 180, "was": null, "category": "Accessories", "kind": "cap",
-    "colours": [{ "name": "Stone", "hex": "#C9BFAE" }, { "name": "Navy", "hex": "#26324A" }, { "name": "Clay", "hex": "#B4532E" }],
-    "sizes": ["One size"], "badge": null, "featured": false,
-    "details": ["Washed cotton twill", "Brass buckle strap", "Curved brim"]
-  },
-  {
-    "id": "rib-beanie",
-    "name": "Ribbed Beanie",
-    "description": "A chunky rib-knit beanie with a fold-up cuff and a pompom. Winter, consider yourself handled.",
-    "price": 160, "was": 200, "category": "Accessories", "kind": "beanie",
-    "colours": [{ "name": "Rust", "hex": "#A44A2A" }, { "name": "Oat", "hex": "#D8C8AC" }, { "name": "Forest", "hex": "#2F4A3A" }],
-    "sizes": ["One size"], "badge": "Sale", "featured": false,
-    "details": ["Soft acrylic and wool", "Fold-up cuff", "Removable pompom"]
-  },
-  {
-    "id": "heavy-oversized-tee",
-    "name": "Heavy Oversized Tee",
-    "description": "An oversized tee with dropped shoulders and a thick ribbed collar that keeps its shape.",
-    "price": 300, "was": null, "category": "Tops", "kind": "tee",
-    "colours": [{ "name": "Washed Black", "hex": "#33302C" }, { "name": "Lilac", "hex": "#B8A6C9" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": "New", "featured": false,
-    "details": ["Heavy cotton, 260 gsm", "Oversized fit", "Ribbed collar"]
-  },
-  {
-    "id": "veld-chore-jacket",
-    "name": "Veld Chore Jacket",
-    "description": "An unlined chore jacket in a warm sage. Throw it on over anything.",
-    "price": 470, "was": null, "category": "Outerwear", "kind": "jacket",
-    "colours": [{ "name": "Sage", "hex": "#8E9C7A" }, { "name": "Ecru", "hex": "#E6DCC6" }],
-    "sizes": ["S", "M", "L", "XL"], "badge": null, "featured": false,
-    "details": ["Cotton moleskin", "Three patch pockets", "Horn-look buttons"]
-  },
-  {
-    "id": "jersey-mini-skirt",
-    "name": "Jersey Mini Skirt",
-    "description": "A stretchy, comfy mini skirt that goes from day to night with a jacket swap.",
-    "price": 240, "was": null, "category": "Bottoms", "kind": "skirt",
-    "colours": [{ "name": "Black", "hex": "#22201D" }, { "name": "Cocoa", "hex": "#6E4B3A" }],
-    "sizes": ["XS", "S", "M", "L"], "badge": null, "featured": false,
-    "details": ["Cotton jersey with stretch", "Mini length", "Wide waistband"]
-  },
-  {
-    "id": "tiered-maxi-dress",
-    "name": "Tiered Maxi Dress",
-    "description": "A floaty three-tier maxi in a sunny marigold. A wedding guest favourite.",
-    "price": 500, "was": null, "category": "Dresses", "kind": "dress",
-    "colours": [{ "name": "Marigold", "hex": "#E0A43A" }, { "name": "Sage", "hex": "#9AA889" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": "New", "featured": false,
-    "details": ["Cotton voile, lined", "Maxi length", "Tiered skirt"]
-  },
-  {
-    "id": "striped-sport-socks",
-    "name": "Striped Sport Socks",
-    "description": "Retro sport socks with double stripes at the cuff. Pairs perfectly with our sneakers.",
-    "price": 120, "was": null, "category": "Accessories", "kind": "socks",
-    "colours": [{ "name": "White / Clay", "hex": "#F3EFE7" }, { "name": "Black", "hex": "#24211D" }],
-    "sizes": ["One size"], "badge": null, "featured": false,
-    "details": ["Cotton terry sole", "Double cuff stripes", "Fits sizes 4 to 10"]
-  },
-  {
-    "id": "lounge-shorts",
-    "name": "Lounge Fleece Shorts",
-    "description": "Soft fleece shorts for lazy Sundays and long load-shedding nights.",
-    "price": 260, "was": null, "category": "Bottoms", "kind": "shorts",
-    "colours": [{ "name": "Heather Grey", "hex": "#A7A39C" }, { "name": "Forest", "hex": "#2F4A3A" }],
-    "sizes": ["XS", "S", "M", "L", "XL"], "badge": null, "featured": false,
-    "details": ["Brushed fleece", "Drawcord waist", "Back pocket"]
-  }
+  "colours": [
+   {
+    "name": "Plum",
+    "hex": "#7B3F6E"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Metallic pleated satin",
+   "Elastic waist",
+   "Midi length"
+  ]
+ }
 ]

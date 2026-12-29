@@ -2,7 +2,6 @@ import { ChangeDetectionStrategy, Component, computed, inject, input, signal } f
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { AuthService, friendlyAuthError } from '../core/auth.service';
-import { Garment } from '../shared/garment';
 import { ToastService } from '../shared/ui';
 
 type Mode = 'login' | 'register' | 'reset';
@@ -10,12 +9,11 @@ type Mode = 'login' | 'register' | 'reset';
 @Component({
   selector: 'app-account',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, RouterLink, Garment],
+  imports: [FormsModule, RouterLink],
   template: `
     <section class="wrap">
       <div class="side" aria-hidden="true">
-        <div class="side-art a1"><app-garment kind="hoodie" colour="#2F4A3A" /></div>
-        <div class="side-art a2"><app-garment kind="cap" colour="#B4532E" /></div>
+        <img class="side-photo" src="/photos/white-tiered-dress-2.jpg" alt="" />
         <p class="side-quote">“Dress well.<br /><em>Spend less.</em>”</p>
       </div>
 
@@ -42,6 +40,19 @@ type Mode = 'login' | 'register' | 'reset';
               <label for="email">Email</label>
               <input id="email" name="email" type="email" class="input" [(ngModel)]="email" required email autocomplete="email" />
             </div>
+            @if (mode() === 'register') {
+              <label class="owner">
+                <input type="checkbox" name="isOwner" [(ngModel)]="isOwner" />
+                <span>I'm the shop owner (admin)</span>
+              </label>
+              @if (isOwner) {
+                <div class="field">
+                  <label for="adminCode">Admin code</label>
+                  <input id="adminCode" name="adminCode" class="input" type="password" [(ngModel)]="adminCode" required autocomplete="off" />
+                  <small class="muted">Only the shop owner has this code.</small>
+                </div>
+              }
+            }
             @if (mode() !== 'reset') {
               <div class="field">
                 <div class="label-row">
@@ -76,13 +87,11 @@ type Mode = 'login' | 'register' | 'reset';
   `,
   styles: `
     .wrap { display: grid; grid-template-columns: 1fr 1fr; min-height: calc(100vh - var(--header-h) - 36px); }
-    .side { position: relative; overflow: hidden; background: linear-gradient(160deg, #efd9cc, #e6c3ae); }
-    .side-art { position: absolute; filter: drop-shadow(0 30px 24px rgba(28, 26, 23, 0.18)); animation: bob 7s ease-in-out infinite; }
-    .a1 { width: 52%; height: 56%; left: 14%; top: 12%; }
-    .a2 { width: 30%; height: 30%; right: 12%; top: 44%; animation-delay: -3s; }
-    @keyframes bob { 50% { transform: translateY(-14px) rotate(-2deg); } }
-    .side-quote { position: absolute; left: 10%; bottom: 10%; font-family: var(--font-display); font-size: clamp(34px, 4vw, 54px); line-height: 1.02; }
-    .side-quote em { color: var(--clay); font-weight: 400; }
+    .side { position: relative; overflow: hidden; background: var(--cream); }
+    .side-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+    .side::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.6), transparent 45%); }
+    .side-quote { position: absolute; z-index: 1; left: 8%; bottom: 8%; font-family: var(--font-display); font-size: clamp(34px, 4vw, 54px); line-height: 1.02; color: var(--white); }
+    .side-quote em { color: #f0b89c; font-weight: 400; }
     .panel { display: grid; place-items: center; padding: 48px 24px; }
     .form-box { width: min(420px, 100%); display: grid; gap: 18px; }
     .tabs { display: grid; grid-template-columns: 1fr 1fr; padding: 4px; border-radius: 999px; background: var(--cream); }
@@ -97,6 +106,8 @@ type Mode = 'login' | 'register' | 'reset';
     .pw { position: relative; }
     .pw .input { padding-right: 70px; }
     .show { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); border: 0; background: none; padding: 8px; font-size: 13px; font-weight: 600; color: var(--muted); }
+    .owner { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 500; cursor: pointer; }
+    .owner input { width: 18px; height: 18px; accent-color: var(--clay); }
     .fine { font-size: 13px; }
     .fine a { text-decoration: underline; }
     @media (max-width: 860px) {
@@ -124,6 +135,8 @@ export class Account {
   protected name = '';
   protected email = '';
   protected password = '';
+  protected isOwner = false;
+  protected adminCode = '';
 
   protected readonly title = computed(() => ({ login: 'Welcome back', register: 'Join Siya Threads', reset: 'Reset your password' })[this.mode()]);
   protected readonly subtitle = computed(() => ({
@@ -156,7 +169,7 @@ export class Account {
         return;
       }
       if (this.mode() === 'register') {
-        await this.auth.register(this.name, this.email, this.password);
+        await this.auth.register(this.name, this.email, this.password, this.isOwner ? this.adminCode : '');
         this.toast.show(`Welcome to Siya Threads, ${this.name.split(' ')[0]}!`);
       } else {
         await this.auth.login(this.email, this.password);

@@ -1,24 +1,14 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ProductsService } from '../core/products.service';
-import { CATEGORIES, Category, GarmentKind } from '../core/models';
-import { Garment } from '../shared/garment';
+import { CATEGORIES, smallPhoto } from '../core/models';
 import { ProductCard } from '../shared/product-card';
 import { Icon, RandPipe } from '../shared/ui';
-
-const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: string }> = {
-  Tops: { kind: 'tee', colour: '#B4532E', bg: '#efd9cc' },
-  Bottoms: { kind: 'trousers', colour: '#B88A5A', bg: '#ece1cf' },
-  Outerwear: { kind: 'jacket', colour: '#56633A', bg: '#dfe3d1' },
-  Dresses: { kind: 'dress', colour: '#D9A441', bg: '#f1e4c6' },
-  Footwear: { kind: 'sneaker', colour: '#26324A', bg: '#dcdfe6' },
-  Accessories: { kind: 'cap', colour: '#D79A93', bg: '#f1dcd6' },
-};
 
 @Component({
   selector: 'app-home',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterLink, Garment, ProductCard, Icon, RandPipe],
+  imports: [RouterLink, ProductCard, Icon, RandPipe],
   template: `
     <!-- Hero -->
     <section class="hero">
@@ -34,22 +24,27 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
           </div>
           <dl class="stats">
             <div><dt>R5</dt><dd>Highest price in store</dd></div>
-            <div><dt>{{ count() || 24 }}</dt><dd>Pieces this season</dd></div>
+            <div><dt>{{ count() || 10 }}</dt><dd>Pieces this season</dd></div>
             <div><dt>R10</dt><dd>Free delivery from</dd></div>
           </dl>
         </div>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="blob"></div>
-          <div class="float f1"><app-garment kind="hoodie" [colour]="heroColour()" /></div>
-          <div class="float f2"><app-garment kind="dress" colour="#C0623F" /></div>
-          <div class="float f3"><app-garment kind="sneaker" colour="#EFEBE2" /></div>
-          <div class="price-tag"><span>from</span><strong>{{ lowest() | rand }}</strong></div>
-          <div class="swatches">
-            @for (c of heroColours; track c) {
-              <button type="button" tabindex="-1" [style.background]="c" [class.on]="c === heroColour()" (click)="heroColour.set(c)"></button>
+        <div class="hero-art">
+          <div class="blob" aria-hidden="true"></div>
+          <a class="ph big" routerLink="/product/sunday-hoodie" aria-label="Sunday Hoodie">
+            @for (src of heroPhotos; track src; let i = $index) {
+              <img [src]="src" alt="" [class.on]="i === heroIndex()" [attr.loading]="i ? 'lazy' : 'eager'" />
             }
-          </div>
+          </a>
+          <a class="ph small s1" routerLink="/product/little-black-dress" aria-label="Little Black Dress">
+            <img src="/photos/little-black-dress-2-sm.jpg" alt="Little Black Dress, back view" />
+          </a>
+          <a class="ph small s2" routerLink="/product/butterfly-print-shirt" aria-label="Butterfly Print Shirt">
+            <img src="/photos/butterfly-print-shirt-4-sm.jpg" alt="Butterfly Print Shirt, back view" />
+          </a>
+          @if (lowest()) {
+          <div class="price-tag" aria-hidden="true"><span>from</span><strong>{{ lowest() | rand }}</strong></div>
+          }
         </div>
       </div>
     </section>
@@ -73,10 +68,10 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
         <a routerLink="/shop" class="see-all">Shop everything <app-icon name="arrow" [size]="18" /></a>
       </div>
       <div class="cats">
-        @for (c of categories; track c) {
-          <a class="cat" routerLink="/shop" [queryParams]="{ category: c }" [style.background]="art[c].bg">
-            <div class="cat-art"><app-garment [kind]="art[c].kind" [colour]="art[c].colour" /></div>
-            <span class="cat-name">{{ c }} <app-icon name="arrow" [size]="16" /></span>
+        @for (c of cats(); track c.name) {
+          <a class="cat" routerLink="/shop" [queryParams]="{ category: c.name }">
+            <img [src]="c.photo" [alt]="c.name" loading="lazy" />
+            <span class="cat-name">{{ c.name }} <small>{{ c.count }} {{ c.count === 1 ? 'piece' : 'pieces' }}</small> <app-icon name="arrow" [size]="16" /></span>
           </a>
         }
       </div>
@@ -139,9 +134,9 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
 
     <!-- Editorial split -->
     <section class="section container split">
-      <div class="split-art" style="background:#dfe3d1">
-        <div class="sa1"><app-garment kind="jacket" colour="#8A5A34" /></div>
-        <div class="sa2"><app-garment kind="beanie" colour="#A44A2A" /></div>
+      <div class="split-art">
+        <img class="sa1" src="/photos/denim-jacket-2.jpg" alt="Classic Denim Jacket, back view" loading="lazy" />
+        <img class="sa2" src="/photos/studio-hoodie-1-sm.jpg" alt="Cloud Hoodie, front view" loading="lazy" />
       </div>
       <div class="split-copy">
         <span class="eyebrow">The cool-season edit</span>
@@ -168,19 +163,23 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
 
     .hero-art { position: relative; aspect-ratio: 1 / 1.02; }
     .blob {
-      position: absolute; inset: 6% 4%;
+      position: absolute; inset: 8% 2% 4% 10%;
       background: radial-gradient(circle at 30% 30%, #f0d2c2, #e8c4ae 45%, #dcae93);
       border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%;
       animation: morph 14s ease-in-out infinite;
     }
     @keyframes morph { 50% { border-radius: 58% 42% 55% 45% / 42% 58% 42% 58%; transform: rotate(6deg); } }
-    .float { position: absolute; filter: drop-shadow(0 30px 24px rgba(28, 26, 23, 0.18)); animation: bob 6s ease-in-out infinite; }
-    .f1 { width: 52%; height: 58%; left: 10%; top: 12%; }
-    .f2 { width: 36%; height: 44%; right: 6%; top: 8%; animation-delay: -2s; }
-    .f3 { width: 40%; height: 34%; right: 10%; bottom: 6%; animation-delay: -4s; }
-    @keyframes bob { 50% { transform: translateY(-14px) rotate(-1.5deg); } }
+    .ph { position: absolute; display: block; overflow: hidden; border-radius: 22px; box-shadow: var(--shadow-lg); background: var(--cream); }
+    .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 1s var(--ease); }
+    .ph:hover img { transform: scale(1.05); }
+    .big { width: 56%; height: 82%; left: 16%; top: 6%; animation: rise 1s var(--ease) both; }
+    .big img { opacity: 0; transition: opacity 1.2s ease, transform 1s var(--ease); }
+    .big img.on { opacity: 1; }
+    .small { width: 30%; height: 40%; }
+    .s1 { right: 2%; top: 2%; transform: rotate(4deg); animation: rise 1s var(--ease) both 0.15s; }
+    .s2 { right: 6%; bottom: 4%; transform: rotate(-5deg); animation: rise 1s var(--ease) both 0.3s; }
     .price-tag {
-      position: absolute; left: 4%; bottom: 14%;
+      position: absolute; left: 2%; bottom: 10%; z-index: 2;
       display: grid; place-items: center; width: 118px; height: 118px;
       border-radius: 50%; background: var(--ink); color: var(--paper);
       transform: rotate(-12deg); box-shadow: var(--shadow);
@@ -189,10 +188,6 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
     .price-tag span { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: -26px; opacity: 0.7; }
     .price-tag strong { font-family: var(--font-display); font-size: 30px; font-weight: 500; margin-top: 4px; }
     @keyframes spin-in { from { transform: rotate(-90deg) scale(0.4); opacity: 0; } }
-    .swatches { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; gap: 8px; padding: 8px; border-radius: 999px; background: rgba(251, 248, 243, 0.9); box-shadow: var(--shadow-sm); }
-    .swatches button { width: 22px; height: 22px; padding: 0; border: 0; border-radius: 50%; transition: transform 0.2s; }
-    .swatches button.on { box-shadow: 0 0 0 2px var(--paper), 0 0 0 3.5px var(--ink); }
-    .swatches button:hover { transform: scale(1.15); }
 
     /* Ticker */
     .ticker { overflow: hidden; padding: 18px 0; background: var(--clay); color: var(--white); transform: rotate(-1.2deg) scale(1.02); }
@@ -207,11 +202,13 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
     .see-all { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; white-space: nowrap; border-bottom: 1.5px solid var(--ink); padding-bottom: 2px; }
     .see-all:hover { color: var(--clay); border-color: var(--clay); }
 
-    .cats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-    .cat { position: relative; display: grid; place-items: center; aspect-ratio: 3 / 4; padding: 18px 18px 56px; border-radius: var(--radius); overflow: hidden; }
-    .cat-art { width: 82%; height: 100%; transition: transform 0.6s var(--ease); filter: drop-shadow(0 14px 14px rgba(28, 26, 23, 0.12)); }
-    .cat:hover .cat-art { transform: translateY(-6px) scale(1.06); }
-    .cat-name { position: absolute; left: 16px; right: 16px; bottom: 14px; display: flex; align-items: center; justify-content: space-between; font-weight: 600; }
+    .cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .cat { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: var(--radius); overflow: hidden; background: var(--cream); color: var(--white); }
+    .cat img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 0.8s var(--ease); }
+    .cat::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.65), transparent 50%); }
+    .cat:hover img { transform: scale(1.06); }
+    .cat-name { position: absolute; z-index: 1; left: 18px; right: 18px; bottom: 16px; display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 26px; }
+    .cat-name small { font-family: var(--font-body); font-size: 13px; opacity: 0.8; margin-right: auto; }
 
     .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
     .sk { aspect-ratio: 4 / 5.6; }
@@ -232,13 +229,14 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
     /* Split */
     .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding-bottom: 24px; }
     .split-art { position: relative; aspect-ratio: 1 / 1; border-radius: var(--radius-lg); overflow: hidden; }
-    .sa1 { position: absolute; width: 58%; height: 66%; left: 10%; top: 14%; filter: drop-shadow(0 26px 22px rgba(28, 26, 23, 0.16)); }
-    .sa2 { position: absolute; width: 34%; height: 36%; right: 8%; bottom: 10%; transform: rotate(10deg); filter: drop-shadow(0 18px 16px rgba(28, 26, 23, 0.16)); }
+    .split-art { background: #dfe3d1; }
+    .sa1 { position: absolute; width: 62%; height: 84%; left: 8%; top: 8%; object-fit: cover; border-radius: 20px; box-shadow: var(--shadow-lg); }
+    .sa2 { position: absolute; width: 36%; height: 46%; right: 6%; bottom: 8%; object-fit: cover; object-position: center 20%; border-radius: 18px; transform: rotate(5deg); box-shadow: var(--shadow-lg); }
     .split-copy { display: grid; gap: 18px; justify-items: start; }
     .split-copy p { max-width: 440px; font-size: 17px; }
 
     @media (max-width: 1080px) {
-      .cats { grid-template-columns: repeat(3, 1fr); }
+      .cats { grid-template-columns: repeat(2, 1fr); }
       .grid { gap: 24px 14px; }
     }
     @media (max-width: 860px) {
@@ -253,7 +251,10 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
       .lede { font-size: 16px; }
       .stats { gap: 20px; }
       .stats dt { font-size: 26px; }
-      .cats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .cats { gap: 12px; }
+      .cat-name { font-size: 20px; left: 12px; right: 12px; bottom: 12px; }
+      .cat-name small { display: none; }
+      .cat-name app-icon { margin-left: auto; }
       .section-head { flex-direction: column; align-items: start; }
       .ticker-track { font-size: 22px; }
       .price-tag { width: 92px; height: 92px; }
@@ -264,21 +265,28 @@ const CATEGORY_ART: Record<Category, { kind: GarmentKind; colour: string; bg: st
 })
 export class Home {
   protected readonly shop = inject(ProductsService);
-  protected readonly categories = CATEGORIES;
-  protected readonly art = CATEGORY_ART;
-  protected readonly heroColours = ['#D8C8AC', '#2F4A3A', '#B4532E', '#26324A'];
-  protected readonly heroColour = signal('#D8C8AC');
+  protected readonly heroPhotos = ['/photos/sunday-hoodie-3.jpg', '/photos/white-tiered-dress-1.jpg', '/photos/denim-jacket-1.jpg', '/photos/pleated-party-skirt-3.jpg'];
+  protected readonly heroIndex = signal(0);
+  /** Categories that have clothes, each shown with the photo of its first piece. */
+  protected readonly cats = computed(() =>
+    CATEGORIES.map((name) => {
+      const items = this.shop.products().filter((p) => p.category === name);
+      return { name, count: items.length, photo: smallPhoto(items[0]?.photos[0]?.src ?? '') };
+    }).filter((c) => c.count),
+  );
   protected readonly tickerWords = ['Nothing over R5', 'Soft cotton', 'Free delivery from R10', 'Made for Mzansi', 'New drops every Friday'];
 
-  protected readonly lowest = computed(() => Math.min(...this.shop.products().map((p) => p.price), 99));
+  protected readonly lowest = computed(() => {
+    const prices = this.shop.products().map((p) => p.price);
+    return prices.length ? Math.min(...prices) : 0;
+  });
   protected readonly count = computed(() => this.shop.products().length);
   protected readonly featured = computed(() => this.shop.featured().slice(0, 8));
   protected readonly newIn = computed(() => this.shop.newIn().slice(0, 4));
 
   constructor() {
-    // The hoodie in the hero slowly changes colour.
-    let i = 0;
-    const timer = setInterval(() => this.heroColour.set(this.heroColours[++i % this.heroColours.length]), 3200);
+    // The big hero photo slowly cross-fades between pieces.
+    const timer = setInterval(() => this.heroIndex.set((this.heroIndex() + 1) % this.heroPhotos.length), 4500);
     inject(DestroyRef).onDestroy(() => clearInterval(timer));
   }
 }

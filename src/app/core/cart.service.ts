@@ -1,5 +1,5 @@
 import { Injectable, computed, effect, signal } from '@angular/core';
-import { CartLine, Colour, Product, shippingFor } from './models';
+import { CartLine, Colour, Product, shippingFor, smallPhoto } from './models';
 
 const CART_KEY = 'siya-bag';
 const WISH_KEY = 'siya-wishlist';
@@ -48,7 +48,7 @@ export class CartService {
       }
       return [
         ...lines,
-        { productId: product.id, name: product.name, kind: product.kind, colour, size, price: product.price, qty },
+        { productId: product.id, name: product.name, kind: product.kind, image: smallPhoto(product.photos[0]?.src ?? ''), colour, size, price: product.price, qty },
       ];
     });
   }
