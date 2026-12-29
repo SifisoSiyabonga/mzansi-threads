@@ -1,0 +1,186 @@
+import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { ActivatedRoute, Router } from '@angular/router';
+import { ProductsService } from '../core/products.service';
+import { CATEGORIES, MAX_PRICE_CENTS } from '../core/models';
+import { ProductCard } from '../shared/product-card';
+import { Icon, RandPipe } from '../shared/ui';
+
+type Sort = 'featured' | 'low' | 'high' | 'new';
+const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size'];
+
+@Component({
+  selector: 'app-shop',
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [ProductCard, Icon, RandPipe],
+  template: `
+    <section class="container page">
+      <header class="head">
+        <span class="eyebrow">{{ sale() ? 'On sale' : 'The collection' }}</span>
+        <h1 class="page-title">{{ heading() }}</h1>
+        @if (q()) {
+          <p class="muted">Results for “{{ q() }}” <button type="button" class="clear-q" (click)="set({ q: null })">Clear search</button></p>
+        }
+      </header>
+
+      <div class="cat-row" role="group" aria-label="Category">
+        <button type="button" class="chip" [class.active]="!category()" (click)="set({ category: null })">All</button>
+        @for (c of categories; track c) {
+          <button type="button" class="chip" [class.active]="category() === c" (click)="set({ category: c })">{{ c }}</button>
+        }
+      </div>
+
+      <div class="toolbar">
+        <button type="button" class="btn btn-ghost btn-sm filter-btn" (click)="filtersOpen.set(!filtersOpen())" [attr.aria-expanded]="filtersOpen()">
+          <app-icon name="filter" [size]="18" /> Filters @if (activeFilters()) { ({{ activeFilters() }}) }
+        </button>
+        <span class="muted count">{{ results().length }} {{ results().length === 1 ? 'piece' : 'pieces' }}</span>
+        <label class="sort">
+          <span class="muted">Sort</span>
+          <select class="select" [value]="sort()" (change)="set({ sort: $any($event.target).value })">
+            <option value="featured">Featured</option>
+            <option value="new">Newest</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="layout" [class.open]="filtersOpen()">
+        <aside class="filters" aria-label="Filters">
+          <div class="f-group">
+            <h3>Size</h3>
+            <div class="sizes">
+              @for (s of sizes; track s) {
+                <button type="button" class="size" [class.active]="size() === s" (click)="set({ size: size() === s ? null : s })" [attr.aria-pressed]="size() === s">{{ s }}</button>
+              }
+            </div>
+          </div>
+          <div class="f-group">
+            <h3>Max price <strong>{{ maxPrice() | rand }}</strong></h3>
+            <input type="range" min="50" [max]="maxCap" step="10" [value]="maxPrice()"
+                   (input)="maxPrice.set(+$any($event.target).value)" aria-label="Maximum price" />
+            <div class="range-labels muted"><span>R0.50</span><span>R5.00</span></div>
+          </div>
+          <div class="f-group">
+            <label class="check">
+              <input type="checkbox" [checked]="sale()" (change)="set({ sale: $any($event.target).checked ? 1 : null })" />
+              <span>On sale only</span>
+            </label>
+          </div>
+          @if (activeFilters()) {
+            <button type="button" class="btn btn-ghost btn-sm" (click)="reset()">Clear all filters</button>
+          }
+        </aside>
+
+        <div class="results">
+          @if (shop.loading()) {
+            <div class="grid">@for (n of [1, 2, 3, 4, 5, 6]; track n) { <div class="skeleton sk"></div> }</div>
+          } @else if (shop.error()) {
+            <p class="alert">{{ shop.error() }}</p>
+          } @else if (results().length) {
+            <div class="grid">
+              @for (p of results(); track p.id) { <app-product-card [product]="p" /> }
+            </div>
+          } @else {
+            <div class="none">
+              <h2>Nothing matches… yet</h2>
+              <p class="muted">Try another size, a higher price or a different search.</p>
+              <button type="button" class="btn" (click)="reset()">Clear filters</button>
+            </div>
+          }
+        </div>
+      </div>
+    </section>
+  `,
+  styles: `
+    .head { display: grid; gap: 10px; margin-bottom: 28px; }
+    .clear-q { border: 0; background: none; padding: 0 0 0 6px; text-decoration: underline; text-underline-offset: 3px; color: var(--clay); }
+    .cat-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .toolbar { display: flex; align-items: center; gap: 16px; padding: 14px 0; margin-bottom: 28px; border-block: 1px solid var(--line); }
+    .count { margin-right: auto; font-size: 14px; }
+    .sort { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+    .sort .select { min-height: 40px; width: auto; padding: 6px 12px; font-size: 14px; }
+    .layout { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
+    .filters { position: sticky; top: calc(var(--header-h) + 20px); display: grid; gap: 28px; }
+    .f-group h3 { display: flex; justify-content: space-between; margin-bottom: 14px; font-family: var(--font-body); font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    .f-group h3 strong { letter-spacing: 0; color: var(--clay); }
+    .sizes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .size { min-width: 46px; height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); font-size: 14px; font-weight: 500; transition: all 0.2s; }
+    .size:hover { border-color: var(--ink); }
+    .size.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    input[type='range'] { width: 100%; accent-color: var(--clay); }
+    .range-labels { display: flex; justify-content: space-between; font-size: 12px; }
+    .check { display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 500; }
+    .check input { width: 18px; height: 18px; accent-color: var(--clay); }
+    .filter-btn { display: none; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 20px; }
+    .sk { aspect-ratio: 4 / 5.6; }
+    .none { display: grid; justify-items: start; gap: 14px; padding: 48px 0; }
+    .none h2 { font-size: 36px; }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .filter-btn { display: inline-flex; }
+      .filters { position: static; display: none; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+      .layout.open .filters { display: grid; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
+    }
+    @media (max-width: 600px) {
+      .sort span { display: none; }
+      .toolbar { gap: 10px; }
+    }
+  `,
+})
+export class Shop {
+  protected readonly shop = inject(ProductsService);
+  private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
+
+  protected readonly categories = CATEGORIES;
+  protected readonly sizes = SIZES;
+  protected readonly maxCap = MAX_PRICE_CENTS;
+  protected readonly filtersOpen = signal(false);
+  protected readonly maxPrice = signal(MAX_PRICE_CENTS);
+
+  private readonly params = toSignal(this.route.queryParamMap, { requireSync: true });
+  protected readonly category = computed(() => this.params().get('category'));
+  protected readonly size = computed(() => this.params().get('size'));
+  protected readonly sale = computed(() => this.params().get('sale') === '1');
+  protected readonly q = computed(() => (this.params().get('q') ?? '').trim());
+  protected readonly sort = computed(() => (this.params().get('sort') as Sort) || 'featured');
+
+  protected readonly heading = computed(() => {
+    if (this.q()) return 'Search';
+    return this.category() ?? (this.sale() ? 'The sale' : 'Shop all');
+  });
+
+  protected readonly activeFilters = computed(
+    () => Number(!!this.size()) + Number(this.sale()) + Number(this.maxPrice() < MAX_PRICE_CENTS),
+  );
+
+  protected readonly results = computed(() => {
+    const q = this.q().toLowerCase();
+    const list = this.shop.products().filter((p) =>
+      (!this.category() || p.category === this.category()) &&
+      (!this.size() || p.sizes.includes(this.size()!)) &&
+      (!this.sale() || (p.was ?? 0) > p.price) &&
+      p.price <= this.maxPrice() &&
+      (!q || [p.name, p.category, p.description, ...p.colours.map((c) => c.name)].join(' ').toLowerCase().includes(q)),
+    );
+    switch (this.sort()) {
+      case 'low': return [...list].sort((a, b) => a.price - b.price);
+      case 'high': return [...list].sort((a, b) => b.price - a.price);
+      case 'new': return [...list].sort((a, b) => Number(b.badge === 'New') - Number(a.badge === 'New') || (b.createdAt ?? 0) - (a.createdAt ?? 0));
+      default: return list;
+    }
+  });
+
+  protected set(change: Record<string, string | number | null>) {
+    this.router.navigate([], { relativeTo: this.route, queryParams: change, queryParamsHandling: 'merge', replaceUrl: true });
+  }
+
+  protected reset() {
+    this.maxPrice.set(MAX_PRICE_CENTS);
+    this.set({ size: null, sale: null, q: null });
+  }
+}

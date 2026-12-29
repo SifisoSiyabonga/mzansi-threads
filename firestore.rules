@@ -1,0 +1,87 @@
+rules_version = '2';
+
+// Security rules for Siya Threads. Every read and write from the website is checked here.
+//
+//   products/{id}  the shop: anyone can look, only admins can change. Nothing costs more than R5.
+//   users/{uid}    one profile per account. Everyone starts as a customer.
+//   orders/{id}    customers see and create only their own; admins see all and move them along.
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn()
+        && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    function cents(v, max) { return v is int && v >= 0 && v <= max; }
+    function text(v, max) { return v is string && v.size() > 0 && v.size() <= max; }
+    function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+
+    // ---------- products ----------
+    match /products/{id} {
+      allow read: if true;
+      allow create, update: if isAdmin()
+        && text(request.resource.data.name, 60)
+        && text(request.resource.data.description, 400)
+        && request.resource.data.price is int
+        && request.resource.data.price >= 1
+        && request.resource.data.price <= 500           // the R5 promise
+        && (request.resource.data.was == null
+            || (request.resource.data.was is int
+                && request.resource.data.was <= 500
+                && request.resource.data.was > request.resource.data.price))
+        && request.resource.data.category in ['Tops', 'Bottoms', 'Outerwear', 'Dresses', 'Footwear', 'Accessories']
+        && request.resource.data.colours is list && request.resource.data.colours.size() >= 1 && request.resource.data.colours.size() <= 5
+        && request.resource.data.sizes is list && request.resource.data.sizes.size() >= 1;
+      allow delete: if isAdmin();
+    }
+
+    // ---------- users ----------
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'email', 'role', 'createdAt'])
+        && request.resource.data.role == 'customer'      // nobody can sign up as an admin
+        && text(request.resource.data.name, 80)
+        && request.resource.data.email == request.auth.token.email;
+      allow update: if signedIn() && request.auth.uid == uid
+        && changed().hasOnly(['name']) && text(request.resource.data.name, 80);
+      allow delete: if false;
+    }
+
+    // ---------- orders ----------
+    match /orders/{id} {
+      allow read: if signedIn() && (resource.data.userId == request.auth.uid || isAdmin());
+
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['userId', 'email', 'items', 'subtotal', 'shipping', 'total', 'address', 'status', 'createdAt'])
+        && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'placed'
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.items is list
+        && request.resource.data.items.size() >= 1 && request.resource.data.items.size() <= 30
+        && cents(request.resource.data.subtotal, 30 * 10 * 500)
+        && request.resource.data.subtotal >= 1
+        && request.resource.data.shipping in [0, 100]
+        && request.resource.data.total == request.resource.data.subtotal + request.resource.data.shipping
+        && request.resource.data.address is map
+        && text(request.resource.data.address.fullName, 80)
+        && text(request.resource.data.address.street, 120)
+        && text(request.resource.data.address.city, 60)
+        && request.resource.data.address.postalCode.matches('^[0-9]{4}$');
+
+      allow update: if
+        // Admins move an order along.
+        (isAdmin() && changed().hasOnly(['status'])
+          && request.resource.data.status in ['placed', 'packed', 'shipped', 'delivered', 'cancelled'])
+        // Customers can cancel their own order until it is packed.
+        || (signedIn() && resource.data.userId == request.auth.uid
+          && resource.data.status == 'placed'
+          && changed().hasOnly(['status'])
+          && request.resource.data.status == 'cancelled');
+
+      allow delete: if false;
+    }
+  }
+}

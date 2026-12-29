@@ -1,0 +1,145 @@
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="announce">
+  <div class="announce-track">
+    @for (n of [1, 2]; track n) {
+      <span>Nothing over R5 · Free delivery from R10 · New drops every Friday · Made for Mzansi ·&nbsp;</span>
+    }
+  </div>
+</div>
+
+<header class="header" [class.scrolled]="scrolled()">
+  <div class="container bar">
+    <button class="icon-btn menu-btn" type="button" (click)="menuOpen.set(true)" aria-label="Open menu">
+      <app-icon name="menu" />
+    </button>
+
+    <a routerLink="/" class="logo" aria-label="Siya Threads home">
+      <span class="logo-mark">S</span>
+      <span class="logo-word">Siya <em>Threads</em></span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a routerLink="/shop" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Shop all</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Tops' }">Tops</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Outerwear' }">Outerwear</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Dresses' }">Dresses</a>
+      <a routerLink="/shop" [queryParams]="{ sale: 1 }" class="sale-link">Sale</a>
+    </nav>
+
+    <div class="actions">
+      <form class="search" role="search" (submit)="$event.preventDefault(); search(q.value)">
+        <app-icon name="search" [size]="18" />
+        <input #q type="search" placeholder="Search clothes" aria-label="Search clothes" />
+      </form>
+      @if (auth.isAdmin()) {
+        <a routerLink="/admin" class="admin-pill">Admin</a>
+      }
+      <a routerLink="/wishlist" class="icon-btn hide-sm" aria-label="Wishlist">
+        <app-icon name="heart" />
+        @if (cart.wishlist().length) { <span class="count soft">{{ cart.wishlist().length }}</span> }
+      </a>
+      <a [routerLink]="auth.user() ? '/orders' : '/account'" class="icon-btn hide-sm"
+         [attr.aria-label]="auth.user() ? 'My orders' : 'Sign in'">
+        <app-icon name="user" />
+      </a>
+      <button class="icon-btn bag-btn" type="button" (click)="cart.drawerOpen.set(true)"
+              [attr.aria-label]="'Bag, ' + cart.count() + ' items'">
+        <app-icon name="bag" />
+        @if (cart.count()) { <span class="count">{{ cart.count() }}</span> }
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+@if (menuOpen()) {
+  <div class="scrim" (click)="menuOpen.set(false)"></div>
+  <aside class="mobile-menu" aria-label="Menu">
+    <div class="mm-head">
+      <span class="logo-word">Siya <em>Threads</em></span>
+      <button class="icon-btn" type="button" (click)="menuOpen.set(false)" aria-label="Close menu">
+        <app-icon name="close" />
+      </button>
+    </div>
+    <form class="search mm-search" role="search" (submit)="$event.preventDefault(); search(mq.value)">
+      <app-icon name="search" [size]="18" />
+      <input #mq type="search" placeholder="Search clothes" aria-label="Search clothes" />
+    </form>
+    <nav class="mm-links">
+      <a routerLink="/shop">Shop all</a>
+      @for (c of categories; track c) {
+        <a routerLink="/shop" [queryParams]="{ category: c }">{{ c }}</a>
+      }
+      <a routerLink="/shop" [queryParams]="{ sale: 1 }" class="sale-link">Sale</a>
+    </nav>
+    <div class="mm-foot">
+      <a routerLink="/wishlist">Wishlist ({{ cart.wishlist().length }})</a>
+      @if (auth.user()) {
+        <a routerLink="/orders">My orders</a>
+        @if (auth.isAdmin()) { <a routerLink="/admin">Admin dashboard</a> }
+        <button type="button" class="link-btn" (click)="logout()">Sign out</button>
+      } @else {
+        <a routerLink="/account">Sign in or create an account</a>
+      }
+    </div>
+  </aside>
+}
+
+<app-cart-drawer />
+
+<main id="main">
+  <router-outlet />
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <p class="f-title">Good clothes.<br /><em>Tiny prices.</em></p>
+        <p class="muted">Siya Threads is a portfolio project: a full online clothing shop built with Angular and Firebase.
+          Every item costs R5 or less, and checkout is a demo, so no money is ever taken.</p>
+      </div>
+      <div class="f-cols">
+        <div>
+          <h4>Shop</h4>
+          @for (c of categories; track c) {
+            <a routerLink="/shop" [queryParams]="{ category: c }">{{ c }}</a>
+          }
+        </div>
+        <div>
+          <h4>Help</h4>
+          <a routerLink="/help" fragment="delivery">Delivery</a>
+          <a routerLink="/help" fragment="returns">Returns</a>
+          <a routerLink="/help" fragment="sizes">Size guide</a>
+          <a routerLink="/help" fragment="about">About this project</a>
+        </div>
+        <div>
+          <h4>Account</h4>
+          @if (auth.user()) {
+            <a routerLink="/orders">My orders</a>
+            <button type="button" class="link-btn" (click)="logout()">Sign out</button>
+          } @else {
+            <a routerLink="/account">Sign in</a>
+            <a routerLink="/account" [queryParams]="{ mode: 'register' }">Create account</a>
+          }
+          <a routerLink="/wishlist">Wishlist</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-word" aria-hidden="true">Siya Threads</div>
+    <div class="f-bottom">
+      <span>© {{ year }} Siya Threads · Built by Sifiso Siyabonga</span>
+      <span>Angular · Firebase · Made in Pretoria</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toasts" aria-live="polite">
+  @for (t of toasts(); track t.id) {
+    <div class="toast" [class.error]="t.kind === 'error'">
+      @if (t.kind !== 'error') { <app-icon name="check" [size]="18" /> }
+      {{ t.text }}
+    </div>
+  }
+</div>
