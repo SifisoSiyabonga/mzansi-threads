@@ -20,17 +20,17 @@
     </a>
 
     <nav class="nav" aria-label="Main">
-      <a routerLink="/shop" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Shop all</a>
-      <a routerLink="/shop" [queryParams]="{ category: 'Tops' }">Tops</a>
-      <a routerLink="/shop" [queryParams]="{ category: 'Outerwear' }">Outerwear</a>
-      <a routerLink="/shop" [queryParams]="{ category: 'Dresses' }">Dresses</a>
+      <a routerLink="/shop" [queryParams]="{ dept: 'women' }">Women</a>
+      <a routerLink="/shop" [queryParams]="{ dept: 'men' }">Men</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Footwear' }">Shoes</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Activewear' }">Activewear</a>
       <a routerLink="/shop" [queryParams]="{ sale: 1 }" class="sale-link">Sale</a>
     </nav>
 
     <div class="actions">
       <form class="search" role="search" (submit)="$event.preventDefault(); search(q.value)">
         <app-icon name="search" [size]="18" />
-        <input #q type="search" placeholder="Search clothes" aria-label="Search clothes" />
+        <input #q type="search" placeholder="Search: men, dresses, shoes…" aria-label="Search the shop" />
       </form>
       @if (auth.isAdmin()) {
         <a routerLink="/admin" class="admin-pill">Admin</a>
@@ -67,9 +67,14 @@
       <input #mq type="search" placeholder="Search clothes" aria-label="Search clothes" />
     </form>
     <nav class="mm-links">
+      <a routerLink="/shop" [queryParams]="{ dept: 'women' }">Women</a>
+      <a routerLink="/shop" [queryParams]="{ dept: 'men' }">Men</a>
+      <a routerLink="/shop" [queryParams]="{ category: 'Footwear' }">Shoes</a>
       <a routerLink="/shop">Shop all</a>
       @for (c of categories; track c) {
-        <a routerLink="/shop" [queryParams]="{ category: c }">{{ c }}</a>
+        @if (c !== 'Footwear' && c !== 'Accessories') {
+          <a routerLink="/shop" [queryParams]="{ category: c }" class="mm-small">{{ c }}</a>
+        }
       }
       <a routerLink="/shop" [queryParams]="{ sale: 1 }" class="sale-link">Sale</a>
     </nav>
@@ -103,9 +108,11 @@
       <div class="f-cols">
         <div>
           <h4>Shop</h4>
-          @for (c of categories; track c) {
-            <a routerLink="/shop" [queryParams]="{ category: c }">{{ c }}</a>
-          }
+          <a routerLink="/shop" [queryParams]="{ dept: 'women' }">Women</a>
+          <a routerLink="/shop" [queryParams]="{ dept: 'men' }">Men</a>
+          <a routerLink="/shop" [queryParams]="{ category: 'Footwear' }">Shoes</a>
+          <a routerLink="/shop" [queryParams]="{ category: 'Activewear' }">Activewear</a>
+          <a routerLink="/shop" [queryParams]="{ sale: 1 }">Sale</a>
         </div>
         <div>
           <h4>Help</h4>

@@ -3,7 +3,11 @@
 /** No item in the shop may cost more than this (R5.00). Firestore rules enforce it too. */
 export const MAX_PRICE_CENTS = 500;
 
-export const CATEGORIES = ['Tops', 'Bottoms', 'Outerwear', 'Dresses', 'Footwear', 'Accessories'] as const;
+export const CATEGORIES = ['Tops', 'Bottoms', 'Dresses', 'Outerwear', 'Activewear', 'Footwear', 'Accessories'] as const;
+
+/** Who a piece is for. Unisex pieces show in both the Men and Women departments. */
+export const GENDERS = ['Women', 'Men', 'Unisex'] as const;
+export type Gender = (typeof GENDERS)[number];
 export type Category = (typeof CATEGORIES)[number];
 
 /** The kind of garment (used for small fallback drawings, e.g. the empty bag). */
@@ -13,7 +17,7 @@ export const GARMENT_KINDS = [
 ] as const;
 export type GarmentKind = (typeof GARMENT_KINDS)[number];
 
-export const ALL_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size', '4', '5', '6', '7', '8', '9', '10'] as const;
+export const ALL_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'One size', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'] as const;
 
 export interface Colour {
   name: string;
@@ -33,6 +37,7 @@ export interface Product {
   price: number;          // cents, 1..500
   was?: number | null;    // old price in cents, for items on sale
   category: Category;
+  gender: Gender;
   kind: GarmentKind;      // only used for small drawings where there is no photo
   photos: Photo[];        // real photos from several angles, first one is the main photo
   credit?: { by: string; url: string } | null;

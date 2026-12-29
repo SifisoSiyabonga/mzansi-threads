@@ -12,8 +12,10 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 
 **For shoppers**
 - A home page with an animated hero, category tiles, favourites, new arrivals and an editorial section
-- A shop with category, size, price and sale filters, sorting, and search
-- Product pages where picking a colour recolours the garment drawing live, plus size picker, quantity and related items
+- Women, Men and Shoes departments (unisex pieces appear in both), plus Activewear and Sale
+- Smart search: "men shoes", "women dresses", "sneakers" or "black tee" all find the right pieces
+- A shop with category, size, price and sale filters and sorting
+- 44 pieces with real photos (Pexels, credited) from several angles: front, back and side, with a swipeable, zoomable gallery
 - A slide-in bag with a free-delivery progress bar. The bag and wishlist survive a refresh
 - Accounts: sign up, sign in and password reset
 - Checkout with a South African address form (demo payment, no money taken)

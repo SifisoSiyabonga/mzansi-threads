@@ -2,12 +2,12 @@ import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@a
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductsService } from '../core/products.service';
-import { CATEGORIES, MAX_PRICE_CENTS } from '../core/models';
+import { ALL_SIZES, CATEGORIES, Gender, MAX_PRICE_CENTS } from '../core/models';
+import { forGender, matchesWords, parseSearch } from '../core/search';
 import { ProductCard } from '../shared/product-card';
 import { Icon, RandPipe } from '../shared/ui';
 
 type Sort = 'featured' | 'low' | 'high' | 'new';
-const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size'];
 
 @Component({
   selector: 'app-shop',
@@ -16,17 +16,23 @@ const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size'];
   template: `
     <section class="container page">
       <header class="head">
-        <span class="eyebrow">{{ sale() ? 'On sale' : 'The collection' }}</span>
+        <span class="eyebrow">{{ sale() ? 'On sale' : gender() ? gender() + "'s department" : 'The collection' }}</span>
         <h1 class="page-title">{{ heading() }}</h1>
         @if (q()) {
           <p class="muted">Results for “{{ q() }}” <button type="button" class="clear-q" (click)="set({ q: null })">Clear search</button></p>
         }
       </header>
 
+      <div class="dept-row" role="group" aria-label="Department">
+        <button type="button" class="dept" [class.active]="!gender()" (click)="set({ dept: null })">Everyone</button>
+        <button type="button" class="dept" [class.active]="gender() === 'Women'" (click)="set({ dept: 'women' })">Women</button>
+        <button type="button" class="dept" [class.active]="gender() === 'Men'" (click)="set({ dept: 'men' })">Men</button>
+      </div>
+
       <div class="cat-row" role="group" aria-label="Category">
         <button type="button" class="chip" [class.active]="!category()" (click)="set({ category: null })">All</button>
-        @for (c of categories; track c) {
-          <button type="button" class="chip" [class.active]="category() === c" (click)="set({ category: c })">{{ c }}</button>
+        @for (c of categories(); track c.name) {
+          <button type="button" class="chip" [class.active]="category() === c.name" (click)="set({ category: c.name })">{{ c.name === 'Footwear' ? 'Shoes' : c.name }} <small>{{ c.count }}</small></button>
         }
       </div>
 
@@ -51,7 +57,7 @@ const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size'];
           <div class="f-group">
             <h3>Size</h3>
             <div class="sizes">
-              @for (s of sizes; track s) {
+              @for (s of sizes(); track s) {
                 <button type="button" class="size" [class.active]="size() === s" (click)="set({ size: size() === s ? null : s })" [attr.aria-pressed]="size() === s">{{ s }}</button>
               }
             </div>
@@ -96,7 +102,11 @@ const SIZES = ['XS', 'S', 'M', 'L', 'XL', 'One size'];
   styles: `
     .head { display: grid; gap: 10px; margin-bottom: 28px; }
     .clear-q { border: 0; background: none; padding: 0 0 0 6px; text-decoration: underline; text-underline-offset: 3px; color: var(--clay); }
+    .dept-row { display: flex; gap: 6px; margin-bottom: 16px; padding: 4px; width: fit-content; border-radius: 999px; background: var(--cream); }
+    .dept { min-height: 42px; padding: 0 22px; border: 0; border-radius: 999px; background: none; font-weight: 600; color: var(--muted); transition: all 0.25s var(--ease); }
+    .dept.active { background: var(--ink); color: var(--paper); }
     .cat-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .chip small { opacity: 0.6; font-size: 12px; }
     .toolbar { display: flex; align-items: center; gap: 16px; padding: 14px 0; margin-bottom: 28px; border-block: 1px solid var(--line); }
     .count { margin-right: auto; font-size: 14px; }
     .sort { display: flex; align-items: center; gap: 10px; font-size: 14px; }
@@ -136,22 +146,40 @@ export class Shop {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
 
-  protected readonly categories = CATEGORIES;
-  protected readonly sizes = SIZES;
   protected readonly maxCap = MAX_PRICE_CENTS;
   protected readonly filtersOpen = signal(false);
   protected readonly maxPrice = signal(MAX_PRICE_CENTS);
 
   private readonly params = toSignal(this.route.queryParamMap, { requireSync: true });
-  protected readonly category = computed(() => this.params().get('category'));
+  private readonly search = computed(() => parseSearch(this.q()));
+  /** Department from the address (?dept=men) or from the search words ("men shoes"). */
+  protected readonly gender = computed<Gender | null>(() => {
+    const d = (this.params().get('dept') ?? '').toLowerCase();
+    return d === 'men' ? 'Men' : d === 'women' ? 'Women' : this.search().gender;
+  });
+  protected readonly category = computed(() => this.params().get('category') ?? this.search().category);
+  /** Categories that have pieces in the chosen department, with how many. */
+  protected readonly categories = computed(() =>
+    CATEGORIES.map((name) => ({ name, count: this.shop.products().filter((p) => p.category === name && forGender(p, this.gender())).length }))
+      .filter((c) => c.count),
+  );
+  /** Only the sizes that pieces in view actually come in (clothes sizes, then shoe sizes). */
+  protected readonly sizes = computed(() => {
+    const used = new Set(this.shop.products().filter((p) => forGender(p, this.gender()) && (!this.category() || p.category === this.category())).flatMap((p) => p.sizes));
+    return ALL_SIZES.filter((s) => used.has(s));
+  });
   protected readonly size = computed(() => this.params().get('size'));
   protected readonly sale = computed(() => this.params().get('sale') === '1');
   protected readonly q = computed(() => (this.params().get('q') ?? '').trim());
   protected readonly sort = computed(() => (this.params().get('sort') as Sort) || 'featured');
 
   protected readonly heading = computed(() => {
+    const cat = this.category() === 'Footwear' ? 'Shoes' : this.category();
+    const g = this.gender();
+    if (cat) return g ? `${g}'s ${cat.toLowerCase()}` : cat;
+    if (g) return g === 'Men' ? "Men's clothing & shoes" : "Women's clothing & shoes";
     if (this.q()) return 'Search';
-    return this.category() ?? (this.sale() ? 'The sale' : 'Shop all');
+    return this.sale() ? 'The sale' : 'Shop all';
   });
 
   protected readonly activeFilters = computed(
@@ -159,13 +187,14 @@ export class Shop {
   );
 
   protected readonly results = computed(() => {
-    const q = this.q().toLowerCase();
+    const words = this.search().words;
     const list = this.shop.products().filter((p) =>
+      forGender(p, this.gender()) &&
       (!this.category() || p.category === this.category()) &&
       (!this.size() || p.sizes.includes(this.size()!)) &&
       (!this.sale() || (p.was ?? 0) > p.price) &&
       p.price <= this.maxPrice() &&
-      (!q || [p.name, p.category, p.description, ...p.colours.map((c) => c.name)].join(' ').toLowerCase().includes(q)),
+      matchesWords(p, words),
     );
     switch (this.sort()) {
       case 'low': return [...list].sort((a, b) => a.price - b.price);
@@ -181,6 +210,6 @@ export class Shop {
 
   protected reset() {
     this.maxPrice.set(MAX_PRICE_CENTS);
-    this.set({ size: null, sale: null, q: null });
+    this.set({ size: null, sale: null, q: null, category: null, dept: null });
   }
 }

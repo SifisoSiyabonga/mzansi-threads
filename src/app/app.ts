@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, HostListener, inject, signal } from '@angular/core';
-import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
+import { NavigationEnd, Router, RouterLink, RouterOutlet } from '@angular/router';
 import { filter } from 'rxjs';
 import { AuthService } from './core/auth.service';
 import { CartService } from './core/cart.service';
@@ -10,7 +10,7 @@ import { Icon, ToastService } from './shared/ui';
 @Component({
   selector: 'app-root',
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, Icon, CartDrawer],
+  imports: [RouterOutlet, RouterLink, Icon, CartDrawer],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

@@ -58,6 +58,18 @@ import { Icon, RandPipe } from '../shared/ui';
       </div>
     </div>
 
+    <!-- Departments -->
+    <section class="section container depts-wrap">
+      <div class="depts">
+        @for (d of depts; track d.label) {
+          <a class="dept" routerLink="/shop" [queryParams]="d.query">
+            <img [src]="d.photo" [alt]="d.label" loading="lazy" />
+            <span class="dept-label"><small>Shop</small>{{ d.label }} <app-icon name="arrow" [size]="20" /></span>
+          </a>
+        }
+      </div>
+    </section>
+
     <!-- Categories -->
     <section class="section container">
       <div class="section-head">
@@ -71,7 +83,7 @@ import { Icon, RandPipe } from '../shared/ui';
         @for (c of cats(); track c.name) {
           <a class="cat" routerLink="/shop" [queryParams]="{ category: c.name }">
             <img [src]="c.photo" [alt]="c.name" loading="lazy" />
-            <span class="cat-name">{{ c.name }} <small>{{ c.count }} {{ c.count === 1 ? 'piece' : 'pieces' }}</small> <app-icon name="arrow" [size]="16" /></span>
+            <span class="cat-name">{{ c.name === 'Footwear' ? 'Shoes' : c.name }} <small>{{ c.count }} {{ c.count === 1 ? 'piece' : 'pieces' }}</small> <app-icon name="arrow" [size]="16" /></span>
           </a>
         }
       </div>
@@ -202,7 +214,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .see-all { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; white-space: nowrap; border-bottom: 1.5px solid var(--ink); padding-bottom: 2px; }
     .see-all:hover { color: var(--clay); border-color: var(--clay); }
 
-    .cats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .cat { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: var(--radius); overflow: hidden; background: var(--cream); color: var(--white); }
     .cat img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 0.8s var(--ease); }
     .cat::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.65), transparent 50%); }
@@ -210,6 +222,15 @@ import { Icon, RandPipe } from '../shared/ui';
     .cat-name { position: absolute; z-index: 1; left: 18px; right: 18px; bottom: 16px; display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-size: 26px; }
     .cat-name small { font-family: var(--font-body); font-size: 13px; opacity: 0.8; margin-right: auto; }
 
+    .depts-wrap { padding-top: 72px; }
+    .depts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .dept { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--radius-lg); overflow: hidden; background: var(--cream); color: var(--white); }
+    .dept img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 1s var(--ease); }
+    .dept::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.7), transparent 55%); }
+    .dept:hover img { transform: scale(1.05); }
+    .dept-label { position: absolute; z-index: 1; left: 24px; right: 24px; bottom: 22px; display: flex; align-items: flex-end; gap: 10px; font-family: var(--font-display); font-size: clamp(30px, 3.4vw, 46px); line-height: 1; }
+    .dept-label small { position: absolute; top: -22px; font-family: var(--font-body); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; }
+    .dept-label app-icon { margin-left: auto; margin-bottom: 6px; }
     .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
     .sk { aspect-ratio: 4 / 5.6; }
     .empty { padding: 40px 0; }
@@ -237,6 +258,8 @@ import { Icon, RandPipe } from '../shared/ui';
 
     @media (max-width: 1080px) {
       .cats { grid-template-columns: repeat(2, 1fr); }
+      .depts { grid-template-columns: 1fr 1fr; }
+      .dept:last-child { grid-column: span 2; aspect-ratio: 2 / 1; }
       .grid { gap: 24px 14px; }
     }
     @media (max-width: 860px) {
@@ -267,6 +290,11 @@ export class Home {
   protected readonly shop = inject(ProductsService);
   protected readonly heroPhotos = ['/photos/sunday-hoodie-3.jpg', '/photos/white-tiered-dress-1.jpg', '/photos/denim-jacket-1.jpg', '/photos/pleated-party-skirt-3.jpg'];
   protected readonly heroIndex = signal(0);
+  protected readonly depts = [
+    { label: 'Women', query: { dept: 'women' }, photo: '/photos/coral-mini-dress-1-sm.jpg' },
+    { label: 'Men', query: { dept: 'men' }, photo: '/photos/olive-bomber-jacket-1-sm.jpg' },
+    { label: 'Shoes', query: { category: 'Footwear' }, photo: '/photos/tan-strappy-heels-1-sm.jpg' },
+  ];
   /** Categories that have clothes, each shown with the photo of its first piece. */
   protected readonly cats = computed(() =>
     CATEGORIES.map((name) => {

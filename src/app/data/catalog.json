@@ -44,7 +44,8 @@
    "Brushed cotton fleece",
    "Relaxed fit with dropped shoulders",
    "Ribbed cuffs and hem"
-  ]
+  ],
+  "gender": "Women"
  },
  {
   "id": "cloud-hoodie",
@@ -86,7 +87,8 @@
    "Cotton-blend loopback",
    "Regular fit",
    "Lined hood"
-  ]
+  ],
+  "gender": "Men"
  },
  {
   "id": "classic-denim-jacket",
@@ -132,7 +134,8 @@
    "100% cotton denim",
    "Oversized fit",
    "Button front and chest pockets"
-  ]
+  ],
+  "gender": "Unisex"
  },
  {
   "id": "butterfly-print-shirt",
@@ -182,7 +185,8 @@
    "Cotton poplin",
    "Boxy oversized fit",
    "Large back print"
-  ]
+  ],
+  "gender": "Men"
  },
  {
   "id": "boxy-oversized-tee",
@@ -233,7 +237,8 @@
    "Heavy cotton, 240 gsm",
    "Oversized fit",
    "Ribbed crew neck"
-  ]
+  ],
+  "gender": "Women"
  },
  {
   "id": "dusty-rose-tee",
@@ -284,7 +289,8 @@
    "Garment-dyed cotton",
    "Oversized fit",
    "Dropped shoulders"
-  ]
+  ],
+  "gender": "Unisex"
  },
  {
   "id": "little-black-dress",
@@ -334,7 +340,8 @@
    "Stretch jersey",
    "Halter neck, open back",
    "Knee length"
-  ]
+  ],
+  "gender": "Women"
  },
  {
   "id": "white-tiered-dress",
@@ -385,7 +392,8 @@
    "Cotton with broderie trim",
    "Puff sleeves, tie front",
    "Midi length"
-  ]
+  ],
+  "gender": "Women"
  },
  {
   "id": "straight-leg-jeans",
@@ -436,7 +444,8 @@
    "Rigid cotton denim",
    "High rise, straight leg",
    "Five pockets"
-  ]
+  ],
+  "gender": "Women"
  },
  {
   "id": "metallic-pleated-skirt",
@@ -486,6 +495,1681 @@
    "Metallic pleated satin",
    "Elastic waist",
    "Midi length"
+  ],
+  "gender": "Women"
+ },
+ {
+  "id": "olive-bomber-jacket",
+  "name": "Olive Bomber Jacket",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "jacket",
+  "description": "A classic olive bomber with a padded body and ribbed collar, cuffs and hem. Throw it over a hoodie when the wind picks up.",
+  "photos": [
+   {
+    "src": "/photos/olive-bomber-jacket-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/olive-bomber-jacket-2.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/olive-bomber-jacket-3.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Tony Schnagl",
+   "url": "https://www.pexels.com/photo/5592273/"
+  },
+  "colours": [
+   {
+    "name": "Olive",
+    "hex": "#55583A"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Nylon shell, light padding",
+   "Ribbed collar and cuffs",
+   "Zip front, two side pockets"
+  ]
+ },
+ {
+  "id": "essential-white-tee-men",
+  "name": "Essential White Tee",
+  "price": 220,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A clean, mid-weight white tee with a regular fit. The base layer every wardrobe needs.",
+  "photos": [
+   {
+    "src": "/photos/essential-white-tee-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/essential-white-tee-2.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/essential-white-tee-3.jpg",
+    "view": "Back close-up"
+   },
+   {
+    "src": "/photos/essential-white-tee-4.jpg",
+    "view": "Front close-up"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311248/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F3F1EC"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "100% cotton, 180 gsm",
+   "Regular fit",
+   "Ribbed crew neck"
+  ]
+ },
+ {
+  "id": "stone-polo-shirt",
+  "name": "Stone Polo Shirt",
+  "price": 350,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A relaxed knit polo in a soft stone shade. Smart enough for lunch, easy enough for the weekend.",
+  "photos": [
+   {
+    "src": "/photos/stone-polo-shirt-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/stone-polo-shirt-3.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/stone-polo-shirt-2.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/stone-polo-shirt-4.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Pavel Danilyuk",
+   "url": "https://www.pexels.com/photo/8422375/"
+  },
+  "colours": [
+   {
+    "name": "Stone",
+    "hex": "#D9CFC4"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Cotton piqué",
+   "Relaxed fit",
+   "Open collar"
+  ]
+ },
+ {
+  "id": "brick-longline-tee",
+  "name": "Brick Longline Tee",
+  "price": 260,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A longer-length tee in a warm brick red with a curved hem. Looks best with light denim.",
+  "photos": [
+   {
+    "src": "/photos/brick-longline-tee-2.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/brick-longline-tee-3.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/brick-longline-tee-1.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/brick-longline-tee-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Jonathan Borba",
+   "url": "https://www.pexels.com/photo/19456417/"
+  },
+  "colours": [
+   {
+    "name": "Brick",
+    "hex": "#B5524A"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton jersey",
+   "Longline cut, curved hem",
+   "Crew neck"
+  ]
+ },
+ {
+  "id": "light-wash-denim-jacket-men",
+  "name": "Light Wash Denim Jacket",
+  "price": 480,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "jacket",
+  "description": "A light-wash denim jacket with a regular fit and two chest pockets. Wear it open over a tee.",
+  "photos": [
+   {
+    "src": "/photos/light-wash-denim-jacket-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/light-wash-denim-jacket-2.jpg",
+    "view": "Open"
+   },
+   {
+    "src": "/photos/light-wash-denim-jacket-3.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/light-wash-denim-jacket-4.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Jonathan Borba",
+   "url": "https://www.pexels.com/photo/19456426/"
+  },
+  "colours": [
+   {
+    "name": "Light Wash",
+    "hex": "#8EA9C8"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "100% cotton denim",
+   "Regular fit",
+   "Button front"
+  ]
+ },
+ {
+  "id": "grey-short-sleeve-shirt",
+  "name": "Grey Short-Sleeve Shirt",
+  "price": 320,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A breezy short-sleeve shirt in light grey, cut with room to move. Made for hot afternoons.",
+  "photos": [
+   {
+    "src": "/photos/grey-short-sleeve-shirt-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/grey-short-sleeve-shirt-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/grey-short-sleeve-shirt-3.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Jonathan Borba",
+   "url": "https://www.pexels.com/photo/19456412/"
+  },
+  "colours": [
+   {
+    "name": "Light Grey",
+    "hex": "#C9CCD1"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton-linen blend",
+   "Relaxed fit",
+   "Button front, chest pocket"
+  ]
+ },
+ {
+  "id": "everyday-black-tee-men",
+  "name": "Everyday Black Tee",
+  "price": 220,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A soft black tee with a comfortable regular fit, available up to 3XL.",
+  "photos": [
+   {
+    "src": "/photos/everyday-black-tee-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/everyday-black-tee-2.jpg",
+    "view": "Seated"
+   },
+   {
+    "src": "/photos/everyday-black-tee-3.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Jonathan Borba",
+   "url": "https://www.pexels.com/photo/19456411/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1F1E1C"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton jersey",
+   "Regular fit",
+   "Crew neck"
+  ]
+ },
+ {
+  "id": "black-tailored-blazer",
+  "name": "Black Tailored Blazer",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "jacket",
+  "description": "A sharp single-breasted black blazer with a slim cut. For matric dance, weddings and big days.",
+  "photos": [
+   {
+    "src": "/photos/black-tailored-blazer-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/black-tailored-blazer-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/black-tailored-blazer-3.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/black-tailored-blazer-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "mohamed abdelghaffar",
+   "url": "https://www.pexels.com/photo/33290972/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1A"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Polyester-viscose suiting",
+   "Slim fit, single-breasted",
+   "Notch lapels"
+  ]
+ },
+ {
+  "id": "denim-trucker-jacket",
+  "name": "Denim Trucker Jacket",
+  "price": 450,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Unisex",
+  "kind": "jacket",
+  "description": "A classic trucker jacket in mid-wash denim. Fits everyone and goes with everything.",
+  "photos": [
+   {
+    "src": "/photos/denim-trucker-jacket-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/denim-trucker-jacket-2.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/denim-trucker-jacket-3.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/denim-trucker-jacket-4.jpg",
+    "view": "Movement"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/6764725/"
+  },
+  "colours": [
+   {
+    "name": "Mid Wash",
+    "hex": "#5F86B3"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "100% cotton denim",
+   "Classic fit",
+   "Button cuffs"
+  ]
+ },
+ {
+  "id": "heavy-black-tee",
+  "name": "Heavy Black Tee",
+  "price": 280,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A thick, heavyweight black tee with a boxy fit that keeps its shape wash after wash.",
+  "photos": [
+   {
+    "src": "/photos/heavy-black-tee-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/heavy-black-tee-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558898/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#201F1D"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": false,
+  "details": [
+   "Heavy cotton, 260 gsm",
+   "Boxy fit",
+   "Dropped shoulders"
+  ]
+ },
+ {
+  "id": "grey-sports-set",
+  "name": "Grey Sports Set",
+  "price": 450,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A matching sports bra and high-waisted leggings in soft heather grey. Gym, yoga or Sunday errands.",
+  "photos": [
+   {
+    "src": "/photos/grey-sports-set-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/grey-sports-set-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/grey-sports-set-3.jpg",
+    "view": "Stretch"
+   },
+   {
+    "src": "/photos/grey-sports-set-4.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311249/"
+  },
+  "colours": [
+   {
+    "name": "Heather Grey",
+    "hex": "#B5B5B3"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Stretch cotton blend",
+   "High-waisted leggings",
+   "Removable bra pads"
+  ]
+ },
+ {
+  "id": "black-long-sleeve-top",
+  "name": "Black Long-Sleeve Top",
+  "price": 250,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A fitted long-sleeve top in soft black jersey. Layer it, tuck it, wear it everywhere.",
+  "photos": [
+   {
+    "src": "/photos/black-long-sleeve-top-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/black-long-sleeve-top-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311253/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1F1E1C"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton-elastane jersey",
+   "Slim fit",
+   "Crew neck"
+  ]
+ },
+ {
+  "id": "cream-linen-shirt",
+  "name": "Cream Linen Shirt",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "An oversized linen shirt in soft cream. Wear it buttoned, open or knotted at the waist.",
+  "photos": [
+   {
+    "src": "/photos/cream-linen-shirt-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/cream-linen-shirt-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/cream-linen-shirt-3.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Pavel Danilyuk",
+   "url": "https://www.pexels.com/photo/8422373/"
+  },
+  "colours": [
+   {
+    "name": "Cream",
+    "hex": "#EEE7DC"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "100% linen",
+   "Oversized fit",
+   "Button front"
+  ]
+ },
+ {
+  "id": "black-abaya",
+  "name": "Black Abaya",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "dress",
+  "description": "A flowing black abaya with wide sleeves, with a matching hijab. Elegant, light and easy to wear.",
+  "photos": [
+   {
+    "src": "/photos/black-abaya-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/black-abaya-2.jpg",
+    "view": "Sleeves"
+   },
+   {
+    "src": "/photos/black-abaya-3.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/black-abaya-4.jpg",
+    "view": "Movement"
+   }
+  ],
+  "credit": {
+   "by": "Pavel Danilyuk",
+   "url": "https://www.pexels.com/photo/8422388/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1B1A19"
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Soft crepe",
+   "Loose, flowing fit",
+   "Matching hijab included"
+  ]
+ },
+ {
+  "id": "lavender-tracksuit",
+  "name": "Lavender Tracksuit",
+  "price": 500,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "hoodie",
+  "description": "A cosy two-piece tracksuit in lavender: an oversized sweatshirt and matching joggers.",
+  "photos": [
+   {
+    "src": "/photos/lavender-tracksuit-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/lavender-tracksuit-2.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/lavender-tracksuit-3.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/lavender-tracksuit-4.jpg",
+    "view": "Detail"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311671/"
+  },
+  "colours": [
+   {
+    "name": "Lavender",
+    "hex": "#A493C7"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Brushed cotton fleece",
+   "Oversized top, tapered joggers",
+   "Elastic waist"
+  ]
+ },
+ {
+  "id": "yellow-sweatshirt",
+  "name": "Lemon Long-Sleeve Top",
+  "price": 350,
+  "was": 420,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A soft lemon long-sleeve top with a scoop neck. Bright, easy and made for layering.",
+  "photos": [
+   {
+    "src": "/photos/yellow-sweatshirt-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/yellow-sweatshirt-2.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/yellow-sweatshirt-3.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/yellow-sweatshirt-4.jpg",
+    "view": "Portrait"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311658/"
+  },
+  "colours": [
+   {
+    "name": "Lemon",
+    "hex": "#E7D87A"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Cotton jersey",
+   "Relaxed fit",
+   "Scoop neck"
+  ]
+ },
+ {
+  "id": "grey-hoodie-set",
+  "name": "Grey Hoodie Set",
+  "price": 480,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "hoodie",
+  "description": "A matching grey hoodie and joggers. Lounge-ready, errand-ready, everything-ready.",
+  "photos": [
+   {
+    "src": "/photos/grey-hoodie-set-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/grey-hoodie-set-2.jpg",
+    "view": "Seated"
+   },
+   {
+    "src": "/photos/grey-hoodie-set-3.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311663/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#B8B8B6"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton fleece",
+   "Oversized hoodie",
+   "Cuffed joggers"
+  ]
+ },
+ {
+  "id": "black-active-set",
+  "name": "Black Active Set",
+  "price": 420,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A sleek black sports bra and leggings set that moves with you.",
+  "photos": [
+   {
+    "src": "/photos/black-active-set-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/black-active-set-2.jpg",
+    "view": "Stretch"
+   },
+   {
+    "src": "/photos/black-active-set-3.jpg",
+    "view": "Movement"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311666/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1C"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Sweat-wicking stretch fabric",
+   "High-waisted leggings",
+   "Medium support bra"
+  ]
+ },
+ {
+  "id": "navy-tracksuit",
+  "name": "Navy Stripe Tracksuit",
+  "price": 500,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "jacket",
+  "description": "A retro navy tracksuit with white side stripes and a zip-up jacket.",
+  "photos": [
+   {
+    "src": "/photos/navy-tracksuit-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/navy-tracksuit-2.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/navy-tracksuit-3.jpg",
+    "view": "Seated"
+   },
+   {
+    "src": "/photos/navy-tracksuit-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "KoolShooters",
+   "url": "https://www.pexels.com/photo/6983049/"
+  },
+  "colours": [
+   {
+    "name": "Navy",
+    "hex": "#262C45"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Smooth tricot",
+   "Zip-up jacket",
+   "Straight-leg pants"
+  ]
+ },
+ {
+  "id": "coral-mini-dress",
+  "name": "Coral Mini Dress",
+  "price": 400,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "dress",
+  "description": "A bright coral mini dress with a softly gathered bodice. Summer, sorted.",
+  "photos": [
+   {
+    "src": "/photos/coral-mini-dress-1.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/coral-mini-dress-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/coral-mini-dress-3.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/coral-mini-dress-4.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Andrea Musto",
+   "url": "https://www.pexels.com/photo/30381008/"
+  },
+  "colours": [
+   {
+    "name": "Coral",
+    "hex": "#E57B6B"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Crinkle cotton",
+   "Mini length",
+   "Gathered bodice"
+  ]
+ },
+ {
+  "id": "camel-blazer",
+  "name": "Camel Blazer",
+  "price": 480,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "jacket",
+  "description": "A relaxed camel blazer that turns jeans and a tee into an outfit.",
+  "photos": [
+   {
+    "src": "/photos/camel-blazer-1.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/camel-blazer-2.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "VIOLA STUDIO PHOTO",
+   "url": "https://www.pexels.com/photo/31556428/"
+  },
+  "colours": [
+   {
+    "name": "Camel",
+    "hex": "#B68A5E"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Wool-look twill",
+   "Relaxed fit",
+   "Single button"
+  ]
+ },
+ {
+  "id": "mustard-tracksuit",
+  "name": "Mustard Tracksuit",
+  "price": 460,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "hoodie",
+  "description": "A warm mustard sweat set with a hoodie and wide joggers. Bold colour, easy comfort.",
+  "photos": [
+   {
+    "src": "/photos/mustard-tracksuit-1.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/mustard-tracksuit-2.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/mustard-tracksuit-3.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Elina Volkova",
+   "url": "https://www.pexels.com/photo/16297710/"
+  },
+  "colours": [
+   {
+    "name": "Mustard",
+    "hex": "#C49A45"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton fleece",
+   "Hoodie and wide joggers",
+   "Elastic cuffs"
+  ]
+ },
+ {
+  "id": "retro-court-sneakers",
+  "name": "Retro Court Sneakers",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Unisex",
+  "kind": "sneaker",
+  "description": "Chunky white court sneakers with red and navy stripes. Our most-wanted pair.",
+  "photos": [
+   {
+    "src": "/photos/retro-court-sneakers-1.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/retro-court-sneakers-2.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/retro-court-sneakers-3.jpg",
+    "view": "Angle"
+   },
+   {
+    "src": "/photos/retro-court-sneakers-4.jpg",
+    "view": "Top"
+   }
+  ],
+  "credit": {
+   "by": "Valentin Ivantsov",
+   "url": "https://www.pexels.com/photo/39516826/"
+  },
+  "colours": [
+   {
+    "name": "White / Red",
+    "hex": "#F2F0EC"
+   }
+  ],
+  "sizes": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Faux leather upper",
+   "Rubber cup sole",
+   "Padded collar"
+  ]
+ },
+ {
+  "id": "black-derby-shoes",
+  "name": "Black Derby Shoes",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Classic black lace-up derby shoes. The pair every man needs.",
+  "photos": [
+   {
+    "src": "/photos/black-derby-shoes-1.jpg",
+    "view": "Angle"
+   },
+   {
+    "src": "/photos/black-derby-shoes-2.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Lukas Blazek",
+   "url": "https://www.pexels.com/photo/292998/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1B1A19"
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Leather upper",
+   "Rubber sole",
+   "Lace-up"
+  ]
+ },
+ {
+  "id": "grey-hiking-boots",
+  "name": "Grey Hiking Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Rugged grey hiking boots with a grippy sole. Drakensberg-ready.",
+  "photos": [
+   {
+    "src": "/photos/grey-hiking-boots-1.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/grey-hiking-boots-2.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/grey-hiking-boots-3.jpg",
+    "view": "Top"
+   }
+  ],
+  "credit": {
+   "by": "丹 师",
+   "url": "https://www.pexels.com/photo/30229934/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#6E7068"
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Suede and mesh upper",
+   "Lugged rubber sole",
+   "Padded ankle"
+  ]
+ },
+ {
+  "id": "brown-suede-boots",
+  "name": "Brown Suede Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Warm brown suede lace-up boots for cool days in the city.",
+  "photos": [
+   {
+    "src": "/photos/brown-suede-boots-1.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/brown-suede-boots-2.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/brown-suede-boots-3.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/brown-suede-boots-4.jpg",
+    "view": "Angle"
+   }
+  ],
+  "credit": {
+   "by": "丹 师",
+   "url": "https://www.pexels.com/photo/30229955/"
+  },
+  "colours": [
+   {
+    "name": "Brown",
+    "hex": "#6A4A3A"
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Suede upper",
+   "Rubber sole",
+   "Lace-up"
+  ]
+ },
+ {
+  "id": "tan-leather-boots",
+  "name": "Tan Leather Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Rich tan leather boots with a chunky sole and a polished finish.",
+  "photos": [
+   {
+    "src": "/photos/tan-leather-boots-1.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/tan-leather-boots-2.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "ALOK DAS",
+   "url": "https://www.pexels.com/photo/32644166/"
+  },
+  "colours": [
+   {
+    "name": "Tan",
+    "hex": "#A0582E"
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Leather upper",
+   "Chunky rubber sole",
+   "Lace-up"
+  ]
+ },
+ {
+  "id": "tan-strappy-heels",
+  "name": "Tan Strappy Heels",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Pointed tan heels with a slim ankle strap and a block heel you can actually walk in.",
+  "photos": [
+   {
+    "src": "/photos/tan-strappy-heels-1.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/tan-strappy-heels-2.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Valentin Ivantsov",
+   "url": "https://www.pexels.com/photo/36589768/"
+  },
+  "colours": [
+   {
+    "name": "Tan",
+    "hex": "#B98A62"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Leather-look upper",
+   "7 cm block heel",
+   "Buckled ankle strap"
+  ]
+ },
+ {
+  "id": "black-wedge-sandals",
+  "name": "Black Wedge Sandals",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Black suede-look wedge sandals on a woven jute sole.",
+  "photos": [
+   {
+    "src": "/photos/black-wedge-sandals-1.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/black-wedge-sandals-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450984/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1A"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Suede-look straps",
+   "Jute wedge, 8 cm",
+   "Buckle ankle strap"
+  ]
+ },
+ {
+  "id": "pink-sneakers",
+  "name": "Pink Air Sneakers",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Soft pink knit sneakers with a bouncy cushioned sole.",
+  "photos": [
+   {
+    "src": "/photos/pink-sneakers-1.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/pink-sneakers-2.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/pink-sneakers-3.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/pink-sneakers-4.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Makrufin Muhammad",
+   "url": "https://www.pexels.com/photo/38154564/"
+  },
+  "colours": [
+   {
+    "name": "Pink",
+    "hex": "#E5A9B8"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Knit upper",
+   "Air-cushion sole",
+   "Slip-on with laces"
+  ]
+ },
+ {
+  "id": "navy-espadrilles",
+  "name": "Navy Espadrilles",
+  "price": 320,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Classic navy canvas espadrilles on a natural jute sole.",
+  "photos": [
+   {
+    "src": "/photos/navy-espadrilles-1.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/navy-espadrilles-2.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/navy-espadrilles-3.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Vero Lova",
+   "url": "https://www.pexels.com/photo/38579532/"
+  },
+  "colours": [
+   {
+    "name": "Navy",
+    "hex": "#2E3A5C"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cotton canvas",
+   "Jute sole",
+   "Slip-on"
+  ]
+ },
+ {
+  "id": "beige-strappy-sandals",
+  "name": "Beige Strappy Sandals",
+  "price": 400,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Delicate beige strappy sandals with a slim heel.",
+  "photos": [
+   {
+    "src": "/photos/beige-strappy-sandals-1.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/beige-strappy-sandals-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Havanna Sousa",
+   "url": "https://www.pexels.com/photo/32851152/"
+  },
+  "colours": [
+   {
+    "name": "Beige",
+    "hex": "#D9C3A5"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Faux leather straps",
+   "6 cm heel",
+   "Buckle fastening"
+  ]
+ },
+ {
+  "id": "black-strappy-sandals",
+  "name": "Black Strappy Sandals",
+  "price": 400,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Elegant black strappy sandals with a slim heel. Night out, sorted.",
+  "photos": [
+   {
+    "src": "/photos/black-strappy-sandals-1.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/black-strappy-sandals-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Havanna Sousa",
+   "url": "https://www.pexels.com/photo/32851157/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1A"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Faux leather straps",
+   "6 cm heel",
+   "Buckle fastening"
+  ]
+ },
+ {
+  "id": "black-ballerina-flats",
+  "name": "Black Ballerina Flats",
+  "price": 350,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Soft black ballerina flats with a square toe. Office to dinner without a second thought.",
+  "photos": [
+   {
+    "src": "/photos/black-ballerina-flats-1.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/black-ballerina-flats-2.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/black-ballerina-flats-3.jpg",
+    "view": "Angle"
+   }
+  ],
+  "credit": {
+   "by": "Tuba Duran",
+   "url": "https://www.pexels.com/photo/36519398/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1C"
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "Bestseller",
+  "featured": false,
+  "details": [
+   "Leather-look upper",
+   "Cushioned insole",
+   "Square toe"
   ]
  }
 ]

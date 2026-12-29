@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { ALL_SIZES, CATEGORIES, Category, GARMENT_KINDS, MAX_PRICE_CENTS, Order, OrderStatus, Product, smallPhoto } from '../core/models';
+import { ALL_SIZES, CATEGORIES, Category, GENDERS, Gender, MAX_PRICE_CENTS, Order, OrderStatus, Product, smallPhoto } from '../core/models';
 import { OrdersService } from '../core/orders.service';
 import { ProductsService, SAMPLE_CATALOG } from '../core/products.service';
 
@@ -16,6 +16,7 @@ interface Draft {
   priceRand: number | null;
   wasRand: number | null;
   category: Category;
+  gender: Gender;
   kind: Product['kind'];
   colours: { name: string; hex: string }[];
   sizes: string[];
@@ -107,7 +108,7 @@ function slug(text: string): string {
               <img class="pt" [src]="small(p.photos[0]?.src || '')" [alt]="p.name" />
               <div class="pi">
                 <strong>{{ p.name }}</strong>
-                <span class="muted">{{ p.category }} · {{ p.price | rand }} @if (p.badge) { · {{ p.badge }} }</span>
+                <span class="muted">{{ p.gender }} · {{ p.category }} · {{ p.price | rand }} @if (p.badge) { · {{ p.badge }} }</span>
               </div>
               <div class="pa">
                 <button type="button" class="icon-btn" (click)="edit(p)" [attr.aria-label]="'Edit ' + p.name"><app-icon name="edit" [size]="18" /></button>
@@ -152,9 +153,9 @@ function slug(text: string): string {
               <select id="p-cat" name="category" class="select" [(ngModel)]="d.category">
                 @for (c of categories; track c) { <option [value]="c">{{ c }}</option> }
               </select></div>
-            <div class="field"><label for="p-kind">Drawing</label>
-              <select id="p-kind" name="kind" class="select" [(ngModel)]="d.kind">
-                @for (k of kinds; track k) { <option [value]="k">{{ k }}</option> }
+            <div class="field"><label for="p-gender">Who is it for</label>
+              <select id="p-gender" name="gender" class="select" [(ngModel)]="d.gender">
+                @for (g of genders; track g) { <option [value]="g">{{ g }}</option> }
               </select></div>
           </div>
           <div class="field">
@@ -266,7 +267,7 @@ export class Admin {
   protected readonly statuses: OrderStatus[] = ['placed', 'packed', 'shipped', 'delivered', 'cancelled'];
   protected readonly orderFilters: ('all' | OrderStatus)[] = ['all', ...this.statuses];
   protected readonly categories = CATEGORIES;
-  protected readonly kinds = GARMENT_KINDS;
+  protected readonly genders = GENDERS;
   protected readonly allSizes = ALL_SIZES;
   protected readonly maxRand = MAX_PRICE_CENTS / 100;
   protected readonly sampleCount = SAMPLE_COUNT;
@@ -301,12 +302,12 @@ export class Admin {
     this.draft.set(p ? {
       id: p.id, name: p.name, description: p.description,
       priceRand: p.price / 100, wasRand: p.was ? p.was / 100 : null,
-      category: p.category, kind: p.kind, colours: p.colours.map((c) => ({ ...c })), sizes: [...p.sizes],
+      category: p.category, gender: p.gender ?? 'Unisex', kind: p.kind, colours: p.colours.map((c) => ({ ...c })), sizes: [...p.sizes],
       badge: p.badge ?? '', featured: p.featured, detailsText: p.details.join('\n'), createdAt: p.createdAt,
       photosText: p.photos.map((ph) => ph.src + ' | ' + ph.view).join('\n'),
     } : {
       id: '', name: '', description: '', priceRand: null, wasRand: null,
-      category: 'Tops', kind: 'tee', colours: [{ name: 'Clay', hex: '#b4532e' }], sizes: ['S', 'M', 'L'],
+      category: 'Tops', gender: 'Women', kind: 'tee', colours: [{ name: 'Clay', hex: '#b4532e' }], sizes: ['S', 'M', 'L'],
       badge: 'New', featured: false, detailsText: '', photosText: '',
     });
   }
@@ -356,7 +357,7 @@ export class Admin {
       await this.shop.save({
         id: d.id || this.freeId(slug(d.name) || 'item'),
         name: d.name.trim(), description: d.description.trim(), price, was,
-        category: d.category, kind: d.kind,
+        category: d.category, gender: d.gender, kind: d.category === 'Footwear' ? 'sneaker' : d.kind,
         colours: d.colours.map((c) => ({ name: c.name.trim(), hex: c.hex })),
         sizes: d.sizes, badge: d.badge || null, featured: d.featured,
         details: d.detailsText.split('\n').map((x) => x.trim()).filter(Boolean),
