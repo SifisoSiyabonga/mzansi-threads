@@ -21,7 +21,7 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 1. Open **[mzansi-thread.web.app](https://mzansi-thread.web.app)** on your phone or computer.
 2. Browse **Women**, **Men** or **Shoes**, or search for something like *"men shoes"* or *"dresses"*.
 3. Open a product to see it from the **front, back and side**, pick a size and add it to your bag.
-4. Create an account (any email works) and check out. It's a **demo checkout**: no money is taken.
+4. Create an account (any email works) and check out. No payment is taken.
 5. Watch your order on the **live order tracker**.
 
 ---
@@ -33,10 +33,12 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 - Women, Men and Shoes departments (unisex pieces appear in both), plus Activewear and Sale
 - Smart search: "men shoes", "women dresses", "sneakers" or "black tee" all find the right pieces
 - A shop with category, size, price and sale filters and sorting
-- 44 pieces with real photos (Pexels, credited) from several angles: front, back and side, with a swipeable, zoomable gallery
+- 145 pieces in 222 colour options. Picking a colour switches the photos to that colour, and the bag and order remember it
+- Real photos (Pexels, credited), many from the front, back and side, in a swipeable, zoomable gallery
+- Colour filter: choose "Blue" and every card opens on its blue version
 - A slide-in bag with a free-delivery progress bar. The bag and wishlist survive a refresh
 - Accounts: sign up, sign in and password reset
-- Checkout with a South African address form (demo payment, no money taken)
+- Checkout with a South African address form (no payment is taken yet)
 - Order history and a live order tracker that updates by itself when the shop moves the order along
 - Customers can cancel an order until it is packed
 - Installs as an app on phones and computers (PWA), with an offline page
@@ -45,7 +47,7 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 - Dashboard with revenue, order count and orders waiting to be packed
 - Live orders table: change an order's status, filter by status
 - Product manager: add, edit or delete products, with photos from several angles and a live preview
-- One click loads the sample collection
+- One click fills an empty shop with the starting collection
 - The shop owner signs up as admin with a secret admin code (checked by Firestore rules, never visible on the site)
 
 ## 🛠️ Tech stack
@@ -68,10 +70,9 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 
 ## 📸 Real photos, several angles
 
-All 44 pieces use real photographs from [Pexels](https://www.pexels.com) (free to use, credited on the site's Help page),
-chosen so each piece can be seen from the front, back and side where available. Every set was checked for camera
-details (so no AI images) and for brand logos. Photos are resized for the web and served from Firebase Hosting,
-which keeps the shop on Firebase's free plan.
+Every piece uses real photographs from [Pexels](https://www.pexels.com), credited on the site's Help page.
+Each colour option has its own photos, stored in `colours[].photos` on the product. Photos are resized for the web
+(a full and a small copy) and served from Firebase Hosting, which keeps the shop on Firebase's free plan.
 
 ## 🚀 Run it yourself
 
