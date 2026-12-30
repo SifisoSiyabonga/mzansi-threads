@@ -22,7 +22,7 @@ import { Icon, RandPipe } from './ui';
             @if (cart.toFreeShipping() > 0) {
               <p>You're <strong>{{ cart.toFreeShipping() | rand }}</strong> away from free delivery</p>
             } @else {
-              <p><strong>You've unlocked free delivery</strong> 🎉</p>
+              <p><strong>Free delivery on this order</strong></p>
             }
             <div class="meter"><span [style.width.%]="progress()"></span></div>
           </div>
@@ -63,7 +63,7 @@ import { Icon, RandPipe } from './ui';
           <div class="empty">
             <div class="empty-art"><app-garment kind="tote" colour="#e3d5b8" /></div>
             <h3>Your bag is empty</h3>
-            <p class="muted">Good news: everything costs R5 or less, so filling it won't hurt.</p>
+            <p class="muted">Everything costs R5 or less, so there is plenty to fill it with.</p>
             <a routerLink="/shop" class="btn">Start shopping</a>
           </div>
         }

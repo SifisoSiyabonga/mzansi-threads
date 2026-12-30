@@ -1,11 +1,10 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { ALL_SIZES, CATEGORIES, Category, GENDERS, Gender, MAX_PRICE_CENTS, Order, OrderStatus, Product, smallPhoto } from '../core/models';
+import { photosFor } from '../core/colours';
+import { ALL_SIZES, CATEGORIES, Category, Colour, GENDERS, Gender, MAX_PRICE_CENTS, Order, OrderStatus, Product, smallPhoto } from '../core/models';
 import { OrdersService } from '../core/orders.service';
-import { ProductsService, SAMPLE_CATALOG } from '../core/products.service';
-
-const SAMPLE_COUNT = SAMPLE_CATALOG.length;
+import { ProductsService } from '../core/products.service';
 import { Icon, RandPipe, ToastService } from '../shared/ui';
 import { STATUS_LABEL } from './orders';
 
@@ -18,12 +17,11 @@ interface Draft {
   category: Category;
   gender: Gender;
   kind: Product['kind'];
-  colours: { name: string; hex: string }[];
+  colours: { name: string; hex: string; photosText: string; from?: Colour }[];
   sizes: string[];
   badge: '' | 'New' | 'Bestseller' | 'Sale';
   featured: boolean;
   detailsText: string;
-  photosText: string;
   createdAt?: number;
 }
 
@@ -49,7 +47,7 @@ function slug(text: string): string {
       </div>
 
       <div class="kpis">
-        <div class="kpi"><span>Revenue (demo)</span><strong>{{ revenue() | rand }}</strong></div>
+        <div class="kpi"><span>Order value</span><strong>{{ revenue() | rand }}</strong></div>
         <div class="kpi"><span>Orders</span><strong>{{ activeOrders().length }}</strong></div>
         <div class="kpi"><span>To pack</span><strong>{{ toPack() }}</strong></div>
         <div class="kpi"><span>Products</span><strong>{{ shop.products().length }}</strong></div>
@@ -98,7 +96,7 @@ function slug(text: string): string {
           <button type="button" class="btn btn-clay btn-sm" (click)="edit(null)"><app-icon name="plus" [size]="18" /> Add a product</button>
           @if (!shop.products().length) {
             <button type="button" class="btn btn-ghost btn-sm" (click)="loadSamples()" [disabled]="busy()">
-              <app-icon name="download" [size]="18" /> Load the sample collection ({{ sampleCount }} pieces)
+              <app-icon name="download" [size]="18" /> Load the starting collection
             </button>
           }
         </div>
@@ -136,10 +134,6 @@ function slug(text: string): string {
           </div>
           <div class="field"><label for="p-name">Name</label>
             <input id="p-name" name="name" class="input" [(ngModel)]="d.name" required maxlength="60" /></div>
-          <div class="field"><label for="p-photos">Photos, one per line: address | angle</label>
-            <textarea id="p-photos" name="photos" class="textarea" [(ngModel)]="d.photosText" required
-                      placeholder="/photos/denim-jacket-1.jpg | Front&#10;/photos/denim-jacket-2.jpg | Back"></textarea>
-            <small class="muted">Put the photo files in the website's public/photos folder (free Firebase has no upload space), or paste a full https:// address.</small></div>
           <div class="field"><label for="p-desc">Description</label>
             <textarea id="p-desc" name="description" class="textarea" [(ngModel)]="d.description" required maxlength="400"></textarea></div>
           <div class="two">
@@ -159,7 +153,7 @@ function slug(text: string): string {
               </select></div>
           </div>
           <div class="field">
-            <label>Colours</label>
+            <label>Colours, each with its own photos</label>
             @for (c of d.colours; track $index; let i = $index) {
               <div class="colour-row">
                 <input type="color" [name]="'hex' + i" [(ngModel)]="c.hex" [attr.aria-label]="'Colour ' + (i + 1)" />
@@ -168,10 +162,14 @@ function slug(text: string): string {
                   <button type="button" class="icon-btn" (click)="d.colours.splice(i, 1)" aria-label="Remove colour"><app-icon name="close" [size]="18" /></button>
                 }
               </div>
+              <textarea class="textarea photos-box" [name]="'photos' + i" [(ngModel)]="c.photosText" required
+                        [attr.aria-label]="'Photos of ' + (c.name || 'colour ' + (i + 1))"
+                        placeholder="/photos/denim-jacket-1.jpg | Front&#10;/photos/denim-jacket-2.jpg | Back"></textarea>
             }
-            @if (d.colours.length < 5) {
-              <button type="button" class="add-c" (click)="d.colours.push({ name: '', hex: '#b4532e' })">+ Add a colour</button>
+            @if (d.colours.length < 8) {
+              <button type="button" class="add-c" (click)="d.colours.push({ name: '', hex: '#b4532e', photosText: '' })">+ Add a colour</button>
             }
+            <small class="muted">Photos: one per line, as address | angle. Use a file from the site's photos folder or a full https:// address.</small>
           </div>
           <div class="field">
             <label>Sizes</label>
@@ -203,7 +201,7 @@ function slug(text: string): string {
     .tabs { display: flex; padding: 4px; border-radius: 999px; background: var(--cream); }
     .tabs button { min-height: 42px; padding: 0 22px; border: 0; border-radius: 999px; background: none; font-weight: 600; color: var(--muted); }
     .tabs button.on { background: var(--white); color: var(--ink); box-shadow: var(--shadow-sm); }
-    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 32px; }
+    .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 32px; }
     .kpi { display: grid; gap: 6px; padding: 20px 22px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line); }
     .kpi span { font-size: 13px; color: var(--muted); }
     .kpi strong { font-family: var(--font-display); font-size: 34px; font-weight: 500; line-height: 1; }
@@ -240,6 +238,7 @@ function slug(text: string): string {
     .preview img { width: 96px; height: 120px; object-fit: cover; border-radius: 10px; background: var(--cream); }
     .preview figcaption { font-size: 12px; text-align: center; color: var(--muted); }
     .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: end; }
+    .photos-box { min-height: 72px; font-size: 14px; }
     .colour-row { display: flex; gap: 8px; align-items: center; }
     .colour-row input[type='color'] { flex-shrink: 0; width: 50px; height: 50px; padding: 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); }
     .add-c { justify-self: start; border: 0; background: none; padding: 4px 0; color: var(--clay); font-weight: 600; }
@@ -248,7 +247,7 @@ function slug(text: string): string {
     .size.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
     .check { display: flex; align-items: center; gap: 10px; min-height: 50px; font-weight: 500; }
     .check input { width: 18px; height: 18px; accent-color: var(--clay); }
-    @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   `,
 })
 export class Admin {
@@ -270,7 +269,6 @@ export class Admin {
   protected readonly genders = GENDERS;
   protected readonly allSizes = ALL_SIZES;
   protected readonly maxRand = MAX_PRICE_CENTS / 100;
-  protected readonly sampleCount = SAMPLE_COUNT;
   protected small = smallPhoto;
 
   protected readonly activeOrders = computed(() => this.orders().filter((o) => o.status !== 'cancelled'));
@@ -302,19 +300,23 @@ export class Admin {
     this.draft.set(p ? {
       id: p.id, name: p.name, description: p.description,
       priceRand: p.price / 100, wasRand: p.was ? p.was / 100 : null,
-      category: p.category, gender: p.gender ?? 'Unisex', kind: p.kind, colours: p.colours.map((c) => ({ ...c })), sizes: [...p.sizes],
+      category: p.category, gender: p.gender ?? 'Unisex', kind: p.kind, colours: p.colours.map((c) => ({ name: c.name, hex: c.hex, from: c, photosText: photosFor(p, c).map((ph) => ph.src + ' | ' + ph.view).join('\n') })), sizes: [...p.sizes],
       badge: p.badge ?? '', featured: p.featured, detailsText: p.details.join('\n'), createdAt: p.createdAt,
-      photosText: p.photos.map((ph) => ph.src + ' | ' + ph.view).join('\n'),
     } : {
       id: '', name: '', description: '', priceRand: null, wasRand: null,
-      category: 'Tops', gender: 'Women', kind: 'tee', colours: [{ name: 'Clay', hex: '#b4532e' }], sizes: ['S', 'M', 'L'],
-      badge: 'New', featured: false, detailsText: '', photosText: '',
+      category: 'Tops', gender: 'Women', kind: 'tee', colours: [{ name: 'Clay', hex: '#b4532e', photosText: '' }], sizes: ['S', 'M', 'L'],
+      badge: 'New', featured: false, detailsText: '',
     });
   }
 
-  /** The photos typed in the editor: one per line, "address | angle". */
+  /** Every photo in the editor, for the preview strip. */
   protected draftPhotos(d: Draft) {
-    return d.photosText.split('\n').map((line) => line.trim()).filter(Boolean).slice(0, 6).map((line, i) => {
+    return d.colours.flatMap((c) => this.readPhotos(c.photosText));
+  }
+
+  /** The photos typed for one colour: one per line, "address | angle". */
+  private readPhotos(text: string) {
+    return text.split('\n').map((line) => line.trim()).filter(Boolean).slice(0, 6).map((line, i) => {
       const [src, view] = line.split('|').map((x) => x.trim());
       return { src, view: view || (i ? 'View ' + (i + 1) : 'Front') };
     }).filter((ph) => ph.src.startsWith('/photos/') || ph.src.startsWith('https://'));
@@ -340,8 +342,8 @@ export class Admin {
       this.formError.set('The price must be between R0.01 and R5.00. Nothing in this shop costs more than R5!');
       return;
     }
-    if (!this.draftPhotos(d).length) {
-      this.formError.set('Please add at least one photo.');
+    if (d.colours.some((c) => !this.readPhotos(c.photosText).length)) {
+      this.formError.set('Every colour needs at least one photo.');
       return;
     }
     if (!valid || !d.sizes.length || d.colours.some((c) => !c.name.trim())) {
@@ -358,10 +360,15 @@ export class Admin {
         id: d.id || this.freeId(slug(d.name) || 'item'),
         name: d.name.trim(), description: d.description.trim(), price, was,
         category: d.category, gender: d.gender, kind: d.category === 'Footwear' ? 'sneaker' : d.kind,
-        colours: d.colours.map((c) => ({ name: c.name.trim(), hex: c.hex })),
+        colours: d.colours.map((c) => ({
+          name: c.name.trim(), hex: c.hex, photos: this.readPhotos(c.photosText),
+          // Keep the colour group and photo credit unless the colour itself was changed.
+          ...(c.from?.family && c.from.hex === c.hex ? { family: c.from.family } : {}),
+          ...(c.from?.credit ? { credit: c.from.credit } : {}),
+        })),
         sizes: d.sizes, badge: d.badge || null, featured: d.featured,
         details: d.detailsText.split('\n').map((x) => x.trim()).filter(Boolean),
-        photos: this.draftPhotos(d),
+        photos: this.readPhotos(d.colours[0].photosText),
         credit: this.shop.byId(d.id)?.credit ?? null,
         createdAt: d.createdAt,
       });
@@ -387,8 +394,8 @@ export class Admin {
   protected async loadSamples() {
     this.busy.set(true);
     try {
-      await this.shop.loadSamples();
-      this.toast.show(`${SAMPLE_COUNT} sample pieces added to the shop`);
+      const count = await this.shop.loadSamples();
+      this.toast.show(`${count} pieces added to the shop`);
     } catch {
       this.toast.show('Could not add the samples', 'error');
     } finally {

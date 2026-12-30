@@ -1,9 +1,10 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, linkedSignal, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { ProductsService } from '../core/products.service';
 import { ALL_SIZES, CATEGORIES, Gender, MAX_PRICE_CENTS } from '../core/models';
-import { forGender, matchesWords, parseSearch } from '../core/search';
+import { COLOUR_FAMILIES, familyOf } from '../core/colours';
+import { forGender, parseSearch, searchProducts } from '../core/search';
 import { ProductCard } from '../shared/product-card';
 import { Icon, RandPipe } from '../shared/ui';
 
@@ -55,6 +56,15 @@ type Sort = 'featured' | 'low' | 'high' | 'new';
       <div class="layout" [class.open]="filtersOpen()">
         <aside class="filters" aria-label="Filters">
           <div class="f-group">
+            <h3>Colour @if (colour()) { <strong>{{ colour() }}</strong> }</h3>
+            <div class="colours">
+              @for (c of colours(); track c.name) {
+                <button type="button" class="col" [class.active]="colour() === c.name" (click)="set({ colour: colour() === c.name ? null : c.name })"
+                        [attr.aria-label]="c.name" [attr.aria-pressed]="colour() === c.name"><i [style.background]="c.hex"></i>{{ c.name }}</button>
+              }
+            </div>
+          </div>
+          <div class="f-group">
             <h3>Size</h3>
             <div class="sizes">
               @for (s of sizes(); track s) {
@@ -86,8 +96,14 @@ type Sort = 'featured' | 'low' | 'high' | 'new';
             <p class="alert">{{ shop.error() }}</p>
           } @else if (results().length) {
             <div class="grid">
-              @for (p of results(); track p.id) { <app-product-card [product]="p" /> }
+              @for (p of shown(); track p.id) { <app-product-card [product]="p" [prefer]="prefer()" /> }
             </div>
+            @if (shown().length < results().length) {
+              <div class="more">
+                <p class="muted">Showing {{ shown().length }} of {{ results().length }}</p>
+                <button type="button" class="btn btn-ghost" (click)="limit.set(limit() + pageSize)">Show more</button>
+              </div>
+            }
           } @else {
             <div class="none">
               <h2>Nothing matches… yet</h2>
@@ -111,11 +127,16 @@ type Sort = 'featured' | 'low' | 'high' | 'new';
     .count { margin-right: auto; font-size: 14px; }
     .sort { display: flex; align-items: center; gap: 10px; font-size: 14px; }
     .sort .select { min-height: 40px; width: auto; padding: 6px 12px; font-size: 14px; }
-    .layout { display: grid; grid-template-columns: 240px 1fr; gap: 40px; align-items: start; }
+    .layout { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 40px; align-items: start; }
     .filters { position: sticky; top: calc(var(--header-h) + 20px); display: grid; gap: 28px; }
     .f-group h3 { display: flex; justify-content: space-between; margin-bottom: 14px; font-family: var(--font-body); font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
     .f-group h3 strong { letter-spacing: 0; color: var(--clay); }
     .sizes { display: flex; flex-wrap: wrap; gap: 8px; }
+    .colours { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; }
+    .col { display: flex; align-items: center; gap: 9px; min-height: 38px; padding: 0 8px; border: 1px solid transparent; border-radius: 10px; background: none; font-size: 14px; text-align: left; }
+    .col i { flex-shrink: 0; width: 20px; height: 20px; border-radius: 50%; border: 1px solid rgba(28, 26, 23, 0.2); }
+    .col:hover { background: var(--cream); }
+    .col.active { border-color: var(--ink); background: var(--white); font-weight: 600; }
     .size { min-width: 46px; height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--white); font-size: 14px; font-weight: 500; transition: all 0.2s; }
     .size:hover { border-color: var(--ink); }
     .size.active { background: var(--ink); border-color: var(--ink); color: var(--paper); }
@@ -124,16 +145,17 @@ type Sort = 'featured' | 'low' | 'high' | 'new';
     .check { display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 500; }
     .check input { width: 18px; height: 18px; accent-color: var(--clay); }
     .filter-btn { display: none; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 20px; }
     .sk { aspect-ratio: 4 / 5.6; }
+    .more { display: grid; justify-items: center; gap: 12px; padding-top: 44px; }
     .none { display: grid; justify-items: start; gap: 14px; padding: 48px 0; }
     .none h2 { font-size: 36px; }
     @media (max-width: 960px) {
-      .layout { grid-template-columns: 1fr; }
+      .layout { grid-template-columns: minmax(0, 1fr); }
       .filter-btn { display: inline-flex; }
       .filters { position: static; display: none; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
       .layout.open .filters { display: grid; }
-      .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
     }
     @media (max-width: 600px) {
       .sort span { display: none; }
@@ -169,6 +191,14 @@ export class Shop {
     return ALL_SIZES.filter((s) => used.has(s));
   });
   protected readonly size = computed(() => this.params().get('size'));
+  protected readonly colour = computed(() => this.params().get('colour'));
+  /** Only the colours that pieces in this department and category come in. */
+  protected readonly colours = computed(() => {
+    const used = new Set(this.shop.products().filter((p) => forGender(p, this.gender()) && (!this.category() || p.category === this.category())).flatMap((p) => p.colours.map(familyOf)));
+    return COLOUR_FAMILIES.filter((c) => used.has(c.name));
+  });
+  /** Cards open on the colour that was filtered or searched for. */
+  protected readonly prefer = computed(() => (this.colour() ? [this.colour()!] : this.search().words));
   protected readonly sale = computed(() => this.params().get('sale') === '1');
   protected readonly q = computed(() => (this.params().get('q') ?? '').trim());
   protected readonly sort = computed(() => (this.params().get('sort') as Sort) || 'featured');
@@ -183,19 +213,19 @@ export class Shop {
   });
 
   protected readonly activeFilters = computed(
-    () => Number(!!this.size()) + Number(this.sale()) + Number(this.maxPrice() < MAX_PRICE_CENTS),
+    () => Number(!!this.size()) + Number(!!this.colour()) + Number(this.sale()) + Number(this.maxPrice() < MAX_PRICE_CENTS),
   );
 
   protected readonly results = computed(() => {
     const words = this.search().words;
-    const list = this.shop.products().filter((p) =>
+    const list = searchProducts(this.shop.products().filter((p) =>
       forGender(p, this.gender()) &&
       (!this.category() || p.category === this.category()) &&
       (!this.size() || p.sizes.includes(this.size()!)) &&
+      (!this.colour() || p.colours.some((c) => familyOf(c) === this.colour())) &&
       (!this.sale() || (p.was ?? 0) > p.price) &&
-      p.price <= this.maxPrice() &&
-      matchesWords(p, words),
-    );
+      p.price <= this.maxPrice(),
+    ), words);
     switch (this.sort()) {
       case 'low': return [...list].sort((a, b) => a.price - b.price);
       case 'high': return [...list].sort((a, b) => b.price - a.price);
@@ -204,12 +234,17 @@ export class Shop {
     }
   });
 
+  /** 24 at a time; any new filter, search or sort starts from the top again. */
+  protected readonly pageSize = 24;
+  protected readonly limit = linkedSignal({ source: () => [this.params(), this.maxPrice()], computation: () => 24 });
+  protected readonly shown = computed(() => this.results().slice(0, this.limit()));
+
   protected set(change: Record<string, string | number | null>) {
     this.router.navigate([], { relativeTo: this.route, queryParams: change, queryParamsHandling: 'merge', replaceUrl: true });
   }
 
   protected reset() {
     this.maxPrice.set(MAX_PRICE_CENTS);
-    this.set({ size: null, sale: null, q: null, category: null, dept: null });
+    this.set({ size: null, colour: null, sale: null, q: null, category: null, dept: null });
   }
 }

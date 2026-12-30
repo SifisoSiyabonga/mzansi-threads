@@ -19,15 +19,19 @@ export type GarmentKind = (typeof GARMENT_KINDS)[number];
 
 export const ALL_SIZES = ['XS', 'S', 'M', 'L', 'XL', 'XXL', 'One size', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'] as const;
 
-export interface Colour {
-  name: string;
-  hex: string;
-}
-
 /** A product photo: the file and which angle it shows. */
 export interface Photo {
   src: string;            // e.g. /photos/denim-jacket-1.jpg (a smaller copy sits next to it as -1-sm.jpg)
   view: string;           // Front, Back, Side, Detail...
+}
+
+/** A colour a piece comes in. Each colour has its own photos, so choosing it shows the real thing. */
+export interface Colour {
+  name: string;
+  hex: string;
+  family?: string;        // Black, White, Blue... for the colour filter
+  photos?: Photo[];
+  credit?: { by: string; url: string } | null;
 }
 
 export interface Product {
@@ -39,7 +43,7 @@ export interface Product {
   category: Category;
   gender: Gender;
   kind: GarmentKind;      // only used for small drawings where there is no photo
-  photos: Photo[];        // real photos from several angles, first one is the main photo
+  photos: Photo[];        // photos of the first colour, first one is the main photo
   credit?: { by: string; url: string } | null;
   colours: Colour[];
   sizes: string[];

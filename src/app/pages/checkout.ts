@@ -56,11 +56,11 @@ const ADDRESS_KEY = 'siya-address';
 
             <div class="step">
               <h2><span>3</span> Payment</h2>
-              <div class="demo-pay">
+              <div class="pay-note">
                 <app-icon name="check" />
                 <div>
-                  <strong>Demo checkout: no payment needed</strong>
-                  <p class="muted">This shop is a portfolio project, so placing an order never charges you. A real store would connect a payment provider like PayFast here.</p>
+                  <strong>Nothing to pay now</strong>
+                  <p class="muted">We don't take payment on the site yet, so placing this order won't charge you. Nothing is charged or sent until we have confirmed it with you.</p>
                 </div>
               </div>
             </div>
@@ -105,9 +105,9 @@ const ADDRESS_KEY = 'siya-address';
     .step h2 span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--ink); color: var(--paper); font-family: var(--font-body); font-size: 14px; font-weight: 700; }
     .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .span2 { grid-column: span 2; }
-    .demo-pay { display: flex; gap: 14px; padding: 16px 18px; border-radius: var(--radius-sm); background: var(--olive-soft); color: var(--olive); }
-    .demo-pay strong { color: var(--ink); }
-    .demo-pay p { font-size: 14px; margin-top: 4px; }
+    .pay-note { display: flex; gap: 14px; padding: 16px 18px; border-radius: var(--radius-sm); background: var(--olive-soft); color: var(--olive); }
+    .pay-note strong { color: var(--ink); }
+    .pay-note p { font-size: 14px; margin-top: 4px; }
     .big { min-height: 58px; font-size: 17px; }
     .summary { position: sticky; top: calc(var(--header-h) + 20px); display: grid; gap: 14px; padding: 26px; border-radius: var(--radius); background: var(--cream); }
     .summary h2 { font-size: 26px; }
@@ -120,7 +120,7 @@ const ADDRESS_KEY = 'siya-address';
     .row { display: flex; justify-content: space-between; color: var(--ink-soft); }
     .row.total { padding-top: 10px; border-top: 1px solid var(--sand); font-size: 20px; font-weight: 700; color: var(--ink); }
     @media (max-width: 960px) {
-      .layout { grid-template-columns: 1fr; }
+      .layout { grid-template-columns: minmax(0, 1fr); }
       .summary { position: static; order: -1; }
     }
     @media (max-width: 600px) {

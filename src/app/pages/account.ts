@@ -79,8 +79,8 @@ type Mode = 'login' | 'register' | 'reset';
           @if (mode() === 'reset') {
             <button type="button" class="link back" (click)="switch('login')">← Back to sign in</button>
           }
-          <p class="fine muted">This is a demo shop for a portfolio. Use any email you like; no money is ever taken.
-            <a routerLink="/help" fragment="about">About this project</a></p>
+          <p class="fine muted">One account for your orders and delivery details.
+            <a routerLink="/help">Need help?</a></p>
         </div>
       </div>
     </section>

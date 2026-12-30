@@ -2,10 +2,17 @@ import { Injectable, computed, signal } from '@angular/core';
 import { collection, deleteDoc, doc, onSnapshot, serverTimestamp, setDoc, writeBatch } from 'firebase/firestore';
 import { db } from './firebase';
 import { MAX_PRICE_CENTS, Product } from './models';
-import catalog from '../data/catalog.json';
 
-/** The starting collection (used by the admin's "Load the sample collection" button). */
-export const SAMPLE_CATALOG = catalog as Product[];
+/** Takes one piece from each category in turn, so the shop shows a mix instead of ten dresses in a row. */
+function mixCategories(list: Product[]): Product[] {
+  const groups = new Map<string, Product[]>();
+  for (const p of list) groups.set(p.category, [...(groups.get(p.category) ?? []), p]);
+  const out: Product[] = [];
+  for (let i = 0; out.length < list.length; i++) {
+    for (const g of groups.values()) if (g[i]) out.push(g[i]);
+  }
+  return out;
+}
 
 function toProduct(id: string, data: Record<string, any>): Product {
   return {
@@ -32,7 +39,7 @@ export class ProductsService {
       (snap) => {
         const list = snap.docs.map((d) => toProduct(d.id, d.data()));
         list.sort((a, b) => Number(b.featured) - Number(a.featured) || a.name.localeCompare(b.name));
-        this.products.set(list);
+        this.products.set(mixCategories(list));
         this.loading.set(false);
         this.error.set('');
       },
@@ -64,11 +71,14 @@ export class ProductsService {
     return deleteDoc(doc(db, 'products', id));
   }
 
-  async loadSamples(): Promise<void> {
+  /** Fills an empty shop with the starting collection. The list is only downloaded when it is needed. */
+  async loadSamples(): Promise<number> {
+    const samples = (await import('../data/catalog.json')).default as Product[];
     const batch = writeBatch(db);
-    for (const { id, ...data } of SAMPLE_CATALOG) {
+    for (const { id, ...data } of samples) {
       batch.set(doc(db, 'products', id), { ...data, createdAt: serverTimestamp() });
     }
     await batch.commit();
+    return samples.length;
   }
 }

@@ -33,7 +33,7 @@ service cloud.firestore {
                 && request.resource.data.was > request.resource.data.price))
         && request.resource.data.category in ['Tops', 'Bottoms', 'Dresses', 'Outerwear', 'Activewear', 'Footwear', 'Accessories']
         && request.resource.data.gender in ['Women', 'Men', 'Unisex']
-        && request.resource.data.colours is list && request.resource.data.colours.size() >= 1 && request.resource.data.colours.size() <= 5
+        && request.resource.data.colours is list && request.resource.data.colours.size() >= 1 && request.resource.data.colours.size() <= 8
         && request.resource.data.sizes is list && request.resource.data.sizes.size() >= 1
         && request.resource.data.photos is list && request.resource.data.photos.size() >= 1 && request.resource.data.photos.size() <= 6;
       allow delete: if isAdmin();

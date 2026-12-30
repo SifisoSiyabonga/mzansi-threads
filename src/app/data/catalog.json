@@ -1,5 +1,8375 @@
 [
  {
+  "id": "everyday-tracksuit",
+  "name": "Everyday Tracksuit",
+  "price": 500,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Unisex",
+  "kind": "tee",
+  "description": "A hoodie and matching joggers in soft fleece. Wear them together or split them up.",
+  "photos": [
+   {
+    "src": "/photos/p6311502.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311506.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311629.jpg",
+    "view": "Hood up"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311597/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p6311502.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311506.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311629.jpg",
+      "view": "Hood up"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311502/"
+    }
+   },
+   {
+    "name": "Lavender",
+    "hex": "#9A8BBF",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p6311597.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311671.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311447.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311676.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311597/"
+    }
+   },
+   {
+    "name": "Oat",
+    "hex": "#DCC9B4",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p6311605.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311600.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311670.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311316.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311605/"
+    }
+   },
+   {
+    "name": "Cloud White",
+    "hex": "#EFEBE3",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p6311505.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311511.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311332.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311623.jpg",
+      "view": "Hood up"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311505/"
+    }
+   },
+   {
+    "name": "Grey",
+    "hex": "#B4B4B2",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p6311392.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311314.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p6311642.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311647.jpg",
+      "view": "Hood up"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311392/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Hoodie and joggers",
+   "Kangaroo pocket",
+   "Ribbed cuffs"
+  ]
+ },
+ {
+  "id": "essential-white-tee-men",
+  "name": "Essential Tee",
+  "price": 220,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A plain crew-neck tee with a regular fit. Buy one, then come back for the other colours.",
+  "photos": [
+   {
+    "src": "/photos/p6311251.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311252.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311250.jpg",
+    "view": "Back, left"
+   },
+   {
+    "src": "/photos/p6311476.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311251/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F3F1EC",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p6311251.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311252.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311250.jpg",
+      "view": "Back, left"
+     },
+     {
+      "src": "/photos/p6311476.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311251/"
+    }
+   },
+   {
+    "name": "Sage",
+    "hex": "#B9C3B6",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p6311490.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311551.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311585.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p6311262.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311490/"
+    }
+   },
+   {
+    "name": "Grey Marl",
+    "hex": "#B3B1AE",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p6311588.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311579.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311583.jpg",
+      "view": "Fit"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311588/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Crew neck",
+   "Regular fit",
+   "Short sleeves"
+  ]
+ },
+ {
+  "id": "everyday-tee-women",
+  "name": "Everyday Tee",
+  "price": 200,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A soft tee with a round neck and a neat fit. Good on its own, better under a jacket.",
+  "photos": [
+   {
+    "src": "/photos/p6311641.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311575.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311578.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/p6311652.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311641/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F4F2EE",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p6311641.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311575.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311578.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311652.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311641/"
+    }
+   },
+   {
+    "name": "Rust",
+    "hex": "#9A5140",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p6311612.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311599.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p6311536.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311612/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Round neck",
+   "Regular fit",
+   "Short sleeves"
+  ]
+ },
+ {
+  "id": "long-sleeve-top",
+  "name": "Long-Sleeve Top",
+  "price": 250,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A light long-sleeve top with a scoop neck. Wear it alone or under a jacket.",
+  "photos": [
+   {
+    "src": "/photos/p6311446.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311442.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311269.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/p6311649.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311446/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1F1E1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p6311446.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311442.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311269.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311649.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311446/"
+    }
+   },
+   {
+    "name": "Lemon",
+    "hex": "#E6D97A",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p6311658.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311496.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311674.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311658/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Scoop neck",
+   "Relaxed fit",
+   "Long sleeves"
+  ]
+ },
+ {
+  "id": "three-quarter-top",
+  "name": "Three-Quarter Sleeve Top",
+  "price": 240,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A soft scoop-neck top with sleeves that stop below the elbow.",
+  "photos": [
+   {
+    "src": "/photos/p6311584.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311582.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311591.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p6311587.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311584/"
+  },
+  "colours": [
+   {
+    "name": "Camel",
+    "hex": "#A48A66",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p6311584.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311582.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311591.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p6311587.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311584/"
+    }
+   },
+   {
+    "name": "Grey",
+    "hex": "#AFAFAD",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p6311637.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311638.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311547.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311637/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Scoop neck",
+   "Three-quarter sleeves",
+   "Relaxed fit"
+  ]
+ },
+ {
+  "id": "relaxed-hoodie-women",
+  "name": "Relaxed Hoodie",
+  "price": 450,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A pull-on hoodie with a loose, easy shape and a soft hood.",
+  "photos": [
+   {
+    "src": "/photos/p6311574.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311644.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6311541.jpg",
+    "view": "Fit"
+   },
+   {
+    "src": "/photos/p6311540.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311574/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p6311574.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311644.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311541.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/p6311540.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311574/"
+    }
+   },
+   {
+    "name": "White",
+    "hex": "#F2EFE9",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p6311586.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311328.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6311329.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311586/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Pull-on",
+   "Relaxed fit",
+   "Ribbed cuffs"
+  ]
+ },
+ {
+  "id": "olive-sports-set",
+  "name": "Olive Sports Set",
+  "price": 450,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A strappy sports bra with matching high-waisted leggings.",
+  "photos": [
+   {
+    "src": "/photos/p6311500.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6311626.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p6311482.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p6311686.jpg",
+    "view": "Movement"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/6311500/"
+  },
+  "colours": [
+   {
+    "name": "Olive",
+    "hex": "#66715F",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p6311500.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6311626.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p6311482.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p6311686.jpg",
+      "view": "Movement"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311500/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Strappy sports bra",
+   "High-waisted leggings",
+   "Full length"
+  ]
+ },
+ {
+  "id": "boxy-oversized-tee",
+  "name": "Boxy Oversized Tee",
+  "price": 300,
+  "was": null,
+  "category": "Tops",
+  "gender": "Unisex",
+  "kind": "tee",
+  "description": "A thick tee with dropped shoulders and a wide body. Same cut for everyone, three colours.",
+  "photos": [
+   {
+    "src": "/photos/p9558766.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9558588.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p9558599.jpg",
+    "view": "On him"
+   },
+   {
+    "src": "/photos/p9558583.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558766/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1F1E1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p9558766.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558588.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p9558599.jpg",
+      "view": "On him"
+     },
+     {
+      "src": "/photos/p9558583.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558766/"
+    }
+   },
+   {
+    "name": "Dusty Rose",
+    "hex": "#C9787B",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p9558764.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558769.jpg",
+      "view": "On him"
+     },
+     {
+      "src": "/photos/p9558761.jpg",
+      "view": "On the hanger"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558764/"
+    }
+   },
+   {
+    "name": "White",
+    "hex": "#F3F2EF",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p9558777.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558725.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p9558785.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p9558752.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558777/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Crew neck",
+   "Dropped shoulders",
+   "Oversized fit"
+  ]
+ },
+ {
+  "id": "cosy-crew-sweatshirt",
+  "name": "Cosy Crew Sweatshirt",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A roomy crew-neck sweatshirt with long, slouchy sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p9558772.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9558926.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p9558776.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558772/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F2F0EC",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p9558772.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558926.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p9558776.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558772/"
+    }
+   },
+   {
+    "name": "Beige",
+    "hex": "#C9AE97",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p9558573.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558698.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558573/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Crew neck",
+   "Oversized fit",
+   "Ribbed cuffs"
+  ]
+ },
+ {
+  "id": "red-shirt-dress",
+  "name": "Red Shirt Dress",
+  "price": 450,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A long, loose red dress with full sleeves and an open collar.",
+  "photos": [
+   {
+    "src": "/photos/p9558701.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9558754.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p9558904.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558701/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#C4303B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p9558701.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558754.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p9558904.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558701/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Open collar",
+   "Long sleeves",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "trucker-cap",
+  "name": "Trucker Cap",
+  "price": 150,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Unisex",
+  "kind": "tee",
+  "description": "A white-front trucker cap with a curved black brim and mesh back.",
+  "photos": [
+   {
+    "src": "/photos/p9558763.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9558758.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p9558784.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/p9558605.jpg",
+    "view": "On him"
+   }
+  ],
+  "credit": {
+   "by": "MART PRODUCTION",
+   "url": "https://www.pexels.com/photo/9558763/"
+  },
+  "colours": [
+   {
+    "name": "Black / White",
+    "hex": "#26262a",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p9558763.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9558758.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p9558784.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/p9558605.jpg",
+      "view": "On him"
+     }
+    ],
+    "credit": {
+     "by": "MART PRODUCTION",
+     "url": "https://www.pexels.com/photo/9558763/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Curved brim",
+   "Mesh back",
+   "Adjustable"
+  ]
+ },
+ {
+  "id": "drawstring-shorts",
+  "name": "Drawstring Shorts",
+  "price": 220,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Easy shorts with a drawstring waist and side pockets, in seven colours.",
+  "photos": [
+   {
+    "src": "/photos/p39457552.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457552/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#24252B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457552.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457552/"
+    }
+   },
+   {
+    "name": "Grey",
+    "hex": "#8D8D8D",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p39457548.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457548/"
+    }
+   },
+   {
+    "name": "Forest",
+    "hex": "#2F5B4C",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p39457550.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457550/"
+    }
+   },
+   {
+    "name": "Royal Blue",
+    "hex": "#22358A",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457546.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457546/"
+    }
+   },
+   {
+    "name": "Red",
+    "hex": "#A8242B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457549.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457549/"
+    }
+   },
+   {
+    "name": "Pink",
+    "hex": "#DB6E9D",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457547.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457547/"
+    }
+   },
+   {
+    "name": "Lilac Grey",
+    "hex": "#A9A3B0",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p39457553.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457553/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Drawstring waist",
+   "Side pockets",
+   "Above the knee"
+  ]
+ },
+ {
+  "id": "coloured-denim-shorts",
+  "name": "Coloured Denim Shorts",
+  "price": 260,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "High-waisted denim shorts with a turned-up hem. Pick the classic blue or go bright.",
+  "photos": [
+   {
+    "src": "/photos/p39457673.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457673/"
+  },
+  "colours": [
+   {
+    "name": "Blue",
+    "hex": "#5F7FA3",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457673.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457673/"
+    }
+   },
+   {
+    "name": "Red",
+    "hex": "#CF3B3B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457661.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457661/"
+    }
+   },
+   {
+    "name": "Yellow",
+    "hex": "#EBD13B",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457674.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457674/"
+    }
+   },
+   {
+    "name": "Dusty Pink",
+    "hex": "#D48C90",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457664.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457664/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "High waist",
+   "Turn-up hem",
+   "Five pockets"
+  ]
+ },
+ {
+  "id": "tassel-shorts",
+  "name": "Tassel Tie Shorts",
+  "price": 200,
+  "was": 250,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Soft shorts with a contrast trim and a tasselled tie at the waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457524.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457524/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457524.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457524/"
+    }
+   },
+   {
+    "name": "Charcoal",
+    "hex": "#5B5957",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p39457525.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457526.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457525/"
+    }
+   },
+   {
+    "name": "Burgundy",
+    "hex": "#6E2A2A",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457527.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457527/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Tassel tie waist",
+   "Contrast trim",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "ditsy-floral-shorts",
+  "name": "Ditsy Floral Shorts",
+  "price": 200,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Light shorts in a small flower print with a tie waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457562.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457562/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#C5343B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457562.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457562/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1F1E20",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457563.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457563/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Tie waist",
+   "All-over print",
+   "Short length"
+  ]
+ },
+ {
+  "id": "button-front-shorts",
+  "name": "Button-Front Shorts",
+  "price": 250,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "High-waisted shorts with a row of buttons and a rolled hem.",
+  "photos": [
+   {
+    "src": "/photos/p39457538.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457538/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#201F1F",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457538.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457538/"
+    }
+   },
+   {
+    "name": "Olive",
+    "hex": "#5E624B",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p39457539.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457539/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Button front",
+   "High waist",
+   "Rolled hem"
+  ]
+ },
+ {
+  "id": "drawcord-joggers",
+  "name": "Drawcord Joggers",
+  "price": 300,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Slim joggers with a contrast drawcord and cuffed ankles. Seven colours, one for every day.",
+  "photos": [
+   {
+    "src": "/photos/p39457735.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457735/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#A3A3A3",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p39457735.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457735/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1F1E1E",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457535.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457535/"
+    }
+   },
+   {
+    "name": "Beige",
+    "hex": "#D9C6B4",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p39457734.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457734/"
+    }
+   },
+   {
+    "name": "Red",
+    "hex": "#B8232B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457736.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457736/"
+    }
+   },
+   {
+    "name": "Mint",
+    "hex": "#A9DCD0",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p39457738.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457738/"
+    }
+   },
+   {
+    "name": "Sky Blue",
+    "hex": "#35A6C9",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457743.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457743/"
+    }
+   },
+   {
+    "name": "Purple",
+    "hex": "#4B2468",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p39457744.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457744/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Drawcord waist",
+   "Cuffed ankles",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "cargo-joggers",
+  "name": "Cargo Joggers",
+  "price": 340,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Joggers with cargo pockets on the leg and a soft elastic waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457564.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457564/"
+  },
+  "colours": [
+   {
+    "name": "Lilac",
+    "hex": "#A7A3C9",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p39457564.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457564/"
+    }
+   },
+   {
+    "name": "Dusty Pink",
+    "hex": "#C08A8A",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457565.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457565/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Leg pockets",
+   "Elastic waist",
+   "Cuffed ankles"
+  ]
+ },
+ {
+  "id": "tapered-trousers",
+  "name": "Tapered Tie Trousers",
+  "price": 320,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Light trousers with a tie waist and a tapered leg that stops at the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p39457504.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457504/"
+  },
+  "colours": [
+   {
+    "name": "Mustard",
+    "hex": "#DDA53B",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457504.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457504/"
+    }
+   },
+   {
+    "name": "Brown",
+    "hex": "#5B4636",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p39457503.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457503/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Tie waist",
+   "Tapered leg",
+   "Ankle length"
+  ]
+ },
+ {
+  "id": "cropped-wide-trousers",
+  "name": "Cropped Wide Trousers",
+  "price": 320,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Wide, breezy trousers cut above the ankle, with a drawstring waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457557.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457557/"
+  },
+  "colours": [
+   {
+    "name": "Mauve",
+    "hex": "#C3A5AC",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457557.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457557/"
+    }
+   },
+   {
+    "name": "Mint",
+    "hex": "#B5D2C5",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p39457558.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457558/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Drawstring waist",
+   "Wide leg",
+   "Cropped length"
+  ]
+ },
+ {
+  "id": "soft-denim-trousers",
+  "name": "Soft Denim Trousers",
+  "price": 360,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Straight, soft trousers with the look of denim and the comfort of joggers.",
+  "photos": [
+   {
+    "src": "/photos/p39457728.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457728/"
+  },
+  "colours": [
+   {
+    "name": "Light Blue",
+    "hex": "#7F9BBC",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457728.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457728/"
+    }
+   },
+   {
+    "name": "Navy",
+    "hex": "#2F4472",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457729.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457729/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Tie waist",
+   "Straight leg",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "skinny-jeans",
+  "name": "Skinny Jeans",
+  "price": 380,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Close-fitting jeans with a mid rise and plenty of stretch.",
+  "photos": [
+   {
+    "src": "/photos/p39457751.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457751/"
+  },
+  "colours": [
+   {
+    "name": "Indigo",
+    "hex": "#2E3A4F",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457751.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457751/"
+    }
+   },
+   {
+    "name": "White",
+    "hex": "#F1EFEB",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p39457748.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457748/"
+    }
+   },
+   {
+    "name": "Tobacco",
+    "hex": "#7C4420",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p39457749.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457749/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Mid rise",
+   "Skinny leg",
+   "Five pockets"
+  ]
+ },
+ {
+  "id": "mom-jeans",
+  "name": "Tie-Waist Mom Jeans",
+  "price": 420,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "High-waisted jeans with a relaxed leg and a tie at the waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457820.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457807.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p39457816.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p39457805.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457820/"
+  },
+  "colours": [
+   {
+    "name": "Mid Blue",
+    "hex": "#6C8CAB",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457820.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457807.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p39457816.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p39457805.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457820/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "High waist",
+   "Tie belt",
+   "Relaxed leg"
+  ]
+ },
+ {
+  "id": "printed-wide-trousers",
+  "name": "Printed Wide-Leg Trousers",
+  "price": 340,
+  "was": 400,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Floaty wide-leg trousers in four prints. Made for hot days.",
+  "photos": [
+   {
+    "src": "/photos/p39457510.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457510/"
+  },
+  "colours": [
+   {
+    "name": "Berry Floral",
+    "hex": "#A63E4A",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457510.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457510/"
+    }
+   },
+   {
+    "name": "Rose Floral",
+    "hex": "#C98F8C",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457509.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457509/"
+    }
+   },
+   {
+    "name": "Tropical",
+    "hex": "#D9A23E",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457560.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457560/"
+    }
+   },
+   {
+    "name": "Green Paisley",
+    "hex": "#8FA393",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p39457696.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457696/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Elastic waist",
+   "Wide leg",
+   "All-over print"
+  ]
+ },
+ {
+  "id": "cropped-tee",
+  "name": "Cropped Tee",
+  "price": 180,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A fitted tee that stops at the waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457541.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457541/"
+  },
+  "colours": [
+   {
+    "name": "Orange",
+    "hex": "#EB5A2B",
+    "family": "Orange",
+    "photos": [
+     {
+      "src": "/photos/p39457541.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457541/"
+    }
+   },
+   {
+    "name": "Berry Stripe",
+    "hex": "#7E2A5C",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p39457542.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457542/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Crew neck",
+   "Fitted",
+   "Cropped length"
+  ]
+ },
+ {
+  "id": "weekend-tee",
+  "name": "Weekend Oversized Tee",
+  "price": 240,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A long, loose tee you can wear with shorts, leggings or nothing but sunshine.",
+  "photos": [
+   {
+    "src": "/photos/p39457699.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457669.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p39457678.jpg",
+    "view": "Fit"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457699/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F5F4F1",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p39457699.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457669.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p39457678.jpg",
+      "view": "Fit"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457699/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1E1D1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457698.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457698/"
+    }
+   },
+   {
+    "name": "Mustard",
+    "hex": "#E0AE1F",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457480.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457480/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Round neck",
+   "Oversized fit",
+   "Longer length"
+  ]
+ },
+ {
+  "id": "high-waist-leggings",
+  "name": "High-Waist Leggings",
+  "price": 260,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "Plain black leggings with a high waist and full-length leg.",
+  "photos": [
+   {
+    "src": "/photos/p39457716.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457817.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p39457812.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457716/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1B1A1A",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457716.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457817.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p39457812.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457716/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High waist",
+   "Full length",
+   "Stretch fit"
+  ]
+ },
+ {
+  "id": "spotted-midi-skirt",
+  "name": "Spotted Midi Skirt",
+  "price": 300,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A red midi skirt with tiny spots and buttons down the front.",
+  "photos": [
+   {
+    "src": "/photos/p39457516.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457517.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457516/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#8E2530",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457516.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457517.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457516/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Button front",
+   "Midi length",
+   "High waist"
+  ]
+ },
+ {
+  "id": "button-mini-skirt",
+  "name": "Button Mini Skirt",
+  "price": 240,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A white mini skirt with buttons down the front.",
+  "photos": [
+   {
+    "src": "/photos/p39457537.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457537/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F2F0EA",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p39457537.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457537/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Button front",
+   "Mini length",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "belted-day-dress",
+  "name": "Belted Day Dress",
+  "price": 380,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A sleeveless mustard dress with a tie belt and a full skirt.",
+  "photos": [
+   {
+    "src": "/photos/p39457808.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457811.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457808/"
+  },
+  "colours": [
+   {
+    "name": "Mustard",
+    "hex": "#DFA22E",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457808.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457811.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457808/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Tie belt",
+   "Sleeveless",
+   "Knee length"
+  ]
+ },
+ {
+  "id": "coral-tie-dress",
+  "name": "Coral Tie Dress",
+  "price": 360,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A short-sleeved coral dress that ties at the waist.",
+  "photos": [
+   {
+    "src": "/photos/p39457818.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457810.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457818/"
+  },
+  "colours": [
+   {
+    "name": "Coral",
+    "hex": "#D0584F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457818.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457810.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457818/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Tie waist",
+   "Short sleeves",
+   "Above the knee"
+  ]
+ },
+ {
+  "id": "floral-chiffon-dress",
+  "name": "Floral Chiffon Dress",
+  "price": 420,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A layered chiffon dress with short sleeves, shown from the back so you can see the drape.",
+  "photos": [
+   {
+    "src": "/photos/p39457511.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457511/"
+  },
+  "colours": [
+   {
+    "name": "Red Floral",
+    "hex": "#CF3A34",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457511.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457511/"
+    }
+   },
+   {
+    "name": "Lilac Floral",
+    "hex": "#B39BC4",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p39457512.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457512/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Layered hem",
+   "Short sleeves",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "crossbody-bag",
+  "name": "Buckle Crossbody Bag",
+  "price": 350,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A small structured bag with a buckle flap and an adjustable strap.",
+  "photos": [
+   {
+    "src": "/photos/p39457720.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457720/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1E",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457720.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457720/"
+    }
+   },
+   {
+    "name": "Red",
+    "hex": "#A3242C",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457721.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457721/"
+    }
+   },
+   {
+    "name": "Light Blue",
+    "hex": "#7FA3CC",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457722.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457722/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Adjustable strap",
+   "Buckle flap",
+   "Fits phone, cards and keys"
+  ]
+ },
+ {
+  "id": "metallic-belt-bag",
+  "name": "Metallic Belt Bag",
+  "price": 220,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Unisex",
+  "kind": "tee",
+  "description": "A shiny belt bag you can wear at the waist or across your chest.",
+  "photos": [
+   {
+    "src": "/photos/p39457691.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39457690.jpg",
+    "view": "At the waist"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457691/"
+  },
+  "colours": [
+   {
+    "name": "Magenta",
+    "hex": "#A3246F",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457691.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39457690.jpg",
+      "view": "At the waist"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457691/"
+    }
+   },
+   {
+    "name": "Blue",
+    "hex": "#2B4FA8",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39457692.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457692/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Adjustable strap",
+   "Zip pockets",
+   "Wear two ways"
+  ]
+ },
+ {
+  "id": "everyday-belt-bag",
+  "name": "Everyday Belt Bag",
+  "price": 220,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Unisex",
+  "kind": "tee",
+  "description": "A neat bag with a zip front and a wide strap.",
+  "photos": [
+   {
+    "src": "/photos/p39457676.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457676/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457676.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457676/"
+    }
+   },
+   {
+    "name": "Cream",
+    "hex": "#EDE6D8",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p39457677.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457677/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Zip front",
+   "Wide strap",
+   "Wear two ways"
+  ]
+ },
+ {
+  "id": "zip-purse",
+  "name": "Zip-Around Purse",
+  "price": 150,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A slim purse with a zip all the way round and room for cards, notes and coins.",
+  "photos": [
+   {
+    "src": "/photos/p39457675.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457675/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457675.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457675/"
+    }
+   },
+   {
+    "name": "Red",
+    "hex": "#C3272F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457679.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457679/"
+    }
+   },
+   {
+    "name": "Beige",
+    "hex": "#D9BFA3",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p39457680.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457680/"
+    }
+   },
+   {
+    "name": "Hot Pink",
+    "hex": "#D6479B",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p39457685.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457685/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Zip-around",
+   "Card slots",
+   "Wrist size"
+  ]
+ },
+ {
+  "id": "strappy-stilettos",
+  "name": "Strappy Stiletto Heels",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Slim heels with three fine straps and a zip at the back. Silver, gold or black.",
+  "photos": [
+   {
+    "src": "/photos/p39457485.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p39457483.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457485/"
+  },
+  "colours": [
+   {
+    "name": "Silver",
+    "hex": "#C5C7CA",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p39457485.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p39457483.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457485/"
+    }
+   },
+   {
+    "name": "Gold",
+    "hex": "#C9A96B",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p39457489.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p39457494.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457489/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1D1C1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457496.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p39457484.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457496/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Stiletto heel",
+   "Zip back",
+   "Open toe"
+  ]
+ },
+ {
+  "id": "cross-strap-heels",
+  "name": "Cross-Strap Block Heels",
+  "price": 420,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Pointed shoes with crossed ankle straps and a block heel you can walk in.",
+  "photos": [
+   {
+    "src": "/photos/p39457479.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Engin Akyurt",
+   "url": "https://www.pexels.com/photo/39457479/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#C21F2B",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p39457479.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457479/"
+    }
+   },
+   {
+    "name": "Black Zigzag",
+    "hex": "#222122",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p39457481.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p39457482.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Engin Akyurt",
+     "url": "https://www.pexels.com/photo/39457481/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Block heel",
+   "Ankle straps",
+   "Pointed toe"
+  ]
+ },
+ {
+  "id": "trail-boots",
+  "name": "Trail Lace-Up Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Padded lace-up boots with a chunky sole that grips. Honey, charcoal or brown.",
+  "photos": [
+   {
+    "src": "/photos/p30229930.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p30229919.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p30229924.jpg",
+    "view": "Angle"
+   }
+  ],
+  "credit": {
+   "by": "丹 师",
+   "url": "https://www.pexels.com/photo/30229930/"
+  },
+  "colours": [
+   {
+    "name": "Honey",
+    "hex": "#C68F3E",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p30229930.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30229919.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30229924.jpg",
+      "view": "Angle"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30229930/"
+    }
+   },
+   {
+    "name": "Charcoal",
+    "hex": "#4F524D",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p30229928.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30229936.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p30229931.jpg",
+      "view": "Angle"
+     },
+     {
+      "src": "/photos/p30229900.jpg",
+      "view": "On foot"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30229928/"
+    }
+   },
+   {
+    "name": "Brown",
+    "hex": "#54352B",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p30229955.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30229957.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30229958.jpg",
+      "view": "Angle"
+     },
+     {
+      "src": "/photos/p30229963.jpg",
+      "view": "Pair, side"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30229955/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Lace-up",
+   "Chunky sole",
+   "Padded ankle"
+  ]
+ },
+ {
+  "id": "heritage-work-boots",
+  "name": "Heritage Work Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Classic six-eye work boots that look better the more you wear them.",
+  "photos": [
+   {
+    "src": "/photos/p30156648.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p30156649.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p30156664.jpg",
+    "view": "Sole"
+   },
+   {
+    "src": "/photos/p30156679.jpg",
+    "view": "On foot"
+   }
+  ],
+  "credit": {
+   "by": "丹 师",
+   "url": "https://www.pexels.com/photo/30156648/"
+  },
+  "colours": [
+   {
+    "name": "Honey",
+    "hex": "#C9943F",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p30156648.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30156649.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30156664.jpg",
+      "view": "Sole"
+     },
+     {
+      "src": "/photos/p30156679.jpg",
+      "view": "On foot"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30156648/"
+    }
+   },
+   {
+    "name": "Dark Brown",
+    "hex": "#4E352B",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p30156653.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30156654.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30156659.jpg",
+      "view": "Sole"
+     },
+     {
+      "src": "/photos/p30156675.jpg",
+      "view": "On foot"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30156653/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Heavy sole",
+   "Pull tab"
+  ]
+ },
+ {
+  "id": "suede-desert-boots",
+  "name": "Suede Desert Boots",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Light suede-look boots with a soft collar and an easy lace-up fit.",
+  "photos": [
+   {
+    "src": "/photos/p30272888.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p30272892.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p30272887.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p30272895.jpg",
+    "view": "On foot"
+   }
+  ],
+  "credit": {
+   "by": "丹 师",
+   "url": "https://www.pexels.com/photo/30272888/"
+  },
+  "colours": [
+   {
+    "name": "Sand",
+    "hex": "#A99274",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p30272888.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30272892.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p30272887.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30272895.jpg",
+      "view": "On foot"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30272888/"
+    }
+   },
+   {
+    "name": "Brown",
+    "hex": "#6B5444",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p30272905.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p30272903.jpg",
+      "view": "On foot"
+     },
+     {
+      "src": "/photos/p30272904.jpg",
+      "view": "On foot, side"
+     }
+    ],
+    "credit": {
+     "by": "丹 师",
+     "url": "https://www.pexels.com/photo/30272905/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Suede look",
+   "Flexible sole"
+  ]
+ },
+ {
+  "id": "buckle-platform-heels",
+  "name": "Buckle Platform Heels",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "High platforms with double buckles and a solid block heel.",
+  "photos": [
+   {
+    "src": "/photos/p31450729.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p31450731.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p31450722.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450729/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1E",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450729.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450731.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p31450722.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450729/"
+    }
+   },
+   {
+    "name": "Silver",
+    "hex": "#C4C5C8",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p31450730.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450712.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450730/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Block heel",
+   "Platform sole",
+   "Buckle straps"
+  ]
+ },
+ {
+  "id": "wrap-ankle-heels",
+  "name": "Wrap-Ankle Heels",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Slim heels with a wide strap that wraps round the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p31450733.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p31450732.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450733/"
+  },
+  "colours": [
+   {
+    "name": "Tan",
+    "hex": "#8E4A2C",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p31450733.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p31450732.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450733/"
+    }
+   },
+   {
+    "name": "Silver",
+    "hex": "#BFC1C5",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p31450736.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450736/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1D1C1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450734.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450734/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Stiletto heel",
+   "Wrap strap",
+   "Open toe"
+  ]
+ },
+ {
+  "id": "buckle-ankle-boots",
+  "name": "Buckle Ankle Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Pointed ankle boots with a stack of buckles and a slim heel.",
+  "photos": [
+   {
+    "src": "/photos/p31450741.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p31450740.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450741/"
+  },
+  "colours": [
+   {
+    "name": "Tan",
+    "hex": "#8F4524",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p31450741.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p31450740.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450741/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1C1B1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450743.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450744.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p31450742.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450743/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Slim heel",
+   "Buckle straps",
+   "Pointed toe"
+  ]
+ },
+ {
+  "id": "pointed-buckle-flats",
+  "name": "Pointed Buckle Flats",
+  "price": 380,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Flat pointed shoes with a slingback strap and small buckles.",
+  "photos": [
+   {
+    "src": "/photos/p31450724.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p31450727.jpg",
+    "view": "On foot"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450724/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1E",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450724.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450727.jpg",
+      "view": "On foot"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450724/"
+    }
+   },
+   {
+    "name": "Silver",
+    "hex": "#BFC0C4",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p31450725.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450728.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450725/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Flat",
+   "Slingback",
+   "Pointed toe"
+  ]
+ },
+ {
+  "id": "black-wedge-sandals",
+  "name": "Jute Wedge Sandals",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Suede-look sandals on a tall woven wedge, with a buckle at the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p31450984.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p31450991.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450984/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1A",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450984.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450991.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450984/"
+    }
+   },
+   {
+    "name": "Tan",
+    "hex": "#A9592B",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p31451005.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31451005/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Woven wedge",
+   "Buckle ankle strap",
+   "Open toe"
+  ]
+ },
+ {
+  "id": "buckle-slides",
+  "name": "Big-Buckle Slides",
+  "price": 300,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Slip-on slides with a big gold buckle and a moulded footbed.",
+  "photos": [
+   {
+    "src": "/photos/p31451008.jpg",
+    "view": "Top"
+   },
+   {
+    "src": "/photos/p31451006.jpg",
+    "view": "All colours"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31451008/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1C1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31451008.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31451006.jpg",
+      "view": "All colours"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31451008/"
+    }
+   },
+   {
+    "name": "Burgundy",
+    "hex": "#8A1537",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p31451009.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31451006.jpg",
+      "view": "All colours"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31451009/"
+    }
+   },
+   {
+    "name": "Tan",
+    "hex": "#A9521F",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p31451010.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31451006.jpg",
+      "view": "All colours"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31451010/"
+    }
+   },
+   {
+    "name": "Olive",
+    "hex": "#5C5138",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p31451007.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31451006.jpg",
+      "view": "All colours"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31451007/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Slip-on",
+   "Moulded footbed",
+   "Gold buckle"
+  ]
+ },
+ {
+  "id": "studded-sandals",
+  "name": "Studded Flat Sandals",
+  "price": 360,
+  "was": 420,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Flat sandals with gold studs and a buckle at the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p31450985.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p31450986.jpg",
+    "view": "Top"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450985/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450985.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450986.jpg",
+      "view": "Top"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450985/"
+    }
+   },
+   {
+    "name": "Leopard Tan",
+    "hex": "#9A5A35",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p31450988.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31450994.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450988/"
+    }
+   },
+   {
+    "name": "Burgundy",
+    "hex": "#4F2426",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p31450998.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p31450989.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450998/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "Sale",
+  "featured": false,
+  "details": [
+   "Flat",
+   "Gold studs",
+   "Buckle ankle strap"
+  ]
+ },
+ {
+  "id": "studded-court-heels",
+  "name": "Studded-Strap Heels",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Pointed heels with a studded strap around the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p31450999.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p31450996.jpg",
+    "view": "Angle"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/31450999/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#A6371F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p31450999.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450996.jpg",
+      "view": "Angle"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450999/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1C1B1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31450995.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p31450990.jpg",
+      "view": "Angle"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/31450995/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Pointed toe",
+   "Mid heel",
+   "Studded strap"
+  ]
+ },
+ {
+  "id": "mint-knit-sneakers",
+  "name": "Knit Comfort Sneakers",
+  "price": 420,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Light knit lace-ups with a soft, springy sole.",
+  "photos": [
+   {
+    "src": "/photos/p38154578.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p38154571.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/p38154579.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p38154572.jpg",
+    "view": "Lace-up"
+   }
+  ],
+  "credit": {
+   "by": "Makrufin Muhammad",
+   "url": "https://www.pexels.com/photo/38154578/"
+  },
+  "colours": [
+   {
+    "name": "Mint",
+    "hex": "#7FD0C4",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p38154578.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p38154571.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/p38154579.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p38154572.jpg",
+      "view": "Lace-up"
+     }
+    ],
+    "credit": {
+     "by": "Makrufin Muhammad",
+     "url": "https://www.pexels.com/photo/38154578/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Knit upper",
+   "Lace-up",
+   "Cushioned sole"
+  ]
+ },
+ {
+  "id": "red-velvet-heels",
+  "name": "Red Velvet Heels",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Deep red heels with a tall block heel and crossed front.",
+  "photos": [
+   {
+    "src": "/photos/p3682292.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p3682290.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p3682293.jpg",
+    "view": "Top"
+   }
+  ],
+  "credit": {
+   "by": "Castorly Stock",
+   "url": "https://www.pexels.com/photo/3682292/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#A3141F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p3682292.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p3682290.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p3682293.jpg",
+      "view": "Top"
+     }
+    ],
+    "credit": {
+     "by": "Castorly Stock",
+     "url": "https://www.pexels.com/photo/3682292/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Block heel",
+   "Ankle strap",
+   "Open toe"
+  ]
+ },
+ {
+  "id": "tan-brogues",
+  "name": "Tan Brogues",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Polished lace-up brogues with punched detail.",
+  "photos": [
+   {
+    "src": "/photos/p6764989.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p6764994.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Tima Miroshnichenko",
+   "url": "https://www.pexels.com/photo/6764989/"
+  },
+  "colours": [
+   {
+    "name": "Tan",
+    "hex": "#8A4B26",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p6764989.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p6764994.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/photo/6764989/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Lace-up",
+   "Brogue detail",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "lime-mules",
+  "name": "Lime Square-Toe Mules",
+  "price": 300,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Bright slip-on mules with a square toe.",
+  "photos": [
+   {
+    "src": "/photos/p7691385.jpg",
+    "view": "Top"
+   },
+   {
+    "src": "/photos/p7691393.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Monstera Production",
+   "url": "https://www.pexels.com/photo/7691385/"
+  },
+  "colours": [
+   {
+    "name": "Lime",
+    "hex": "#C2D03A",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p7691385.jpg",
+      "view": "Top"
+     },
+     {
+      "src": "/photos/p7691393.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/7691385/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Slip-on",
+   "Square toe",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "honey-derbies",
+  "name": "Honey Derby Shoes",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Smart lace-ups in a warm honey brown.",
+  "photos": [
+   {
+    "src": "/photos/p12210270.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p12210271.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Euwan Marbaniang",
+   "url": "https://www.pexels.com/photo/12210270/"
+  },
+  "colours": [
+   {
+    "name": "Honey",
+    "hex": "#B97A34",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p12210270.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p12210271.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Euwan Marbaniang",
+     "url": "https://www.pexels.com/photo/12210270/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Pointed toe",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "heeled-loafers",
+  "name": "Heeled Loafers",
+  "price": 420,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Black loafers with a chunky heel. Office on Monday, out on Friday.",
+  "photos": [
+   {
+    "src": "/photos/p12112062.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p12112063.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Pexels User",
+   "url": "https://www.pexels.com/photo/12112062/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#201F1F",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p12112062.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p12112063.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Pexels User",
+     "url": "https://www.pexels.com/photo/12112062/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Slip-on",
+   "Block heel",
+   "Round toe"
+  ]
+ },
+ {
+  "id": "taupe-derbies",
+  "name": "Taupe Derby Shoes",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Soft taupe lace-ups for work and Sundays.",
+  "photos": [
+   {
+    "src": "/photos/p293405.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p293404.jpg",
+    "view": "Top"
+   }
+  ],
+  "credit": {
+   "by": "Lukas Blazek",
+   "url": "https://www.pexels.com/photo/293405/"
+  },
+  "colours": [
+   {
+    "name": "Taupe",
+    "hex": "#8B7365",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p293405.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p293404.jpg",
+      "view": "Top"
+     }
+    ],
+    "credit": {
+     "by": "Lukas Blazek",
+     "url": "https://www.pexels.com/photo/293405/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Slim toe",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "chelsea-boots",
+  "name": "Chelsea Boots",
+  "price": 500,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Unisex",
+  "kind": "sneaker",
+  "description": "Pull-on ankle boots with stretch sides and a crepe-look sole.",
+  "photos": [
+   {
+    "src": "/photos/p35654933.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p35654968.jpg",
+    "view": "Angle"
+   },
+   {
+    "src": "/photos/p35654972.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p35654980.jpg",
+    "view": "In hand"
+   }
+  ],
+  "credit": {
+   "by": "Daniel & Hannah Snipes",
+   "url": "https://www.pexels.com/photo/35654933/"
+  },
+  "colours": [
+   {
+    "name": "Natural Tan",
+    "hex": "#C08A5B",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p35654933.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p35654968.jpg",
+      "view": "Angle"
+     },
+     {
+      "src": "/photos/p35654972.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p35654980.jpg",
+      "view": "In hand"
+     }
+    ],
+    "credit": {
+     "by": "Daniel & Hannah Snipes",
+     "url": "https://www.pexels.com/photo/35654933/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1E1C1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p35654970.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p35654956.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Daniel & Hannah Snipes",
+     "url": "https://www.pexels.com/photo/35654970/"
+    }
+   }
+  ],
+  "sizes": [
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Pull-on",
+   "Stretch sides",
+   "Pull tab"
+  ]
+ },
+ {
+  "id": "cognac-derbies",
+  "name": "Cognac Derby Shoes",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Smooth lace-ups with a slim shape and a deep shine.",
+  "photos": [
+   {
+    "src": "/photos/p26587838.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Rohit Sharma",
+   "url": "https://www.pexels.com/photo/26587838/"
+  },
+  "colours": [
+   {
+    "name": "Cognac",
+    "hex": "#A5532A",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p26587838.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Rohit Sharma",
+     "url": "https://www.pexels.com/photo/26587838/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Slim toe",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "textured-derbies",
+  "name": "Textured Derby Shoes",
+  "price": 480,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Men",
+  "kind": "sneaker",
+  "description": "Brown lace-ups with a textured finish.",
+  "photos": [
+   {
+    "src": "/photos/p26587826.jpg",
+    "view": "Pair"
+   }
+  ],
+  "credit": {
+   "by": "Rohit Sharma",
+   "url": "https://www.pexels.com/photo/26587826/"
+  },
+  "colours": [
+   {
+    "name": "Brown",
+    "hex": "#6F4025",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p26587826.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Rohit Sharma",
+     "url": "https://www.pexels.com/photo/26587826/"
+    }
+   }
+  ],
+  "sizes": [
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "Lace-up",
+   "Textured finish",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "silver-strap-sandals",
+  "name": "Silver Strap Sandals",
+  "price": 400,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Fine-strapped sandals with a shimmer finish.",
+  "photos": [
+   {
+    "src": "/photos/p30233012.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p30233011.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Bruno Mattos",
+   "url": "https://www.pexels.com/photo/30233012/"
+  },
+  "colours": [
+   {
+    "name": "Silver",
+    "hex": "#C9C3BD",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p30233012.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p30233011.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Bruno Mattos",
+     "url": "https://www.pexels.com/photo/30233012/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Fine straps",
+   "Square toe",
+   "Low heel"
+  ]
+ },
+ {
+  "id": "gold-slingbacks",
+  "name": "Gold Slingback Heels",
+  "price": 450,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Gold slingbacks with a jewelled front. Wedding season, handled.",
+  "photos": [
+   {
+    "src": "/photos/p34736062.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/p34736060.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Alfredo Dacosta",
+   "url": "https://www.pexels.com/photo/34736062/"
+  },
+  "colours": [
+   {
+    "name": "Gold",
+    "hex": "#B98F35",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p34736062.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/p34736060.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Alfredo Dacosta",
+     "url": "https://www.pexels.com/photo/34736062/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Slingback",
+   "Slim heel",
+   "Jewelled front"
+  ]
+ },
+ {
+  "id": "black-strap-heels",
+  "name": "Black Strap Heels",
+  "price": 420,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Simple black heels with one strap at the toe and one at the ankle.",
+  "photos": [
+   {
+    "src": "/photos/p32285300.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p32285307.jpg",
+    "view": "Angle"
+   }
+  ],
+  "credit": {
+   "by": "Nadir Valiyev",
+   "url": "https://www.pexels.com/photo/32285300/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p32285300.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p32285307.jpg",
+      "view": "Angle"
+     }
+    ],
+    "credit": {
+     "by": "Nadir Valiyev",
+     "url": "https://www.pexels.com/photo/32285300/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Slim heel",
+   "Ankle strap",
+   "Open toe"
+  ]
+ },
+ {
+  "id": "fuchsia-blazer",
+  "name": "Fuchsia Blazer",
+  "price": 480,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A loud pink blazer with a loose fit. Let it do the talking.",
+  "photos": [
+   {
+    "src": "/photos/p5775969.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p5775975.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p5775968.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Anna Tarazevich",
+   "url": "https://www.pexels.com/photo/5775969/"
+  },
+  "colours": [
+   {
+    "name": "Fuchsia",
+    "hex": "#C2278B",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p5775969.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p5775975.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p5775968.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Anna Tarazevich",
+     "url": "https://www.pexels.com/photo/5775969/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Lapel collar",
+   "Loose fit",
+   "Long sleeves"
+  ]
+ },
+ {
+  "id": "navy-trouser-suit",
+  "name": "Navy Trouser Suit",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A navy blazer and matching trousers, cut sharp.",
+  "photos": [
+   {
+    "src": "/photos/p10040261.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p10040262.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Евгений Горман",
+   "url": "https://www.pexels.com/photo/10040261/"
+  },
+  "colours": [
+   {
+    "name": "Navy",
+    "hex": "#2C3B52",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p10040261.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p10040262.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Евгений Горман",
+     "url": "https://www.pexels.com/photo/10040261/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Blazer and trousers",
+   "Lapel collar",
+   "Straight leg"
+  ]
+ },
+ {
+  "id": "long-yellow-cardigan",
+  "name": "Long Yellow Cardigan",
+  "price": 420,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A knee-length knit cardigan in bright yellow.",
+  "photos": [
+   {
+    "src": "/photos/p885588.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p885590.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Godisable Jacob",
+   "url": "https://www.pexels.com/photo/885588/"
+  },
+  "colours": [
+   {
+    "name": "Yellow",
+    "hex": "#EFD52F",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p885588.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p885590.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Godisable Jacob",
+     "url": "https://www.pexels.com/photo/885588/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Open front",
+   "Long length",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "black-satin-dress",
+  "name": "Black Satin Midi Dress",
+  "price": 480,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A strapless satin dress with a high split.",
+  "photos": [
+   {
+    "src": "/photos/p7462006.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p7462010.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Vika Glitter",
+   "url": "https://www.pexels.com/photo/7462006/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p7462006.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p7462010.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Vika Glitter",
+     "url": "https://www.pexels.com/photo/7462006/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Strapless",
+   "Side split",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "classic-white-tee",
+  "name": "Fitted White Tee",
+  "price": 180,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A close-fitting white tee with a scoop neck.",
+  "photos": [
+   {
+    "src": "/photos/p7665791.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p7665788.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p7665784.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Heitor Verdi",
+   "url": "https://www.pexels.com/photo/7665791/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#EDEBEE",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p7665791.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p7665788.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p7665784.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Heitor Verdi",
+     "url": "https://www.pexels.com/photo/7665791/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Scoop neck",
+   "Fitted",
+   "Short sleeves"
+  ]
+ },
+ {
+  "id": "crisp-white-shirt",
+  "name": "Crisp White Shirt",
+  "price": 350,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A loose white shirt with a sharp collar. Tuck it, tie it or leave it open.",
+  "photos": [
+   {
+    "src": "/photos/p7945662.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p7945663.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p7945664.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Карина Каржавина",
+   "url": "https://www.pexels.com/photo/7945662/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#F4F2EE",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p7945662.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p7945663.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p7945664.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Карина Каржавина",
+     "url": "https://www.pexels.com/photo/7945662/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Button front",
+   "Loose fit",
+   "Long sleeves"
+  ]
+ },
+ {
+  "id": "blush-satin-gown",
+  "name": "Blush Satin Gown",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A floor-length gown with a deep neckline and a skirt that floats when you move.",
+  "photos": [
+   {
+    "src": "/photos/p9563085.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p9563078.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9563073.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p9563091.jpg",
+    "view": "Movement"
+   }
+  ],
+  "credit": {
+   "by": "Алексей Вечерин",
+   "url": "https://www.pexels.com/photo/9563085/"
+  },
+  "colours": [
+   {
+    "name": "Blush",
+    "hex": "#D9BDB8",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p9563085.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p9563078.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9563073.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p9563091.jpg",
+      "view": "Movement"
+     }
+    ],
+    "credit": {
+     "by": "Алексей Вечерин",
+     "url": "https://www.pexels.com/photo/9563085/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "V-neck",
+   "Thin straps",
+   "Floor length"
+  ]
+ },
+ {
+  "id": "pink-lounge-set",
+  "name": "Hooded Lounge Set",
+  "price": 480,
+  "was": null,
+  "category": "Activewear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "An oversized hoodie and joggers in two shades of pink.",
+  "photos": [
+   {
+    "src": "/photos/p10877553.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p10877552.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Елена Вотинцева",
+   "url": "https://www.pexels.com/photo/10877553/"
+  },
+  "colours": [
+   {
+    "name": "Dusty Rose",
+    "hex": "#BC7E7B",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p10877553.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p10877552.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Елена Вотинцева",
+     "url": "https://www.pexels.com/photo/10877553/"
+    }
+   },
+   {
+    "name": "Blush",
+    "hex": "#DDB3AC",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p10877543.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p10877545.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Елена Вотинцева",
+     "url": "https://www.pexels.com/photo/10877543/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Hoodie and joggers",
+   "Oversized fit",
+   "Front pocket"
+  ]
+ },
+ {
+  "id": "sage-cardigan",
+  "name": "Sage Cardigan",
+  "price": 380,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A soft V-neck cardigan with small buttons.",
+  "photos": [
+   {
+    "src": "/photos/p12811535.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p12811533.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p12812231.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Bernice Lew",
+   "url": "https://www.pexels.com/photo/12811535/"
+  },
+  "colours": [
+   {
+    "name": "Sage",
+    "hex": "#B5AD7F",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p12811535.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p12811533.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p12812231.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Bernice Lew",
+     "url": "https://www.pexels.com/photo/12811535/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "V-neck",
+   "Button front",
+   "Relaxed fit"
+  ]
+ },
+ {
+  "id": "red-wide-trousers",
+  "name": "Red Wide-Leg Trousers",
+  "price": 380,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "High-waisted red trousers with a wide, straight leg.",
+  "photos": [
+   {
+    "src": "/photos/p16459074.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p16459076.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Kawê Rodrigues",
+   "url": "https://www.pexels.com/photo/16459074/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#B3243A",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p16459074.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p16459076.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Kawê Rodrigues",
+     "url": "https://www.pexels.com/photo/16459074/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High waist",
+   "Wide leg",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "grey-wrap-skirt",
+  "name": "Grey Split Midi Skirt",
+  "price": 320,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A grey midi skirt with a side split and a high waist.",
+  "photos": [
+   {
+    "src": "/photos/p16846964.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p16846970.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Kawê Rodrigues",
+   "url": "https://www.pexels.com/photo/16846964/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#7A7C79",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p16846964.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p16846970.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Kawê Rodrigues",
+     "url": "https://www.pexels.com/photo/16846964/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High waist",
+   "Side split",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "sky-maxi-dress",
+  "name": "Sky Blue Maxi Dress",
+  "price": 460,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A long, soft blue dress with flutter sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p17486477.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p17486478.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p17486480.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Oscar Calstrom",
+   "url": "https://www.pexels.com/photo/17486477/"
+  },
+  "colours": [
+   {
+    "name": "Sky Blue",
+    "hex": "#4FB3C9",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p17486477.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p17486478.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p17486480.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Oscar Calstrom",
+     "url": "https://www.pexels.com/photo/17486477/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Flutter sleeves",
+   "Gathered waist",
+   "Maxi length"
+  ]
+ },
+ {
+  "id": "biker-jacket",
+  "name": "Black Biker Jacket",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A leather-look biker jacket with a side zip.",
+  "photos": [
+   {
+    "src": "/photos/p18038131.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p18038129.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Денис Ладика",
+   "url": "https://www.pexels.com/photo/18038131/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p18038131.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p18038129.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Денис Ладика",
+     "url": "https://www.pexels.com/photo/18038131/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Side zip",
+   "Wide collar",
+   "Zip pockets"
+  ]
+ },
+ {
+  "id": "white-crop-top",
+  "name": "White Halter Crop Top",
+  "price": 180,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A snug halter-neck top that stops above the waist.",
+  "photos": [
+   {
+    "src": "/photos/p18490991.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p18490995.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Nino Sanger",
+   "url": "https://www.pexels.com/photo/18490991/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#EFEAE3",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p18490991.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p18490995.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Nino Sanger",
+     "url": "https://www.pexels.com/photo/18490991/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Halter neck",
+   "Cropped",
+   "Fitted"
+  ]
+ },
+ {
+  "id": "red-longline-coat",
+  "name": "Red Longline Coat",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A bright red coat with big lapels and a long, clean line.",
+  "photos": [
+   {
+    "src": "/photos/p20384591.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p20384586.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Eden FC",
+   "url": "https://www.pexels.com/photo/20384591/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#A5172F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p20384591.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p20384586.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Eden FC",
+     "url": "https://www.pexels.com/photo/20384591/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Wide lapels",
+   "Long length",
+   "Side pockets"
+  ]
+ },
+ {
+  "id": "ankara-off-shoulder-dress",
+  "name": "Gold Print Off-Shoulder Dress",
+  "price": 480,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A bold African print dress with a frilled off-shoulder neckline and a tie waist.",
+  "photos": [
+   {
+    "src": "/photos/p20660455.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p20660460.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p20660459.jpg",
+    "view": "Turn"
+   },
+   {
+    "src": "/photos/p20660458.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Andy Coffie",
+   "url": "https://www.pexels.com/photo/20660455/"
+  },
+  "colours": [
+   {
+    "name": "Gold Print",
+    "hex": "#B98A1F",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/p20660455.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p20660460.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p20660459.jpg",
+      "view": "Turn"
+     },
+     {
+      "src": "/photos/p20660458.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Andy Coffie",
+     "url": "https://www.pexels.com/photo/20660455/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Off-shoulder frill",
+   "Belted waist",
+   "Full skirt"
+  ]
+ },
+ {
+  "id": "purple-print-set",
+  "name": "Purple Print Two-Piece",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A purple African print top and skirt with a matching head wrap.",
+  "photos": [
+   {
+    "src": "/photos/p34169432.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p34169430.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p34169428.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Jboy Designer",
+   "url": "https://www.pexels.com/photo/34169432/"
+  },
+  "colours": [
+   {
+    "name": "Purple Print",
+    "hex": "#5C2F8E",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p34169432.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p34169430.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p34169428.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Jboy Designer",
+     "url": "https://www.pexels.com/photo/34169432/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Top and skirt",
+   "Matching head wrap",
+   "Wide sleeves"
+  ]
+ },
+ {
+  "id": "blue-print-gown",
+  "name": "Blue Print Gown",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A fitted African print gown with contrast sleeves and a side split.",
+  "photos": [
+   {
+    "src": "/photos/p30235258.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p30235257.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Black Wolf",
+   "url": "https://www.pexels.com/photo/30235258/"
+  },
+  "colours": [
+   {
+    "name": "Blue Print",
+    "hex": "#1F6E9C",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p30235258.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p30235257.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Black Wolf",
+     "url": "https://www.pexels.com/photo/30235258/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Off-shoulder",
+   "Side split",
+   "Long length"
+  ]
+ },
+ {
+  "id": "blue-geo-two-piece",
+  "name": "Blue Geo Two-Piece",
+  "price": 480,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A cropped top with puffed sleeves and matching high-waisted trousers.",
+  "photos": [
+   {
+    "src": "/photos/p39409241.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p39409246.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Khaya Motsa",
+   "url": "https://www.pexels.com/photo/39409241/"
+  },
+  "colours": [
+   {
+    "name": "Blue",
+    "hex": "#3E6189",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p39409241.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p39409246.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Khaya Motsa",
+     "url": "https://www.pexels.com/photo/39409241/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Top and trousers",
+   "Puff sleeves",
+   "High waist"
+  ]
+ },
+ {
+  "id": "flared-leather-look-trousers",
+  "name": "Flared Leather-Look Trousers",
+  "price": 420,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "High-waisted flares with a shine.",
+  "photos": [
+   {
+    "src": "/photos/p24724003.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p24724000.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Breno Cardoso",
+   "url": "https://www.pexels.com/photo/24724003/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#23272A",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p24724003.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p24724000.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Breno Cardoso",
+     "url": "https://www.pexels.com/photo/24724003/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": false,
+  "details": [
+   "High waist",
+   "Flared leg",
+   "Leather look"
+  ]
+ },
+ {
+  "id": "grey-slouchy-jumper",
+  "name": "Grey Slouchy Jumper",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A chunky grey jumper with wide sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p27641326.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p27641321.jpg",
+    "view": "Full look"
+   }
+  ],
+  "credit": {
+   "by": "Andrea Musto",
+   "url": "https://www.pexels.com/photo/27641326/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#A8A8A6",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p27641326.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p27641321.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Andrea Musto",
+     "url": "https://www.pexels.com/photo/27641326/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High neck",
+   "Oversized",
+   "Chunky knit"
+  ]
+ },
+ {
+  "id": "royal-blue-gown",
+  "name": "Royal Blue Pleated Gown",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A pleated halter gown with a beautiful open back.",
+  "photos": [
+   {
+    "src": "/photos/p27677905.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p27677909.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Vika Glitter",
+   "url": "https://www.pexels.com/photo/27677905/"
+  },
+  "colours": [
+   {
+    "name": "Royal Blue",
+    "hex": "#1E3F9E",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p27677905.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p27677909.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Vika Glitter",
+     "url": "https://www.pexels.com/photo/27677905/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Halter neck",
+   "Open back",
+   "Floor length"
+  ]
+ },
+ {
+  "id": "silver-mini-dress",
+  "name": "Silver Mini Dress",
+  "price": 420,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A shiny silver mini dress with short sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p27677899.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p27677897.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Vika Glitter",
+   "url": "https://www.pexels.com/photo/27677899/"
+  },
+  "colours": [
+   {
+    "name": "Silver",
+    "hex": "#9A9691",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p27677899.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p27677897.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Vika Glitter",
+     "url": "https://www.pexels.com/photo/27677899/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Short sleeves",
+   "Mini length",
+   "Metallic finish"
+  ]
+ },
+ {
+  "id": "emerald-satin-dress",
+  "name": "Emerald Satin Dress",
+  "price": 460,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A deep green satin dress with a draped neckline.",
+  "photos": [
+   {
+    "src": "/photos/p27731752.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p27731746.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Nelson David Feliz",
+   "url": "https://www.pexels.com/photo/27731752/"
+  },
+  "colours": [
+   {
+    "name": "Emerald",
+    "hex": "#1F4D3F",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p27731752.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p27731746.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Nelson David Feliz",
+     "url": "https://www.pexels.com/photo/27731752/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Draped neck",
+   "Thin straps",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "black-flare-coord",
+  "name": "Black Flare Co-ord",
+  "price": 460,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A twist-front top with very wide trousers.",
+  "photos": [
+   {
+    "src": "/photos/p28168172.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p28168176.jpg",
+    "view": "With jacket"
+   }
+  ],
+  "credit": {
+   "by": "pedro furtado",
+   "url": "https://www.pexels.com/photo/28168172/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1C1B1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p28168172.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p28168176.jpg",
+      "view": "With jacket"
+     }
+    ],
+    "credit": {
+     "by": "pedro furtado",
+     "url": "https://www.pexels.com/photo/28168172/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Top and trousers",
+   "High waist",
+   "Extra-wide leg"
+  ]
+ },
+ {
+  "id": "black-skater-skirt",
+  "name": "Black Skater Skirt",
+  "price": 260,
+  "was": null,
+  "category": "Bottoms",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A flippy black mini skirt with a high waist.",
+  "photos": [
+   {
+    "src": "/photos/p29076214.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p29076216.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p29076210.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Andrea Musto",
+   "url": "https://www.pexels.com/photo/29076214/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1D1C1D",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p29076214.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p29076216.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p29076210.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Andrea Musto",
+     "url": "https://www.pexels.com/photo/29076214/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High waist",
+   "Flared",
+   "Mini length"
+  ]
+ },
+ {
+  "id": "white-wrap-blouse",
+  "name": "White Wrap Blouse",
+  "price": 320,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A light wrap blouse with long sleeves and a contrast edge.",
+  "photos": [
+   {
+    "src": "/photos/p29090983.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p29090978.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Andrea Musto",
+   "url": "https://www.pexels.com/photo/29090983/"
+  },
+  "colours": [
+   {
+    "name": "White",
+    "hex": "#ECE9E6",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p29090983.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p29090978.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Andrea Musto",
+     "url": "https://www.pexels.com/photo/29090983/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Wrap front",
+   "V-neck",
+   "Long sleeves"
+  ]
+ },
+ {
+  "id": "grey-roll-neck",
+  "name": "Grey Roll-Neck Jumper",
+  "price": 360,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A fitted grey jumper with a roll neck.",
+  "photos": [
+   {
+    "src": "/photos/p30479355.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p30479359.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Augusto Carneiro Junior",
+   "url": "https://www.pexels.com/photo/30479355/"
+  },
+  "colours": [
+   {
+    "name": "Grey",
+    "hex": "#7E8084",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p30479355.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p30479359.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Augusto Carneiro Junior",
+     "url": "https://www.pexels.com/photo/30479355/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Roll neck",
+   "Long sleeves",
+   "Longer length"
+  ]
+ },
+ {
+  "id": "sleeveless-roll-neck",
+  "name": "Sleeveless Roll-Neck Top",
+  "price": 240,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A black sleeveless knit with a high neck.",
+  "photos": [
+   {
+    "src": "/photos/p31444898.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p31444899.jpg",
+    "view": "Back"
+   }
+  ],
+  "credit": {
+   "by": "Niklas Jeromin",
+   "url": "https://www.pexels.com/photo/31444898/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1C1B",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p31444898.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p31444899.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Niklas Jeromin",
+     "url": "https://www.pexels.com/photo/31444898/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "High neck",
+   "Sleeveless",
+   "Fitted"
+  ]
+ },
+ {
+  "id": "pink-belted-coat",
+  "name": "Pink Belted Coat",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A soft pink coat that ties at the waist.",
+  "photos": [
+   {
+    "src": "/photos/p32119918.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p32119919.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Mateus Oliveira",
+   "url": "https://www.pexels.com/photo/32119918/"
+  },
+  "colours": [
+   {
+    "name": "Pink",
+    "hex": "#CF7C86",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p32119918.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p32119919.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Mateus Oliveira",
+     "url": "https://www.pexels.com/photo/32119918/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Tie belt",
+   "Wide collar",
+   "Knee length"
+  ]
+ },
+ {
+  "id": "leopard-blouse",
+  "name": "Leopard Print Blouse",
+  "price": 320,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A floaty leopard print blouse with a V-neck.",
+  "photos": [
+   {
+    "src": "/photos/p32428176.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p32428179.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p32166801.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p32166803.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Andrea Musto",
+   "url": "https://www.pexels.com/photo/32428176/"
+  },
+  "colours": [
+   {
+    "name": "Leopard",
+    "hex": "#A6743F",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p32428176.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p32428179.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p32166801.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p32166803.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Andrea Musto",
+     "url": "https://www.pexels.com/photo/32428176/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "V-neck",
+   "Long sleeves",
+   "Relaxed fit"
+  ]
+ },
+ {
+  "id": "black-tailored-waistcoat",
+  "name": "Black Tailored Waistcoat",
+  "price": 360,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A sleeveless tailored waistcoat with lapels.",
+  "photos": [
+   {
+    "src": "/photos/p33354024.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p33354027.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Oliver Matos",
+   "url": "https://www.pexels.com/photo/33354024/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#232126",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p33354024.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p33354027.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Oliver Matos",
+     "url": "https://www.pexels.com/photo/33354024/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Lapels",
+   "Button front",
+   "Sleeveless"
+  ]
+ },
+ {
+  "id": "cream-knit-waistcoat",
+  "name": "Cream Waistcoat Co-ord",
+  "price": 420,
+  "was": null,
+  "category": "Tops",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A cream waistcoat with matching trousers.",
+  "photos": [
+   {
+    "src": "/photos/p40107425.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p40107421.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Davide Comunian",
+   "url": "https://www.pexels.com/photo/40107425/"
+  },
+  "colours": [
+   {
+    "name": "Cream",
+    "hex": "#E9E5DA",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/p40107425.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p40107421.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Davide Comunian",
+     "url": "https://www.pexels.com/photo/40107425/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Waistcoat and trousers",
+   "V-neck",
+   "Button front"
+  ]
+ },
+ {
+  "id": "orange-midi-dress",
+  "name": "Orange Midi Dress",
+  "price": 420,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A bright orange dress with a full skirt and pockets for your hands.",
+  "photos": [
+   {
+    "src": "/photos/p33818643.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p33818644.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Warona Rasetshwane",
+   "url": "https://www.pexels.com/photo/33818643/"
+  },
+  "colours": [
+   {
+    "name": "Orange",
+    "hex": "#C65A22",
+    "family": "Orange",
+    "photos": [
+     {
+      "src": "/photos/p33818643.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p33818644.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Warona Rasetshwane",
+     "url": "https://www.pexels.com/photo/33818643/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Full skirt",
+   "Short sleeves",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "red-satin-gown",
+  "name": "Red Satin Off-Shoulder Gown",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A red satin gown with a draped off-shoulder neck and a high split.",
+  "photos": [
+   {
+    "src": "/photos/p35661020.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p35661026.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p35661029.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Miguel Rodríguez",
+   "url": "https://www.pexels.com/photo/35661020/"
+  },
+  "colours": [
+   {
+    "name": "Red",
+    "hex": "#B5101F",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/p35661020.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p35661026.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p35661029.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Miguel Rodríguez",
+     "url": "https://www.pexels.com/photo/35661020/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Off-shoulder",
+   "High split",
+   "Floor length"
+  ]
+ },
+ {
+  "id": "plum-cape-gown",
+  "name": "Plum Cape-Sleeve Gown",
+  "price": 500,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A long plum gown with floating cape sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p36414504.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p36414508.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "abubakar mamman",
+   "url": "https://www.pexels.com/photo/36414504/"
+  },
+  "colours": [
+   {
+    "name": "Plum",
+    "hex": "#3B2347",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p36414504.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p36414508.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "abubakar mamman",
+     "url": "https://www.pexels.com/photo/36414504/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Cape sleeves",
+   "Fitted waist",
+   "Floor length"
+  ]
+ },
+ {
+  "id": "spotted-summer-dress",
+  "name": "Spotted Summer Dress",
+  "price": 380,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A cream dress with small dark spots and short puffed sleeves.",
+  "photos": [
+   {
+    "src": "/photos/p37347369.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p37347371.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Darkshade Photos",
+   "url": "https://www.pexels.com/photo/37347369/"
+  },
+  "colours": [
+   {
+    "name": "Cream Spot",
+    "hex": "#E8DECB",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p37347369.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p37347371.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Darkshade Photos",
+     "url": "https://www.pexels.com/photo/37347369/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Puff sleeves",
+   "Button front",
+   "Midi length"
+  ]
+ },
+ {
+  "id": "teal-wrap-dress",
+  "name": "Teal Print Wrap Dress",
+  "price": 400,
+  "was": null,
+  "category": "Dresses",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A wrap dress in a neat teal print with a tie waist.",
+  "photos": [
+   {
+    "src": "/photos/p37428942.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p37428941.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Macdonald Mohlala",
+   "url": "https://www.pexels.com/photo/37428942/"
+  },
+  "colours": [
+   {
+    "name": "Teal",
+    "hex": "#1C7C93",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p37428942.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p37428941.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Macdonald Mohlala",
+     "url": "https://www.pexels.com/photo/37428942/"
+    }
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Wrap front",
+   "Tie waist",
+   "Three-quarter sleeves"
+  ]
+ },
+ {
+  "id": "structured-handbag",
+  "name": "Classic Top-Handle Bag",
+  "price": 480,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A roomy top-handle bag that carries your whole day.",
+  "photos": [
+   {
+    "src": "/photos/p21897135.jpg",
+    "view": "Styled"
+   },
+   {
+    "src": "/photos/p21897124.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Muneeb Malhotra",
+   "url": "https://www.pexels.com/photo/21897135/"
+  },
+  "colours": [
+   {
+    "name": "Brown",
+    "hex": "#7A6148",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p21897135.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/p21897124.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Muneeb Malhotra",
+     "url": "https://www.pexels.com/photo/21897135/"
+    }
+   },
+   {
+    "name": "Powder Blue",
+    "hex": "#C3D3EA",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p21897137.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Muneeb Malhotra",
+     "url": "https://www.pexels.com/photo/21897137/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Top handles",
+   "Roomy inside",
+   "Stands on its own"
+  ]
+ },
+ {
+  "id": "zip-front-tote",
+  "name": "Zip-Front Tote Bag",
+  "price": 450,
+  "was": null,
+  "category": "Accessories",
+  "gender": "Women",
+  "kind": "tee",
+  "description": "A neat structured tote with a long zip down the front.",
+  "photos": [
+   {
+    "src": "/photos/p21897147.jpg",
+    "view": "Styled"
+   }
+  ],
+  "credit": {
+   "by": "Muneeb Malhotra",
+   "url": "https://www.pexels.com/photo/21897147/"
+  },
+  "colours": [
+   {
+    "name": "Sage",
+    "hex": "#9DB8A5",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p21897147.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Muneeb Malhotra",
+     "url": "https://www.pexels.com/photo/21897147/"
+    }
+   },
+   {
+    "name": "Blush",
+    "hex": "#E9C9BC",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p21897145.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Muneeb Malhotra",
+     "url": "https://www.pexels.com/photo/21897145/"
+    }
+   }
+  ],
+  "sizes": [
+   "One size"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Top handles",
+   "Front zip",
+   "Structured shape"
+  ]
+ },
+ {
+  "id": "beige-linen-shirt",
+  "name": "Beige Linen Shirt",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A loose summer shirt with rolled sleeves. Leave the top buttons open.",
+  "photos": [
+   {
+    "src": "/photos/p5149729.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p5156489.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "emre keshavarz",
+   "url": "https://www.pexels.com/photo/5149729/"
+  },
+  "colours": [
+   {
+    "name": "Beige",
+    "hex": "#D9CBAE",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p5149729.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p5156489.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "emre keshavarz",
+     "url": "https://www.pexels.com/photo/5149729/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Button front",
+   "Loose fit",
+   "Chest pocket"
+  ]
+ },
+ {
+  "id": "denim-puffer",
+  "name": "Denim Puffer Jacket",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A padded denim jacket with a fleece collar. Warm as it looks.",
+  "photos": [
+   {
+    "src": "/photos/p6764008.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p6764010.jpg",
+    "view": "Back"
+   },
+   {
+    "src": "/photos/p6764006.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/6764008/"
+  },
+  "colours": [
+   {
+    "name": "Denim Blue",
+    "hex": "#3F6288",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p6764008.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p6764010.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/p6764006.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/6764008/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Padded",
+   "Fleece collar",
+   "Zip front"
+  ]
+ },
+ {
+  "id": "teal-sweatshirt",
+  "name": "Teal Sweatshirt",
+  "price": 360,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A plain crew-neck sweatshirt in deep teal.",
+  "photos": [
+   {
+    "src": "/photos/p7764004.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p7764005.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/7764004/"
+  },
+  "colours": [
+   {
+    "name": "Teal",
+    "hex": "#2C5C66",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p7764004.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p7764005.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/7764004/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Crew neck",
+   "Regular fit",
+   "Ribbed cuffs"
+  ]
+ },
+ {
+  "id": "sage-hoodie-men",
+  "name": "Sage Hoodie",
+  "price": 450,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A soft green hoodie with a roomy hood.",
+  "photos": [
+   {
+    "src": "/photos/p9604295.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p9604304.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p9604307.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p9604306.jpg",
+    "view": "Seated"
+   }
+  ],
+  "credit": {
+   "by": "Ron Lach",
+   "url": "https://www.pexels.com/photo/9604295/"
+  },
+  "colours": [
+   {
+    "name": "Sage",
+    "hex": "#A9BFA0",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p9604295.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p9604304.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p9604307.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p9604306.jpg",
+      "view": "Seated"
+     }
+    ],
+    "credit": {
+     "by": "Ron Lach",
+     "url": "https://www.pexels.com/photo/9604295/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Pull-on",
+   "Relaxed fit",
+   "Front pocket"
+  ]
+ },
+ {
+  "id": "denim-shirt",
+  "name": "Denim Shirt",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A mid-blue denim shirt with chest pockets.",
+  "photos": [
+   {
+    "src": "/photos/p10004177.jpg",
+    "view": "Full look"
+   },
+   {
+    "src": "/photos/p10004179.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "vickie photography",
+   "url": "https://www.pexels.com/photo/10004177/"
+  },
+  "colours": [
+   {
+    "name": "Denim Blue",
+    "hex": "#2F5F96",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/p10004177.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/p10004179.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "vickie photography",
+     "url": "https://www.pexels.com/photo/10004177/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Button front",
+   "Chest pockets",
+   "Regular fit"
+  ]
+ },
+ {
+  "id": "forest-sweatshirt",
+  "name": "Forest Green Sweatshirt",
+  "price": 360,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A heavy crew-neck sweatshirt in forest green.",
+  "photos": [
+   {
+    "src": "/photos/p10349957.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p10349967.jpg",
+    "view": "Seated"
+   },
+   {
+    "src": "/photos/p10349968.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "cottonbro studio",
+   "url": "https://www.pexels.com/photo/10349957/"
+  },
+  "colours": [
+   {
+    "name": "Forest",
+    "hex": "#1F4A3C",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/p10349957.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p10349967.jpg",
+      "view": "Seated"
+     },
+     {
+      "src": "/photos/p10349968.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/10349957/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Crew neck",
+   "Ribbed cuffs",
+   "Regular fit"
+  ]
+ },
+ {
+  "id": "classic-polo",
+  "name": "Classic Polo",
+  "price": 300,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A two-button polo in soft colours. Smart without trying.",
+  "photos": [
+   {
+    "src": "/photos/p17984123.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Luis angel Alejos espinoza",
+   "url": "https://www.pexels.com/photo/17984123/"
+  },
+  "colours": [
+   {
+    "name": "Pink",
+    "hex": "#EBC3D6",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/p17984123.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Luis angel Alejos espinoza",
+     "url": "https://www.pexels.com/photo/17984123/"
+    }
+   },
+   {
+    "name": "Grey",
+    "hex": "#B9BDC0",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/p17984122.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Luis angel Alejos espinoza",
+     "url": "https://www.pexels.com/photo/17984122/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "Bestseller",
+  "featured": true,
+  "details": [
+   "Two buttons",
+   "Regular fit",
+   "Short sleeves"
+  ]
+ },
+ {
+  "id": "lilac-waistcoat",
+  "name": "Lilac Waistcoat",
+  "price": 380,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A pale lilac waistcoat that dresses up a plain roll-neck.",
+  "photos": [
+   {
+    "src": "/photos/p18073682.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p18073686.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p18073697.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "The Oluseyi",
+   "url": "https://www.pexels.com/photo/18073682/"
+  },
+  "colours": [
+   {
+    "name": "Lilac",
+    "hex": "#AFAEC4",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/p18073682.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p18073686.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p18073697.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "The Oluseyi",
+     "url": "https://www.pexels.com/photo/18073682/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "V-neck",
+   "Button front",
+   "Slim fit"
+  ]
+ },
+ {
+  "id": "linen-short-set",
+  "name": "Linen Shirt and Shorts Set",
+  "price": 450,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A matching short-sleeved shirt and shorts for proper summer days.",
+  "photos": [
+   {
+    "src": "/photos/p18153495.jpg",
+    "view": "Front"
+   }
+  ],
+  "credit": {
+   "by": "Igor Meghega",
+   "url": "https://www.pexels.com/photo/18153495/"
+  },
+  "colours": [
+   {
+    "name": "Sand",
+    "hex": "#CFC6B8",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p18153495.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "Igor Meghega",
+     "url": "https://www.pexels.com/photo/18153495/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Shirt and shorts",
+   "Open collar",
+   "Relaxed fit"
+  ]
+ },
+ {
+  "id": "cream-puffer-set",
+  "name": "Cream Puffer Jacket",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A cream puffer with a high collar and matching trousers.",
+  "photos": [
+   {
+    "src": "/photos/p26936524.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p26936522.jpg",
+    "view": "Side"
+   },
+   {
+    "src": "/photos/p26936525.jpg",
+    "view": "Zipped up"
+   }
+  ],
+  "credit": {
+   "by": "Marlon Schmeiski",
+   "url": "https://www.pexels.com/photo/26936524/"
+  },
+  "colours": [
+   {
+    "name": "Cream",
+    "hex": "#DCCFBE",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/p26936524.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p26936522.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/p26936525.jpg",
+      "view": "Zipped up"
+     }
+    ],
+    "credit": {
+     "by": "Marlon Schmeiski",
+     "url": "https://www.pexels.com/photo/26936524/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": "New",
+  "featured": true,
+  "details": [
+   "Padded",
+   "High collar",
+   "Zip front"
+  ]
+ },
+ {
+  "id": "black-waistcoat-men",
+  "name": "Black Waistcoat",
+  "price": 360,
+  "was": null,
+  "category": "Tops",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A slim black waistcoat to wear over a plain white tee.",
+  "photos": [
+   {
+    "src": "/photos/p33523780.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p33523782.jpg",
+    "view": "Close-up"
+   },
+   {
+    "src": "/photos/p33523778.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Eduarda Freitas",
+   "url": "https://www.pexels.com/photo/33523780/"
+  },
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1E1D1F",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/p33523780.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p33523782.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/p33523778.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Eduarda Freitas",
+     "url": "https://www.pexels.com/photo/33523780/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "V-neck",
+   "Button front",
+   "Slim fit"
+  ]
+ },
+ {
+  "id": "brown-corduroy-blazer",
+  "name": "Brown Corduroy Blazer",
+  "price": 500,
+  "was": null,
+  "category": "Outerwear",
+  "gender": "Men",
+  "kind": "tee",
+  "description": "A warm brown cord blazer with old-school charm.",
+  "photos": [
+   {
+    "src": "/photos/p35007415.jpg",
+    "view": "Front"
+   },
+   {
+    "src": "/photos/p35007407.jpg",
+    "view": "With scarf"
+   },
+   {
+    "src": "/photos/p35007416.jpg",
+    "view": "Close-up"
+   }
+  ],
+  "credit": {
+   "by": "Dion Martins",
+   "url": "https://www.pexels.com/photo/35007415/"
+  },
+  "colours": [
+   {
+    "name": "Brown",
+    "hex": "#7A4E2E",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/p35007415.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/p35007407.jpg",
+      "view": "With scarf"
+     },
+     {
+      "src": "/photos/p35007416.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Dion Martins",
+     "url": "https://www.pexels.com/photo/35007415/"
+    }
+   }
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "badge": null,
+  "featured": true,
+  "details": [
+   "Corduroy",
+   "Lapel collar",
+   "Button front"
+  ]
+ },
+ {
   "id": "sunday-hoodie",
   "name": "Sunday Hoodie",
   "price": 500,
@@ -28,7 +8398,26 @@
   "colours": [
    {
     "name": "Oat",
-    "hex": "#D9CCB6"
+    "hex": "#D9CCB6",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/sunday-hoodie-3.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/sunday-hoodie-2.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/sunday-hoodie-1.jpg",
+      "view": "Hood up"
+     }
+    ],
+    "credit": {
+     "by": "Angela Roma",
+     "url": "https://www.pexels.com/photo/7479820/"
+    }
    }
   ],
   "sizes": [
@@ -41,54 +8430,10 @@
   "badge": "Bestseller",
   "featured": true,
   "details": [
-   "Brushed cotton fleece",
    "Relaxed fit with dropped shoulders",
    "Ribbed cuffs and hem"
   ],
   "gender": "Women"
- },
- {
-  "id": "cloud-hoodie",
-  "name": "Cloud Hoodie",
-  "price": 480,
-  "was": null,
-  "category": "Outerwear",
-  "kind": "hoodie",
-  "description": "A clean white hoodie with a tidy hood and a straight fit. Goes with everything you own.",
-  "photos": [
-   {
-    "src": "/photos/studio-hoodie-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/studio-hoodie-2.jpg",
-    "view": "Back"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311331/"
-  },
-  "colours": [
-   {
-    "name": "Cloud White",
-    "hex": "#EEEAE2"
-   }
-  ],
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": "New",
-  "featured": true,
-  "details": [
-   "Cotton-blend loopback",
-   "Regular fit",
-   "Lined hood"
-  ],
-  "gender": "Men"
  },
  {
   "id": "classic-denim-jacket",
@@ -119,7 +8464,26 @@
   "colours": [
    {
     "name": "Light Wash",
-    "hex": "#8FB0D0"
+    "hex": "#8FB0D0",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/denim-jacket-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/denim-jacket-2.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/denim-jacket-4.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/6769352/"
+    }
    }
   ],
   "sizes": [
@@ -131,7 +8495,6 @@
   "badge": "Bestseller",
   "featured": true,
   "details": [
-   "100% cotton denim",
    "Oversized fit",
    "Button front and chest pockets"
   ],
@@ -170,7 +8533,30 @@
   "colours": [
    {
     "name": "White",
-    "hex": "#F1EFE9"
+    "hex": "#F1EFE9",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/butterfly-print-shirt-3.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/butterfly-print-shirt-2.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/butterfly-print-shirt-4.jpg",
+      "view": "Back close-up"
+     },
+     {
+      "src": "/photos/butterfly-print-shirt-1.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "addy bronzzz",
+     "url": "https://www.pexels.com/photo/19461507/"
+    }
    }
   ],
   "sizes": [
@@ -182,115 +8568,10 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Cotton poplin",
    "Boxy oversized fit",
    "Large back print"
   ],
   "gender": "Men"
- },
- {
-  "id": "boxy-oversized-tee",
-  "name": "Boxy Oversized Tee",
-  "price": 300,
-  "was": null,
-  "category": "Tops",
-  "kind": "tee",
-  "description": "A heavyweight black tee with dropped shoulders and a wide, boxy body. Tuck it in or let it hang.",
-  "photos": [
-   {
-    "src": "/photos/black-oversized-tee-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/black-oversized-tee-3.jpg",
-    "view": "Fit"
-   },
-   {
-    "src": "/photos/black-oversized-tee-2.jpg",
-    "view": "Close-up"
-   },
-   {
-    "src": "/photos/black-oversized-tee-4.jpg",
-    "view": "Styled"
-   }
-  ],
-  "credit": {
-   "by": "MART PRODUCTION",
-   "url": "https://www.pexels.com/photo/9558593/"
-  },
-  "colours": [
-   {
-    "name": "Black",
-    "hex": "#1F1E1C"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": "Bestseller",
-  "featured": false,
-  "details": [
-   "Heavy cotton, 240 gsm",
-   "Oversized fit",
-   "Ribbed crew neck"
-  ],
-  "gender": "Women"
- },
- {
-  "id": "dusty-rose-tee",
-  "name": "Dusty Rose Tee",
-  "price": 280,
-  "was": 350,
-  "category": "Tops",
-  "kind": "tee",
-  "description": "The same easy oversized cut in a soft, washed rose. Looks good with denim, looks better in the sun.",
-  "photos": [
-   {
-    "src": "/photos/pink-oversized-tee-2.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/pink-oversized-tee-3.jpg",
-    "view": "Side"
-   },
-   {
-    "src": "/photos/pink-oversized-tee-4.jpg",
-    "view": "Fit"
-   },
-   {
-    "src": "/photos/pink-oversized-tee-1.jpg",
-    "view": "Styled"
-   }
-  ],
-  "credit": {
-   "by": "MART PRODUCTION",
-   "url": "https://www.pexels.com/photo/9558899/"
-  },
-  "colours": [
-   {
-    "name": "Dusty Rose",
-    "hex": "#C9787B"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": "Sale",
-  "featured": false,
-  "details": [
-   "Garment-dyed cotton",
-   "Oversized fit",
-   "Dropped shoulders"
-  ],
-  "gender": "Unisex"
  },
  {
   "id": "little-black-dress",
@@ -325,7 +8606,30 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#222120"
+    "hex": "#222120",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/little-black-dress-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/little-black-dress-2.jpg",
+      "view": "Back"
+     },
+     {
+      "src": "/photos/little-black-dress-3.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/little-black-dress-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Yaret Coronado",
+     "url": "https://www.pexels.com/photo/40761345/"
+    }
    }
   ],
   "sizes": [
@@ -337,7 +8641,6 @@
   "badge": "Bestseller",
   "featured": true,
   "details": [
-   "Stretch jersey",
    "Halter neck, open back",
    "Knee length"
   ],
@@ -376,7 +8679,30 @@
   "colours": [
    {
     "name": "White",
-    "hex": "#F4F1EA"
+    "hex": "#F4F1EA",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/white-tiered-dress-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/white-tiered-dress-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/white-tiered-dress-3.jpg",
+      "view": "Turn"
+     },
+     {
+      "src": "/photos/white-tiered-dress-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Yaret Coronado",
+     "url": "https://www.pexels.com/photo/40761331/"
+    }
    }
   ],
   "sizes": [
@@ -389,7 +8715,6 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Cotton with broderie trim",
    "Puff sleeves, tie front",
    "Midi length"
   ],
@@ -428,7 +8753,30 @@
   "colours": [
    {
     "name": "Mid Blue",
-    "hex": "#5D7FA8"
+    "hex": "#5D7FA8",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/straight-leg-jeans-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/straight-leg-jeans-3.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/straight-leg-jeans-2.jpg",
+      "view": "Side view"
+     },
+     {
+      "src": "/photos/straight-leg-jeans-4.jpg",
+      "view": "Fit"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/6769359/"
+    }
    }
   ],
   "sizes": [
@@ -441,7 +8789,6 @@
   "badge": null,
   "featured": true,
   "details": [
-   "Rigid cotton denim",
    "High rise, straight leg",
    "Five pockets"
   ],
@@ -480,7 +8827,30 @@
   "colours": [
    {
     "name": "Plum",
-    "hex": "#7B3F6E"
+    "hex": "#7B3F6E",
+    "family": "Purple",
+    "photos": [
+     {
+      "src": "/photos/pleated-party-skirt-3.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/pleated-party-skirt-2.jpg",
+      "view": "Swing"
+     },
+     {
+      "src": "/photos/pleated-party-skirt-1.jpg",
+      "view": "Movement"
+     },
+     {
+      "src": "/photos/pleated-party-skirt-4.jpg",
+      "view": "Twirl"
+     }
+    ],
+    "credit": {
+     "by": "Aliyu jooney",
+     "url": "https://www.pexels.com/photo/32174987/"
+    }
    }
   ],
   "sizes": [
@@ -492,7 +8862,6 @@
   "badge": "Sale",
   "featured": false,
   "details": [
-   "Metallic pleated satin",
    "Elastic waist",
    "Midi length"
   ],
@@ -528,7 +8897,26 @@
   "colours": [
    {
     "name": "Olive",
-    "hex": "#55583A"
+    "hex": "#55583A",
+    "family": "Green",
+    "photos": [
+     {
+      "src": "/photos/olive-bomber-jacket-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/olive-bomber-jacket-2.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/olive-bomber-jacket-3.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Tony Schnagl",
+     "url": "https://www.pexels.com/photo/5592273/"
+    }
    }
   ],
   "sizes": [
@@ -541,61 +8929,8 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Nylon shell, light padding",
    "Ribbed collar and cuffs",
    "Zip front, two side pockets"
-  ]
- },
- {
-  "id": "essential-white-tee-men",
-  "name": "Essential White Tee",
-  "price": 220,
-  "was": null,
-  "category": "Tops",
-  "gender": "Men",
-  "kind": "tee",
-  "description": "A clean, mid-weight white tee with a regular fit. The base layer every wardrobe needs.",
-  "photos": [
-   {
-    "src": "/photos/essential-white-tee-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/essential-white-tee-2.jpg",
-    "view": "Back"
-   },
-   {
-    "src": "/photos/essential-white-tee-3.jpg",
-    "view": "Back close-up"
-   },
-   {
-    "src": "/photos/essential-white-tee-4.jpg",
-    "view": "Front close-up"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311248/"
-  },
-  "colours": [
-   {
-    "name": "White",
-    "hex": "#F3F1EC"
-   }
-  ],
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "badge": "Bestseller",
-  "featured": true,
-  "details": [
-   "100% cotton, 180 gsm",
-   "Regular fit",
-   "Ribbed crew neck"
   ]
  },
  {
@@ -632,7 +8967,30 @@
   "colours": [
    {
     "name": "Stone",
-    "hex": "#D9CFC4"
+    "hex": "#D9CFC4",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/stone-polo-shirt-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/stone-polo-shirt-3.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/stone-polo-shirt-2.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/stone-polo-shirt-4.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/photo/8422375/"
+    }
    }
   ],
   "sizes": [
@@ -645,7 +9003,6 @@
   "badge": null,
   "featured": true,
   "details": [
-   "Cotton piqué",
    "Relaxed fit",
    "Open collar"
   ]
@@ -684,7 +9041,30 @@
   "colours": [
    {
     "name": "Brick",
-    "hex": "#B5524A"
+    "hex": "#B5524A",
+    "family": "Red",
+    "photos": [
+     {
+      "src": "/photos/brick-longline-tee-2.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/brick-longline-tee-3.jpg",
+      "view": "Fit"
+     },
+     {
+      "src": "/photos/brick-longline-tee-1.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/brick-longline-tee-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Jonathan Borba",
+     "url": "https://www.pexels.com/photo/19456417/"
+    }
    }
   ],
   "sizes": [
@@ -697,7 +9077,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Cotton jersey",
    "Longline cut, curved hem",
    "Crew neck"
   ]
@@ -736,7 +9115,30 @@
   "colours": [
    {
     "name": "Light Wash",
-    "hex": "#8EA9C8"
+    "hex": "#8EA9C8",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/light-wash-denim-jacket-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/light-wash-denim-jacket-2.jpg",
+      "view": "Open"
+     },
+     {
+      "src": "/photos/light-wash-denim-jacket-3.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/light-wash-denim-jacket-4.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Jonathan Borba",
+     "url": "https://www.pexels.com/photo/19456426/"
+    }
    }
   ],
   "sizes": [
@@ -749,7 +9151,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "100% cotton denim",
    "Regular fit",
    "Button front"
   ]
@@ -784,7 +9185,26 @@
   "colours": [
    {
     "name": "Light Grey",
-    "hex": "#C9CCD1"
+    "hex": "#C9CCD1",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/grey-short-sleeve-shirt-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/grey-short-sleeve-shirt-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/grey-short-sleeve-shirt-3.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Jonathan Borba",
+     "url": "https://www.pexels.com/photo/19456412/"
+    }
    }
   ],
   "sizes": [
@@ -798,7 +9218,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Cotton-linen blend",
    "Relaxed fit",
    "Button front, chest pocket"
   ]
@@ -833,7 +9252,26 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1F1E1C"
+    "hex": "#1F1E1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/everyday-black-tee-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/everyday-black-tee-2.jpg",
+      "view": "Seated"
+     },
+     {
+      "src": "/photos/everyday-black-tee-3.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Jonathan Borba",
+     "url": "https://www.pexels.com/photo/19456411/"
+    }
    }
   ],
   "sizes": [
@@ -847,7 +9285,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Cotton jersey",
    "Regular fit",
    "Crew neck"
   ]
@@ -886,7 +9323,30 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1C1B1A"
+    "hex": "#1C1B1A",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-tailored-blazer-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/black-tailored-blazer-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/black-tailored-blazer-3.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/black-tailored-blazer-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "mohamed abdelghaffar",
+     "url": "https://www.pexels.com/photo/33290972/"
+    }
    }
   ],
   "sizes": [
@@ -898,7 +9358,6 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Polyester-viscose suiting",
    "Slim fit, single-breasted",
    "Notch lapels"
   ]
@@ -937,7 +9396,30 @@
   "colours": [
    {
     "name": "Mid Wash",
-    "hex": "#5F86B3"
+    "hex": "#5F86B3",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/denim-trucker-jacket-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/denim-trucker-jacket-2.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/denim-trucker-jacket-3.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/denim-trucker-jacket-4.jpg",
+      "view": "Movement"
+     }
+    ],
+    "credit": {
+     "by": "cottonbro studio",
+     "url": "https://www.pexels.com/photo/6764725/"
+    }
    }
   ],
   "sizes": [
@@ -950,53 +9432,8 @@
   "badge": null,
   "featured": false,
   "details": [
-   "100% cotton denim",
    "Classic fit",
    "Button cuffs"
-  ]
- },
- {
-  "id": "heavy-black-tee",
-  "name": "Heavy Black Tee",
-  "price": 280,
-  "was": null,
-  "category": "Tops",
-  "gender": "Men",
-  "kind": "tee",
-  "description": "A thick, heavyweight black tee with a boxy fit that keeps its shape wash after wash.",
-  "photos": [
-   {
-    "src": "/photos/heavy-black-tee-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/heavy-black-tee-2.jpg",
-    "view": "Side"
-   }
-  ],
-  "credit": {
-   "by": "MART PRODUCTION",
-   "url": "https://www.pexels.com/photo/9558898/"
-  },
-  "colours": [
-   {
-    "name": "Black",
-    "hex": "#201F1D"
-   }
-  ],
-  "sizes": [
-   "S",
-   "M",
-   "L",
-   "XL",
-   "XXL"
-  ],
-  "badge": "Bestseller",
-  "featured": false,
-  "details": [
-   "Heavy cotton, 260 gsm",
-   "Boxy fit",
-   "Dropped shoulders"
   ]
  },
  {
@@ -1033,7 +9470,30 @@
   "colours": [
    {
     "name": "Heather Grey",
-    "hex": "#B5B5B3"
+    "hex": "#B5B5B3",
+    "family": "Grey",
+    "photos": [
+     {
+      "src": "/photos/grey-sports-set-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/grey-sports-set-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/grey-sports-set-3.jpg",
+      "view": "Stretch"
+     },
+     {
+      "src": "/photos/grey-sports-set-4.jpg",
+      "view": "Full look"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311249/"
+    }
    }
   ],
   "sizes": [
@@ -1046,53 +9506,7 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Stretch cotton blend",
-   "High-waisted leggings",
-   "Removable bra pads"
-  ]
- },
- {
-  "id": "black-long-sleeve-top",
-  "name": "Black Long-Sleeve Top",
-  "price": 250,
-  "was": null,
-  "category": "Tops",
-  "gender": "Women",
-  "kind": "tee",
-  "description": "A fitted long-sleeve top in soft black jersey. Layer it, tuck it, wear it everywhere.",
-  "photos": [
-   {
-    "src": "/photos/black-long-sleeve-top-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/black-long-sleeve-top-2.jpg",
-    "view": "Side"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311253/"
-  },
-  "colours": [
-   {
-    "name": "Black",
-    "hex": "#1F1E1C"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Cotton-elastane jersey",
-   "Slim fit",
-   "Crew neck"
+   "High-waisted leggings"
   ]
  },
  {
@@ -1125,7 +9539,26 @@
   "colours": [
    {
     "name": "Cream",
-    "hex": "#EEE7DC"
+    "hex": "#EEE7DC",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/cream-linen-shirt-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/cream-linen-shirt-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/cream-linen-shirt-3.jpg",
+      "view": "Close-up"
+     }
+    ],
+    "credit": {
+     "by": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/photo/8422373/"
+    }
    }
   ],
   "sizes": [
@@ -1138,7 +9571,6 @@
   "badge": null,
   "featured": true,
   "details": [
-   "100% linen",
    "Oversized fit",
    "Button front"
   ]
@@ -1177,7 +9609,30 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1B1A19"
+    "hex": "#1B1A19",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-abaya-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/black-abaya-2.jpg",
+      "view": "Sleeves"
+     },
+     {
+      "src": "/photos/black-abaya-3.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/black-abaya-4.jpg",
+      "view": "Movement"
+     }
+    ],
+    "credit": {
+     "by": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/photo/8422388/"
+    }
    }
   ],
   "sizes": [
@@ -1189,161 +9644,8 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Soft crepe",
    "Loose, flowing fit",
    "Matching hijab included"
-  ]
- },
- {
-  "id": "lavender-tracksuit",
-  "name": "Lavender Tracksuit",
-  "price": 500,
-  "was": null,
-  "category": "Activewear",
-  "gender": "Women",
-  "kind": "hoodie",
-  "description": "A cosy two-piece tracksuit in lavender: an oversized sweatshirt and matching joggers.",
-  "photos": [
-   {
-    "src": "/photos/lavender-tracksuit-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/lavender-tracksuit-2.jpg",
-    "view": "Close-up"
-   },
-   {
-    "src": "/photos/lavender-tracksuit-3.jpg",
-    "view": "Full look"
-   },
-   {
-    "src": "/photos/lavender-tracksuit-4.jpg",
-    "view": "Detail"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311671/"
-  },
-  "colours": [
-   {
-    "name": "Lavender",
-    "hex": "#A493C7"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": "Bestseller",
-  "featured": true,
-  "details": [
-   "Brushed cotton fleece",
-   "Oversized top, tapered joggers",
-   "Elastic waist"
-  ]
- },
- {
-  "id": "yellow-sweatshirt",
-  "name": "Lemon Long-Sleeve Top",
-  "price": 350,
-  "was": 420,
-  "category": "Tops",
-  "gender": "Women",
-  "kind": "tee",
-  "description": "A soft lemon long-sleeve top with a scoop neck. Bright, easy and made for layering.",
-  "photos": [
-   {
-    "src": "/photos/yellow-sweatshirt-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/yellow-sweatshirt-2.jpg",
-    "view": "Close-up"
-   },
-   {
-    "src": "/photos/yellow-sweatshirt-3.jpg",
-    "view": "Styled"
-   },
-   {
-    "src": "/photos/yellow-sweatshirt-4.jpg",
-    "view": "Portrait"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311658/"
-  },
-  "colours": [
-   {
-    "name": "Lemon",
-    "hex": "#E7D87A"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": "Sale",
-  "featured": false,
-  "details": [
-   "Cotton jersey",
-   "Relaxed fit",
-   "Scoop neck"
-  ]
- },
- {
-  "id": "grey-hoodie-set",
-  "name": "Grey Hoodie Set",
-  "price": 480,
-  "was": null,
-  "category": "Activewear",
-  "gender": "Women",
-  "kind": "hoodie",
-  "description": "A matching grey hoodie and joggers. Lounge-ready, errand-ready, everything-ready.",
-  "photos": [
-   {
-    "src": "/photos/grey-hoodie-set-1.jpg",
-    "view": "Front"
-   },
-   {
-    "src": "/photos/grey-hoodie-set-2.jpg",
-    "view": "Seated"
-   },
-   {
-    "src": "/photos/grey-hoodie-set-3.jpg",
-    "view": "Close-up"
-   }
-  ],
-  "credit": {
-   "by": "Monstera Production",
-   "url": "https://www.pexels.com/photo/6311663/"
-  },
-  "colours": [
-   {
-    "name": "Grey",
-    "hex": "#B8B8B6"
-   }
-  ],
-  "sizes": [
-   "XS",
-   "S",
-   "M",
-   "L",
-   "XL"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Cotton fleece",
-   "Oversized hoodie",
-   "Cuffed joggers"
   ]
  },
  {
@@ -1376,7 +9678,26 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1E1D1C"
+    "hex": "#1E1D1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-active-set-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/black-active-set-2.jpg",
+      "view": "Stretch"
+     },
+     {
+      "src": "/photos/black-active-set-3.jpg",
+      "view": "Movement"
+     }
+    ],
+    "credit": {
+     "by": "Monstera Production",
+     "url": "https://www.pexels.com/photo/6311666/"
+    }
    }
   ],
   "sizes": [
@@ -1389,7 +9710,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Sweat-wicking stretch fabric",
    "High-waisted leggings",
    "Medium support bra"
   ]
@@ -1428,7 +9748,30 @@
   "colours": [
    {
     "name": "Navy",
-    "hex": "#262C45"
+    "hex": "#262C45",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/navy-tracksuit-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/navy-tracksuit-2.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/navy-tracksuit-3.jpg",
+      "view": "Seated"
+     },
+     {
+      "src": "/photos/navy-tracksuit-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "KoolShooters",
+     "url": "https://www.pexels.com/photo/6983049/"
+    }
    }
   ],
   "sizes": [
@@ -1441,7 +9784,6 @@
   "badge": "New",
   "featured": false,
   "details": [
-   "Smooth tricot",
    "Zip-up jacket",
    "Straight-leg pants"
   ]
@@ -1480,7 +9822,30 @@
   "colours": [
    {
     "name": "Coral",
-    "hex": "#E57B6B"
+    "hex": "#E57B6B",
+    "family": "Orange",
+    "photos": [
+     {
+      "src": "/photos/coral-mini-dress-1.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/coral-mini-dress-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/coral-mini-dress-3.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/coral-mini-dress-4.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Andrea Musto",
+     "url": "https://www.pexels.com/photo/30381008/"
+    }
    }
   ],
   "sizes": [
@@ -1493,7 +9858,6 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Crinkle cotton",
    "Mini length",
    "Gathered bodice"
   ]
@@ -1524,7 +9888,22 @@
   "colours": [
    {
     "name": "Camel",
-    "hex": "#B68A5E"
+    "hex": "#B68A5E",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/camel-blazer-1.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/camel-blazer-2.jpg",
+      "view": "Front"
+     }
+    ],
+    "credit": {
+     "by": "VIOLA STUDIO PHOTO",
+     "url": "https://www.pexels.com/photo/31556428/"
+    }
    }
   ],
   "sizes": [
@@ -1537,7 +9916,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Wool-look twill",
    "Relaxed fit",
    "Single button"
   ]
@@ -1572,7 +9950,26 @@
   "colours": [
    {
     "name": "Mustard",
-    "hex": "#C49A45"
+    "hex": "#C49A45",
+    "family": "Yellow",
+    "photos": [
+     {
+      "src": "/photos/mustard-tracksuit-1.jpg",
+      "view": "Full look"
+     },
+     {
+      "src": "/photos/mustard-tracksuit-2.jpg",
+      "view": "Front"
+     },
+     {
+      "src": "/photos/mustard-tracksuit-3.jpg",
+      "view": "Styled"
+     }
+    ],
+    "credit": {
+     "by": "Elina Volkova",
+     "url": "https://www.pexels.com/photo/16297710/"
+    }
    }
   ],
   "sizes": [
@@ -1585,7 +9982,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Cotton fleece",
    "Hoodie and wide joggers",
    "Elastic cuffs"
   ]
@@ -1624,7 +10020,30 @@
   "colours": [
    {
     "name": "White / Red",
-    "hex": "#F2F0EC"
+    "hex": "#F2F0EC",
+    "family": "White",
+    "photos": [
+     {
+      "src": "/photos/retro-court-sneakers-1.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/retro-court-sneakers-2.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/retro-court-sneakers-3.jpg",
+      "view": "Angle"
+     },
+     {
+      "src": "/photos/retro-court-sneakers-4.jpg",
+      "view": "Top"
+     }
+    ],
+    "credit": {
+     "by": "Valentin Ivantsov",
+     "url": "https://www.pexels.com/photo/39516826/"
+    }
    }
   ],
   "sizes": [
@@ -1640,8 +10059,6 @@
   "badge": "Bestseller",
   "featured": true,
   "details": [
-   "Faux leather upper",
-   "Rubber cup sole",
    "Padded collar"
   ]
  },
@@ -1671,7 +10088,22 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1B1A19"
+    "hex": "#1B1A19",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-derby-shoes-1.jpg",
+      "view": "Angle"
+     },
+     {
+      "src": "/photos/black-derby-shoes-2.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Lukas Blazek",
+     "url": "https://www.pexels.com/photo/292998/"
+    }
    }
   ],
   "sizes": [
@@ -1686,112 +10118,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Leather upper",
-   "Rubber sole",
-   "Lace-up"
-  ]
- },
- {
-  "id": "grey-hiking-boots",
-  "name": "Grey Hiking Boots",
-  "price": 500,
-  "was": null,
-  "category": "Footwear",
-  "gender": "Men",
-  "kind": "sneaker",
-  "description": "Rugged grey hiking boots with a grippy sole. Drakensberg-ready.",
-  "photos": [
-   {
-    "src": "/photos/grey-hiking-boots-1.jpg",
-    "view": "Side"
-   },
-   {
-    "src": "/photos/grey-hiking-boots-2.jpg",
-    "view": "Pair"
-   },
-   {
-    "src": "/photos/grey-hiking-boots-3.jpg",
-    "view": "Top"
-   }
-  ],
-  "credit": {
-   "by": "丹 师",
-   "url": "https://www.pexels.com/photo/30229934/"
-  },
-  "colours": [
-   {
-    "name": "Grey",
-    "hex": "#6E7068"
-   }
-  ],
-  "sizes": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "11",
-   "12"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Suede and mesh upper",
-   "Lugged rubber sole",
-   "Padded ankle"
-  ]
- },
- {
-  "id": "brown-suede-boots",
-  "name": "Brown Suede Boots",
-  "price": 500,
-  "was": null,
-  "category": "Footwear",
-  "gender": "Men",
-  "kind": "sneaker",
-  "description": "Warm brown suede lace-up boots for cool days in the city.",
-  "photos": [
-   {
-    "src": "/photos/brown-suede-boots-1.jpg",
-    "view": "Side"
-   },
-   {
-    "src": "/photos/brown-suede-boots-2.jpg",
-    "view": "Styled"
-   },
-   {
-    "src": "/photos/brown-suede-boots-3.jpg",
-    "view": "Pair"
-   },
-   {
-    "src": "/photos/brown-suede-boots-4.jpg",
-    "view": "Angle"
-   }
-  ],
-  "credit": {
-   "by": "丹 师",
-   "url": "https://www.pexels.com/photo/30229955/"
-  },
-  "colours": [
-   {
-    "name": "Brown",
-    "hex": "#6A4A3A"
-   }
-  ],
-  "sizes": [
-   "6",
-   "7",
-   "8",
-   "9",
-   "10",
-   "11",
-   "12"
-  ],
-  "badge": "New",
-  "featured": false,
-  "details": [
-   "Suede upper",
-   "Rubber sole",
    "Lace-up"
   ]
  },
@@ -1821,7 +10147,22 @@
   "colours": [
    {
     "name": "Tan",
-    "hex": "#A0582E"
+    "hex": "#A0582E",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/tan-leather-boots-1.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/tan-leather-boots-2.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "ALOK DAS",
+     "url": "https://www.pexels.com/photo/32644166/"
+    }
    }
   ],
   "sizes": [
@@ -1836,8 +10177,6 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Leather upper",
-   "Chunky rubber sole",
    "Lace-up"
   ]
  },
@@ -1867,7 +10206,22 @@
   "colours": [
    {
     "name": "Tan",
-    "hex": "#B98A62"
+    "hex": "#B98A62",
+    "family": "Brown",
+    "photos": [
+     {
+      "src": "/photos/tan-strappy-heels-1.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/tan-strappy-heels-2.jpg",
+      "view": "Back"
+     }
+    ],
+    "credit": {
+     "by": "Valentin Ivantsov",
+     "url": "https://www.pexels.com/photo/36589768/"
+    }
    }
   ],
   "sizes": [
@@ -1881,54 +10235,7 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Leather-look upper",
-   "7 cm block heel",
    "Buckled ankle strap"
-  ]
- },
- {
-  "id": "black-wedge-sandals",
-  "name": "Black Wedge Sandals",
-  "price": 450,
-  "was": null,
-  "category": "Footwear",
-  "gender": "Women",
-  "kind": "sneaker",
-  "description": "Black suede-look wedge sandals on a woven jute sole.",
-  "photos": [
-   {
-    "src": "/photos/black-wedge-sandals-1.jpg",
-    "view": "Pair"
-   },
-   {
-    "src": "/photos/black-wedge-sandals-2.jpg",
-    "view": "Side"
-   }
-  ],
-  "credit": {
-   "by": "pedro furtado",
-   "url": "https://www.pexels.com/photo/31450984/"
-  },
-  "colours": [
-   {
-    "name": "Black",
-    "hex": "#1C1B1A"
-   }
-  ],
-  "sizes": [
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Suede-look straps",
-   "Jute wedge, 8 cm",
-   "Buckle ankle strap"
   ]
  },
  {
@@ -1965,7 +10272,30 @@
   "colours": [
    {
     "name": "Pink",
-    "hex": "#E5A9B8"
+    "hex": "#E5A9B8",
+    "family": "Pink",
+    "photos": [
+     {
+      "src": "/photos/pink-sneakers-1.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/pink-sneakers-2.jpg",
+      "view": "Side"
+     },
+     {
+      "src": "/photos/pink-sneakers-3.jpg",
+      "view": "Close-up"
+     },
+     {
+      "src": "/photos/pink-sneakers-4.jpg",
+      "view": "Pair"
+     }
+    ],
+    "credit": {
+     "by": "Makrufin Muhammad",
+     "url": "https://www.pexels.com/photo/38154564/"
+    }
    }
   ],
   "sizes": [
@@ -1979,7 +10309,6 @@
   "badge": "New",
   "featured": true,
   "details": [
-   "Knit upper",
    "Air-cushion sole",
    "Slip-on with laces"
   ]
@@ -2014,7 +10343,26 @@
   "colours": [
    {
     "name": "Navy",
-    "hex": "#2E3A5C"
+    "hex": "#2E3A5C",
+    "family": "Blue",
+    "photos": [
+     {
+      "src": "/photos/navy-espadrilles-1.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/navy-espadrilles-2.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/navy-espadrilles-3.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Vero Lova",
+     "url": "https://www.pexels.com/photo/38579532/"
+    }
    }
   ],
   "sizes": [
@@ -2028,99 +10376,7 @@
   "badge": null,
   "featured": false,
   "details": [
-   "Cotton canvas",
-   "Jute sole",
    "Slip-on"
-  ]
- },
- {
-  "id": "beige-strappy-sandals",
-  "name": "Beige Strappy Sandals",
-  "price": 400,
-  "was": null,
-  "category": "Footwear",
-  "gender": "Women",
-  "kind": "sneaker",
-  "description": "Delicate beige strappy sandals with a slim heel.",
-  "photos": [
-   {
-    "src": "/photos/beige-strappy-sandals-1.jpg",
-    "view": "Pair"
-   },
-   {
-    "src": "/photos/beige-strappy-sandals-2.jpg",
-    "view": "Side"
-   }
-  ],
-  "credit": {
-   "by": "Havanna Sousa",
-   "url": "https://www.pexels.com/photo/32851152/"
-  },
-  "colours": [
-   {
-    "name": "Beige",
-    "hex": "#D9C3A5"
-   }
-  ],
-  "sizes": [
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Faux leather straps",
-   "6 cm heel",
-   "Buckle fastening"
-  ]
- },
- {
-  "id": "black-strappy-sandals",
-  "name": "Black Strappy Sandals",
-  "price": 400,
-  "was": null,
-  "category": "Footwear",
-  "gender": "Women",
-  "kind": "sneaker",
-  "description": "Elegant black strappy sandals with a slim heel. Night out, sorted.",
-  "photos": [
-   {
-    "src": "/photos/black-strappy-sandals-1.jpg",
-    "view": "Pair"
-   },
-   {
-    "src": "/photos/black-strappy-sandals-2.jpg",
-    "view": "Side"
-   }
-  ],
-  "credit": {
-   "by": "Havanna Sousa",
-   "url": "https://www.pexels.com/photo/32851157/"
-  },
-  "colours": [
-   {
-    "name": "Black",
-    "hex": "#1C1B1A"
-   }
-  ],
-  "sizes": [
-   "3",
-   "4",
-   "5",
-   "6",
-   "7",
-   "8"
-  ],
-  "badge": null,
-  "featured": false,
-  "details": [
-   "Faux leather straps",
-   "6 cm heel",
-   "Buckle fastening"
   ]
  },
  {
@@ -2153,7 +10409,26 @@
   "colours": [
    {
     "name": "Black",
-    "hex": "#1E1D1C"
+    "hex": "#1E1D1C",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-ballerina-flats-1.jpg",
+      "view": "Styled"
+     },
+     {
+      "src": "/photos/black-ballerina-flats-2.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/black-ballerina-flats-3.jpg",
+      "view": "Angle"
+     }
+    ],
+    "credit": {
+     "by": "Tuba Duran",
+     "url": "https://www.pexels.com/photo/36519398/"
+    }
    }
   ],
   "sizes": [
@@ -2167,9 +10442,85 @@
   "badge": "Bestseller",
   "featured": false,
   "details": [
-   "Leather-look upper",
    "Cushioned insole",
    "Square toe"
+  ]
+ },
+ {
+  "id": "strappy-sandals",
+  "name": "Fine-Strap Sandals",
+  "price": 400,
+  "was": null,
+  "category": "Footwear",
+  "gender": "Women",
+  "kind": "sneaker",
+  "description": "Delicate strappy sandals with a slim ankle strap and an easy heel.",
+  "photos": [
+   {
+    "src": "/photos/beige-strappy-sandals-1.jpg",
+    "view": "Pair"
+   },
+   {
+    "src": "/photos/beige-strappy-sandals-2.jpg",
+    "view": "Side"
+   }
+  ],
+  "credit": {
+   "by": "Havanna Sousa",
+   "url": "https://www.pexels.com/photo/32851152/"
+  },
+  "colours": [
+   {
+    "name": "Beige",
+    "hex": "#D9C3A5",
+    "family": "Beige",
+    "photos": [
+     {
+      "src": "/photos/beige-strappy-sandals-1.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/beige-strappy-sandals-2.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Havanna Sousa",
+     "url": "https://www.pexels.com/photo/32851152/"
+    }
+   },
+   {
+    "name": "Black",
+    "hex": "#1C1B1A",
+    "family": "Black",
+    "photos": [
+     {
+      "src": "/photos/black-strappy-sandals-1.jpg",
+      "view": "Pair"
+     },
+     {
+      "src": "/photos/black-strappy-sandals-2.jpg",
+      "view": "Side"
+     }
+    ],
+    "credit": {
+     "by": "Havanna Sousa",
+     "url": "https://www.pexels.com/photo/32851157/"
+    }
+   }
+  ],
+  "sizes": [
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "badge": null,
+  "featured": false,
+  "details": [
+   "Buckle fastening"
   ]
  }
 ]

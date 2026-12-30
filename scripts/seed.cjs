@@ -33,13 +33,18 @@ async function token() {
     : `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents`;
   const auth = { Authorization: 'Bearer ' + (await token()), 'Content-Type': 'application/json' };
   let ok = 0;
-  for (const { id, ...data } of products) {
-    if (data.price > 500) throw new Error(`${id} costs more than R5`);
-    const fields = Object.fromEntries(Object.entries(data).map(([k, v]) => [k, value(v)]));
-    fields.createdAt = { timestampValue: new Date().toISOString() };
-    const res = await fetch(`${base}/products/${id}`, { method: 'PATCH', headers: auth, body: JSON.stringify({ fields }) });
-    if (!res.ok) throw new Error(`${id}: ${res.status} ${(await res.text()).slice(0, 200)}`);
-    ok++;
-  }
+  const queue = [...products];
+  const worker = async () => {
+    while (queue.length) {
+      const { id, ...data } = queue.shift();
+      if (data.price > 500) throw new Error(`${id} costs more than R5`);
+      const fields = Object.fromEntries(Object.entries(data).map(([k, v]) => [k, value(v)]));
+      fields.createdAt = { timestampValue: new Date().toISOString() };
+      const res = await fetch(`${base}/products/${id}`, { method: 'PATCH', headers: auth, body: JSON.stringify({ fields }), signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error(`${id}: ${res.status} ${(await res.text()).slice(0, 200)}`);
+      ok++;
+    }
+  };
+  await Promise.all(Array.from({ length: 10 }, worker));
   console.log(`Added ${ok} products to ${target}.`);
 })().catch((e) => { console.error('ERROR', e.message); process.exit(1); });

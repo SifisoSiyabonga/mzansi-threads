@@ -16,7 +16,7 @@ import { Icon, RandPipe } from '../shared/ui';
         <div class="hero-copy rise">
           <span class="eyebrow"><span class="pulse"></span> New drop · Summer '27</span>
           <h1>Good clothes.<br /><em>Tiny</em> prices.</h1>
-          <p class="lede">Soft tees, sturdy jackets and easy dresses, designed for South African days.
+          <p class="lede">Dresses, denim, coats, boots and bags for South African days.
             <strong>Every single item costs R5 or less.</strong></p>
           <div class="hero-cta">
             <a routerLink="/shop" class="btn btn-clay">Shop the collection <app-icon name="arrow" [size]="18" /></a>
@@ -24,23 +24,23 @@ import { Icon, RandPipe } from '../shared/ui';
           </div>
           <dl class="stats">
             <div><dt>R5</dt><dd>Highest price in store</dd></div>
-            <div><dt>{{ count() || 10 }}</dt><dd>Pieces this season</dd></div>
+            <div><dt>{{ count() || 145 }}</dt><dd>Pieces this season</dd></div>
             <div><dt>R10</dt><dd>Free delivery from</dd></div>
           </dl>
         </div>
 
         <div class="hero-art">
           <div class="blob" aria-hidden="true"></div>
-          <a class="ph big" routerLink="/product/sunday-hoodie" aria-label="Sunday Hoodie">
+          <a class="ph big" routerLink="/shop" aria-label="Shop the collection">
             @for (src of heroPhotos; track src; let i = $index) {
               <img [src]="src" alt="" [class.on]="i === heroIndex()" [attr.loading]="i ? 'lazy' : 'eager'" />
             }
           </a>
-          <a class="ph small s1" routerLink="/product/little-black-dress" aria-label="Little Black Dress">
-            <img src="/photos/little-black-dress-2-sm.jpg" alt="Little Black Dress, back view" />
+          <a class="ph small s1" routerLink="/product/buckle-ankle-boots" aria-label="Buckle Ankle Boots">
+            <img src="/photos/p31450741-sm.jpg" alt="Tan buckle ankle boots" />
           </a>
-          <a class="ph small s2" routerLink="/product/butterfly-print-shirt" aria-label="Butterfly Print Shirt">
-            <img src="/photos/butterfly-print-shirt-4-sm.jpg" alt="Butterfly Print Shirt, back view" />
+          <a class="ph small s2" routerLink="/product/zip-front-tote" aria-label="Zip-Front Tote Bag">
+            <img src="/photos/p21897147-sm.jpg" alt="Sage zip-front tote bag" />
           </a>
           @if (lowest()) {
           <div class="price-tag" aria-hidden="true"><span>from</span><strong>{{ lowest() | rand }}</strong></div>
@@ -53,7 +53,7 @@ import { Icon, RandPipe } from '../shared/ui';
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
         @for (n of [1, 2]; track n) {
-          @for (w of tickerWords; track w) { <span>{{ w }}</span><span class="star">✦</span> }
+          @for (w of tickerWords; track w) { <span>{{ w }}</span><span class="star">/</span> }
         }
       </div>
     </div>
@@ -117,13 +117,12 @@ import { Icon, RandPipe } from '../shared/ui';
         <div class="promise-big">
           <span class="eyebrow light">The Mzansi promise</span>
           <h2>Nothing in this shop<br />costs more than <em>R5.</em></h2>
-          <p>Not the jackets. Not the sneakers. Not even the hoodies. It's a portfolio project, so prices are
-            playful, but everything else is real: live stock, accounts, a bag that remembers you, and orders you can track.</p>
+          <p>Not the coats. Not the boots. Not even the evening gowns. Five rand is the ceiling, and it stays that way.</p>
         </div>
         <ul class="perks">
           <li><app-icon name="truck" /><div><strong>Free delivery from R10</strong><span>Otherwise just R1.00, anywhere in SA</span></div></li>
-          <li><app-icon name="refresh" /><div><strong>30-day easy returns</strong><span>Changed your mind? No stress.</span></div></li>
-          <li><app-icon name="leaf" /><div><strong>Kinder fabrics</strong><span>Organic cotton, linen and recycled fibres</span></div></li>
+          <li><app-icon name="refresh" /><div><strong>Changed your mind?</strong><span>Cancel your order yourself until it is packed</span></div></li>
+          <li><app-icon name="box" /><div><strong>Follow your order</strong><span>See when it is packed, sent and delivered</span></div></li>
         </ul>
       </div>
     </section>
@@ -147,13 +146,13 @@ import { Icon, RandPipe } from '../shared/ui';
     <!-- Editorial split -->
     <section class="section container split">
       <div class="split-art">
-        <img class="sa1" src="/photos/denim-jacket-2.jpg" alt="Classic Denim Jacket, back view" loading="lazy" />
-        <img class="sa2" src="/photos/studio-hoodie-1-sm.jpg" alt="Cloud Hoodie, front view" loading="lazy" />
+        <img class="sa1" src="/photos/p35007415.jpg" alt="Brown corduroy blazer" loading="lazy" />
+        <img class="sa2" src="/photos/p6764010-sm.jpg" alt="Denim puffer jacket, back view" loading="lazy" />
       </div>
       <div class="split-copy">
         <span class="eyebrow">The cool-season edit</span>
         <h2>Layers for <em>Highveld</em> mornings</h2>
-        <p class="muted">Cold at 7, hot by 12. Our canvas jackets, fleece hoodies and ribbed beanies are made to go on and come off all day long.</p>
+        <p class="muted">Cold at 7, hot by 12. Coats, puffers and hoodies you can pull on early and tie round your waist by lunch.</p>
         <a routerLink="/shop" [queryParams]="{ category: 'Outerwear' }" class="btn">Shop outerwear <app-icon name="arrow" [size]="18" /></a>
       </div>
     </section>
@@ -174,13 +173,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .stats dd { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 
     .hero-art { position: relative; aspect-ratio: 1 / 1.02; }
-    .blob {
-      position: absolute; inset: 8% 2% 4% 10%;
-      background: radial-gradient(circle at 30% 30%, #f0d2c2, #e8c4ae 45%, #dcae93);
-      border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%;
-      animation: morph 14s ease-in-out infinite;
-    }
-    @keyframes morph { 50% { border-radius: 58% 42% 55% 45% / 42% 58% 42% 58%; transform: rotate(6deg); } }
+    .blob { position: absolute; inset: 14% 0 0 24%; background: #e9cdbb; border-radius: var(--radius-lg); }
     .ph { position: absolute; display: block; overflow: hidden; border-radius: 22px; box-shadow: var(--shadow-lg); background: var(--cream); }
     .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 1s var(--ease); }
     .ph:hover img { transform: scale(1.05); }
@@ -202,7 +195,7 @@ import { Icon, RandPipe } from '../shared/ui';
     @keyframes spin-in { from { transform: rotate(-90deg) scale(0.4); opacity: 0; } }
 
     /* Ticker */
-    .ticker { overflow: hidden; padding: 18px 0; background: var(--clay); color: var(--white); transform: rotate(-1.2deg) scale(1.02); }
+    .ticker { overflow: hidden; padding: 18px 0; background: var(--clay); color: var(--white); }
     .ticker-track { display: flex; gap: 28px; width: max-content; animation: marquee 34s linear infinite; font-family: var(--font-display); font-size: 30px; font-style: italic; white-space: nowrap; }
     .star { font-style: normal; font-size: 18px; align-self: center; opacity: 0.8; }
     @keyframes marquee { to { transform: translateX(-50%); } }
@@ -214,7 +207,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .see-all { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; white-space: nowrap; border-bottom: 1.5px solid var(--ink); padding-bottom: 2px; }
     .see-all:hover { color: var(--clay); border-color: var(--clay); }
 
-    .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .cat { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: var(--radius); overflow: hidden; background: var(--cream); color: var(--white); }
     .cat img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 0.8s var(--ease); }
     .cat::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.65), transparent 50%); }
@@ -223,7 +216,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .cat-name small { font-family: var(--font-body); font-size: 13px; opacity: 0.8; margin-right: auto; }
 
     .depts-wrap { padding-top: 72px; }
-    .depts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .depts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     .dept { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--radius-lg); overflow: hidden; background: var(--cream); color: var(--white); }
     .dept img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; transition: transform 1s var(--ease); }
     .dept::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(28, 26, 23, 0.7), transparent 55%); }
@@ -231,7 +224,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .dept-label { position: absolute; z-index: 1; left: 24px; right: 24px; bottom: 22px; display: flex; align-items: flex-end; gap: 10px; font-family: var(--font-display); font-size: clamp(30px, 3.4vw, 46px); line-height: 1; }
     .dept-label small { position: absolute; top: -22px; font-family: var(--font-body); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.85; }
     .dept-label app-icon { margin-left: auto; margin-bottom: 6px; }
-    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; }
     .sk { aspect-ratio: 4 / 5.6; }
     .empty { padding: 40px 0; }
 
@@ -257,7 +250,7 @@ import { Icon, RandPipe } from '../shared/ui';
     .split-copy p { max-width: 440px; font-size: 17px; }
 
     @media (max-width: 1080px) {
-      .cats { grid-template-columns: repeat(2, 1fr); }
+      .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .depts { grid-template-columns: 1fr 1fr; }
       .dept:last-child { grid-column: span 2; aspect-ratio: 2 / 1; }
       .grid { gap: 24px 14px; }
@@ -266,7 +259,7 @@ import { Icon, RandPipe } from '../shared/ui';
       .hero { padding-top: 28px; }
       .hero-grid, .promise-grid, .split { grid-template-columns: 1fr; }
       .hero-art { max-width: 520px; width: 100%; margin: 0 auto; }
-      .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
       .section { padding-top: 72px; }
     }
     @media (max-width: 600px) {
@@ -288,12 +281,12 @@ import { Icon, RandPipe } from '../shared/ui';
 })
 export class Home {
   protected readonly shop = inject(ProductsService);
-  protected readonly heroPhotos = ['/photos/sunday-hoodie-3.jpg', '/photos/white-tiered-dress-1.jpg', '/photos/denim-jacket-1.jpg', '/photos/pleated-party-skirt-3.jpg'];
+  protected readonly heroPhotos = ['/photos/p20660455.jpg', '/photos/p6764008.jpg', '/photos/p20384591.jpg', '/photos/p18073682.jpg'];
   protected readonly heroIndex = signal(0);
   protected readonly depts = [
-    { label: 'Women', query: { dept: 'women' }, photo: '/photos/coral-mini-dress-1-sm.jpg' },
-    { label: 'Men', query: { dept: 'men' }, photo: '/photos/olive-bomber-jacket-1-sm.jpg' },
-    { label: 'Shoes', query: { category: 'Footwear' }, photo: '/photos/tan-strappy-heels-1-sm.jpg' },
+    { label: 'Women', query: { dept: 'women' }, photo: '/photos/p32119918.jpg' },
+    { label: 'Men', query: { dept: 'men' }, photo: '/photos/p6764008.jpg' },
+    { label: 'Shoes', query: { category: 'Footwear' }, photo: '/photos/p31450731.jpg' },
   ];
   /** Categories that have clothes, each shown with the photo of its first piece. */
   protected readonly cats = computed(() =>
@@ -302,7 +295,7 @@ export class Home {
       return { name, count: items.length, photo: smallPhoto(items[0]?.photos[0]?.src ?? '') };
     }).filter((c) => c.count),
   );
-  protected readonly tickerWords = ['Nothing over R5', 'Soft cotton', 'Free delivery from R10', 'Made for Mzansi', 'New drops every Friday'];
+  protected readonly tickerWords = ['Nothing over R5', 'Women', 'Men', 'Shoes', 'Bags', 'Free delivery from R10', 'Made for Mzansi'];
 
   protected readonly lowest = computed(() => {
     const prices = this.shop.products().map((p) => p.price);

@@ -1,8 +1,9 @@
-import { ChangeDetectionStrategy, Component, ElementRef, computed, effect, inject, input, signal, viewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, computed, effect, inject, input, signal, untracked, viewChild } from '@angular/core';
 import { Title } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
 import { CartService } from '../core/cart.service';
 import { ProductsService } from '../core/products.service';
+import { photosFor } from '../core/colours';
 import { smallPhoto } from '../core/models';
 import { ProductCard } from '../shared/product-card';
 import { Icon, RandPipe, ToastService } from '../shared/ui';
@@ -23,7 +24,7 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
         <div class="pdp">
           <div class="gallery">
             <div class="thumbs" role="tablist" aria-label="Photos">
-              @for (ph of p.photos; track ph.src; let i = $index) {
+              @for (ph of photos(); track ph.src; let i = $index) {
                 <button type="button" role="tab" class="thumb" [class.active]="i === view()" (click)="show(i)"
                         [attr.aria-selected]="i === view()" [attr.aria-label]="ph.view + ' view'">
                   <img [src]="small(ph.src)" alt="" loading="lazy" />
@@ -35,7 +36,7 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
             <div class="stage" (keydown.arrowleft)="step(-1)" (keydown.arrowright)="step(1)" tabindex="0"
                  aria-roledescription="carousel" [attr.aria-label]="p.name + ' photos'">
               <div class="track" #track (scroll)="onScroll(track)">
-                @for (ph of p.photos; track ph.src; let i = $index) {
+                @for (ph of photos(); track ph.src; let i = $index) {
                   <figure class="slide" [class.zoom]="zoom() && i === view()" (click)="toggleZoom($event)"
                           (mousemove)="pan($event)" [style.--zx]="zx()" [style.--zy]="zy()">
                     <img [src]="ph.src" [alt]="p.name + ', ' + ph.view + ' view'" [attr.loading]="i ? 'lazy' : 'eager'" />
@@ -43,15 +44,15 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
                 }
               </div>
               @if (p.badge) { <span class="badge" [class.clay]="p.badge === 'Sale'" [class.olive]="p.badge === 'New'">{{ p.badge }}</span> }
-              <span class="view-label">{{ p.photos[view()]?.view }} · {{ view() + 1 }}/{{ p.photos.length }}</span>
-              @if (p.photos.length > 1) {
+              <span class="view-label">{{ photos()[view()]?.view }} · {{ view() + 1 }}/{{ photos().length }}</span>
+              @if (photos().length > 1) {
                 <button type="button" class="nav prev" (click)="step(-1)" aria-label="Previous photo"><app-icon name="back" [size]="20" /></button>
                 <button type="button" class="nav next" (click)="step(1)" aria-label="Next photo"><app-icon name="arrow" [size]="20" /></button>
               }
               <span class="hint">{{ zoom() ? 'Click to zoom out' : 'Click to zoom' }}</span>
             </div>
-            @if (p.credit) {
-              <p class="credit">Photos: <a [href]="p.credit.url" target="_blank" rel="noopener">{{ p.credit.by }}</a> on Pexels</p>
+            @if (credit(); as c) {
+              <p class="credit">Photos: <a [href]="c.url" target="_blank" rel="noopener">{{ c.by }}</a> on Pexels</p>
             }
           </div>
 
@@ -69,10 +70,13 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
 
             <div class="opt">
               <div class="opt-head"><span>Colour</span><strong>{{ colour().name }}</strong></div>
-              <div class="swatches">
+              <div class="colour-pics" role="group" aria-label="Choose a colour">
                 @for (c of p.colours; track c.name; let i = $index) {
-                  <button type="button" class="sw" [style.background]="c.hex" [class.active]="i === picked()"
-                          (click)="picked.set(i)" [attr.aria-label]="c.name" [attr.aria-pressed]="i === picked()"></button>
+                  <button type="button" class="cp" [class.active]="i === picked()" (click)="pick(i)"
+                          [attr.aria-label]="c.name" [attr.aria-pressed]="i === picked()">
+                    <img [src]="small(photosOf(p, c)[0]?.src || '')" alt="" />
+                    <span><i [style.background]="c.hex"></i>{{ c.name }}</span>
+                  </button>
                 }
               </div>
             </div>
@@ -107,18 +111,18 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
 
             <ul class="assure">
               <li><app-icon name="truck" [size]="20" /> {{ p.price * qty() >= 1000 ? 'Free delivery on this order' : 'Free delivery from R10, otherwise R1.00' }}</li>
-              <li><app-icon name="refresh" [size]="20" /> 30-day easy returns</li>
+              <li><app-icon name="refresh" [size]="20" /> Cancel any time before your order is packed</li>
             </ul>
 
             <details open>
-              <summary>Details & care</summary>
+              <summary>Details</summary>
               <ul class="details">
                 @for (d of p.details; track d) { <li>{{ d }}</li> }
               </ul>
             </details>
             <details>
               <summary>Delivery</summary>
-              <p class="muted">Orders are packed within 1 working day and arrive in 2 to 4 working days in main centres. This is a demo shop, so nothing is really shipped.</p>
+              <p class="muted">Delivery is R1.00 anywhere in South Africa, or free when your bag reaches R10. You can follow every order under My orders.</p>
             </details>
           </div>
         </div>
@@ -179,10 +183,13 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
     .opt-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; }
     .opt-head span { font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; font-size: 12px; }
     .guide { text-decoration: underline; text-underline-offset: 3px; color: var(--muted); }
-    .swatches { display: flex; gap: 12px; }
-    .sw { width: 36px; height: 36px; padding: 0; border: 1px solid rgba(28, 26, 23, 0.15); border-radius: 50%; box-shadow: 0 0 0 3px var(--paper); transition: transform 0.2s, box-shadow 0.2s; }
-    .sw:hover { transform: scale(1.08); }
-    .sw.active { box-shadow: 0 0 0 3px var(--paper), 0 0 0 5px var(--ink); }
+    .colour-pics { display: flex; flex-wrap: wrap; gap: 10px; }
+    .cp { width: 86px; padding: 0 0 6px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; transition: border-color 0.2s, box-shadow 0.2s; }
+    .cp:hover { border-color: var(--muted); }
+    .cp.active { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+    .cp img { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center 30%; background: var(--cream); }
+    .cp span { display: flex; align-items: center; justify-content: center; gap: 5px; padding: 6px 4px 0; font-size: 12px; font-weight: 600; line-height: 1.2; }
+    .cp i { flex-shrink: 0; width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(28, 26, 23, 0.25); }
     .sizes { display: flex; flex-wrap: wrap; gap: 8px; }
     .size { min-width: 58px; height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--white); font-weight: 600; transition: all 0.2s; }
     .size:hover { border-color: var(--ink); }
@@ -206,14 +213,14 @@ import { Icon, RandPipe, ToastService } from '../shared/ui';
     .related { padding-top: 96px; }
     .related h2 { margin-bottom: 28px; font-size: clamp(32px, 4vw, 48px); }
     .related h2 em { font-style: italic; font-weight: 400; color: var(--clay); }
-    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; }
     .missing { display: grid; justify-items: start; gap: 16px; padding: 64px 0; }
     @media (max-width: 960px) {
       .pdp { grid-template-columns: 1fr; gap: 32px; }
       .gallery { position: static; grid-template-columns: 1fr; }
       .thumbs { order: 2; grid-template-columns: repeat(auto-fill, 64px); }
       .credit { grid-column: 1; }
-      .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; }
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
     }
     @media (max-width: 600px) {
       .hint, .nav { display: none; }
@@ -244,6 +251,9 @@ export class ProductPage {
   protected readonly sizeError = signal(false);
 
   protected readonly colour = computed(() => this.product()!.colours[this.picked()] ?? this.product()!.colours[0]);
+  /** The photos of the chosen colour. */
+  protected readonly photos = computed(() => { const p = this.product(); return p ? photosFor(p, p.colours[this.picked()]) : []; });
+  protected readonly credit = computed(() => this.colour().credit ?? this.product()?.credit ?? null);
   protected readonly onSale = computed(() => (this.product()?.was ?? 0) > (this.product()?.price ?? 0));
   protected readonly wished = computed(() => this.cart.wishlist().includes(this.id()));
   protected readonly related = computed(() => {
@@ -255,6 +265,7 @@ export class ProductPage {
   });
 
   protected small = smallPhoto;
+  protected photosOf = photosFor;
 
   constructor() {
     const title = inject(Title);
@@ -263,22 +274,32 @@ export class ProductPage {
       if (p) title.setTitle(`${p.name} · Mzansi Threads`);
     });
     // Open on the colour that was clicked in the shop, and start fresh when moving to another product.
+    // Only a new product or link resets the page: a live price change must not undo someone's choices.
+    const ready = computed(() => this.product()?.id ?? '');
     effect(() => {
-      const p = this.product();
-      if (!p) return;
-      const i = p.colours.findIndex((c) => c.name === this.colourParam());
-      this.picked.set(Math.max(0, i));
-      this.size.set(p.sizes.length === 1 ? p.sizes[0] : null);
-      this.qty.set(1);
-      this.zoom.set(false);
-      this.view.set(0);
-      this.trackEl()?.nativeElement.scrollTo({ left: 0 });
+      if (!ready()) return;
+      const wanted = this.colourParam();
+      untracked(() => {
+        const p = this.product()!;
+        this.size.set(p.sizes.length === 1 ? p.sizes[0] : null);
+        this.sizeError.set(false);
+        this.qty.set(1);
+        this.pick(Math.max(0, p.colours.findIndex((c) => c.name === wanted)));
+      });
     });
+  }
+
+  /** Choose a colour: the gallery switches to that colour's photos. */
+  protected pick(i: number) {
+    this.picked.set(i);
+    this.view.set(0);
+    this.zoom.set(false);
+    this.trackEl()?.nativeElement.scrollTo({ left: 0 });
   }
 
   /** Show photo i (thumbnail click, arrows, keyboard). */
   protected show(i: number) {
-    const count = this.product()?.photos.length ?? 0;
+    const count = this.photos().length;
     if (!count) return;
     const next = (i + count) % count;
     this.zoom.set(false);
@@ -317,7 +338,7 @@ export class ProductPage {
       return;
     }
     this.cart.add(p, this.colour(), size, this.qty());
-    this.toast.show(`${p.name} added to your bag`);
+    this.toast.show(`${p.name} (${this.colour().name}) added to your bag`);
     this.cart.drawerOpen.set(true);
   }
 }

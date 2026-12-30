@@ -151,7 +151,7 @@ export class Orders {
               <div class="row"><span>Subtotal</span><span>{{ o.subtotal | rand }}</span></div>
               <div class="row"><span>Delivery</span><span>{{ o.shipping ? (o.shipping | rand) : 'Free' }}</span></div>
               <div class="row total"><span>Total</span><span>{{ o.total | rand }}</span></div>
-              <p class="muted small">Demo order: no payment was taken.</p>
+              <p class="muted small">No payment has been taken for this order.</p>
             </div>
             <div class="card box">
               <h2>Delivering to</h2>
@@ -181,7 +181,7 @@ export class Orders {
     .layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: start; margin-top: 28px; }
     .main, .side { display: grid; gap: 18px; }
     .track { padding: 26px; }
-    .steps { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; list-style: none; }
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; }
     .steps li { position: relative; display: grid; justify-items: center; gap: 10px; text-align: center; font-size: 14px; color: var(--muted); }
     .steps li::before { content: ''; position: absolute; top: 13px; left: -50%; width: 100%; height: 2px; background: var(--line); z-index: 0; }
     .steps li:first-child::before { display: none; }
@@ -202,7 +202,7 @@ export class Orders {
     .row { display: flex; justify-content: space-between; color: var(--ink-soft); }
     .row.total { padding-top: 10px; border-top: 1px solid var(--line); font-weight: 700; font-size: 19px; color: var(--ink); }
     .small { font-size: 13px; }
-    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
     @media (max-width: 600px) {
       .thanks { flex-direction: column; align-items: start; padding: 24px; }
       .steps li { font-size: 12px; }

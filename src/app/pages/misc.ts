@@ -28,9 +28,9 @@ import { ProductCard } from '../shared/product-card';
   `,
   styles: `
     .page-title { margin: 8px 0 32px; }
-    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 20px; }
     .empty { display: grid; justify-items: start; gap: 16px; max-width: 480px; }
-    @media (max-width: 960px) { .grid { grid-template-columns: repeat(2, 1fr); gap: 24px 14px; } }
+    @media (max-width: 960px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } }
   `,
 })
 export class Wishlist {
@@ -50,42 +50,27 @@ export class Wishlist {
       <h1 class="page-title">Good to know</h1>
 
       <article id="about">
-        <h2>About this project</h2>
-        <p>Mzansi Threads is a portfolio project by <strong>Sifiso Siyabonga</strong>, a Computer Systems Engineering student in Pretoria.
-          It is a complete online shop built with <strong>Angular</strong> (standalone components and signals) and <strong>Firebase</strong>
-          (Authentication, Cloud Firestore with security rules, and Hosting).</p>
+        <h2>About us</h2>
+        <p>Mzansi Threads is a South African clothing shop started by <strong>Sifiso Siyabonga</strong> in Pretoria.
+          We sell clothes, shoes and bags for women and men, and nothing in the shop costs more than R5.</p>
         <ul>
-          <li>Products load live from Firestore. When the admin changes one, every open page updates instantly.</li>
-          <li>The bag and wishlist are saved on your device. Accounts, orders and order tracking are saved in Firestore.</li>
-          <li>Every piece has real photos from several angles (front, back, side), with a swipeable, zoomable gallery.</li>
-          <li>Security rules make sure customers only ever see their own orders, nobody can change prices except the admin,
-            and no item can cost more than R5.</li>
-          <li>It installs as an app on phones and computers.</li>
-        </ul>
-        <p class="note">Checkout is a demo: no payment is taken and nothing is shipped.</p>
-      </article>
-
-      <article id="photos">
-        <h2>Photo credits</h2>
-        <p>All product photos are real photographs from <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>,
-          free to use under the Pexels licence. Thank you to the photographers:</p>
-        <ul>
-          @for (c of credits(); track c.by) {
-            <li><a [href]="c.url" target="_blank" rel="noopener">{{ c.by }}</a>: {{ c.items }}</li>
-          }
+          <li>Choose a colour and the photos change to that colour, so you know exactly what it looks like.</li>
+          <li>Your bag and wishlist stay on your device, even if you close the page.</li>
+          <li>Only you can see your orders, and you can follow each one from packed to delivered.</li>
+          <li>You can add the shop to your phone or computer and open it like an app.</li>
         </ul>
       </article>
 
       <article id="delivery">
         <h2>Delivery</h2>
         <p>Delivery anywhere in South Africa costs R1.00, and it's free when you spend R10 or more.
-          Orders are packed within 1 working day and usually arrive in 2 to 4 working days in main centres.</p>
+          Follow your order under <a routerLink="/orders">My orders</a>.</p>
       </article>
 
-      <article id="returns">
-        <h2>Returns</h2>
-        <p>Changed your mind? You have 30 days to return anything unworn with its tags. You can cancel an order yourself
-          from <a routerLink="/orders">My orders</a> until it has been packed.</p>
+      <article id="changes">
+        <h2>Cancelling an order</h2>
+        <p>Changed your mind? Open <a routerLink="/orders">My orders</a>, choose the order and cancel it yourself.
+          You can do this until it has been packed.</p>
       </article>
 
       <article id="sizes">
@@ -99,14 +84,27 @@ export class Wishlist {
               <tr><td>M</td><td>91–97</td><td>73–79</td><td>97–103</td></tr>
               <tr><td>L</td><td>98–105</td><td>80–88</td><td>104–111</td></tr>
               <tr><td>XL</td><td>106–114</td><td>89–98</td><td>112–120</td></tr>
+              <tr><td>XXL</td><td>115–124</td><td>99–109</td><td>121–130</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="muted">Shoes use South African (UK) sizes 4 to 10. If you're between sizes, size up.</p>
+        <p class="muted">Shoes use South African (UK) sizes 3 to 12. If you're between sizes, size up.</p>
+      </article>
+
+      <article id="photos">
+        <h2>Photo credits</h2>
+        <p>Our product photos were taken by these photographers and shared on
+          <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a>. Thank you.</p>
+        <p class="credits">
+          @for (c of credits(); track c.by; let last = $last) {
+            <a [href]="c.url" target="_blank" rel="noopener">{{ c.by }}</a>{{ last ? '.' : ', ' }}
+          }
+        </p>
       </article>
     </section>
   `,
   styles: `
+    .credits { margin-top: 14px; }
     .narrow { max-width: 760px; }
     .page-title { margin: 8px 0 24px; }
     article { padding: 32px 0; border-bottom: 1px solid var(--line); scroll-margin-top: calc(var(--header-h) + 16px); }
@@ -125,16 +123,13 @@ export class Wishlist {
 })
 export class Help {
   private readonly shop = inject(ProductsService);
-  /** One line per photographer, with the pieces they shot. */
+  /** Every photographer once, linked to one of their photos. */
   protected readonly credits = computed(() => {
-    const map = new Map<string, { by: string; url: string; items: string[] }>();
+    const map = new Map<string, { by: string; url: string }>();
     for (const p of this.shop.products()) {
-      if (!p.credit) continue;
-      const c = map.get(p.credit.by) ?? { by: p.credit.by, url: p.credit.url, items: [] };
-      c.items.push(p.name);
-      map.set(p.credit.by, c);
+      for (const c of [p.credit, ...p.colours.map((x) => x.credit)]) if (c && !map.has(c.by)) map.set(c.by, c);
     }
-    return [...map.values()].map((c) => ({ ...c, items: c.items.join(', ') }));
+    return [...map.values()].sort((a, b) => a.by.localeCompare(b.by));
   });
 }
 
