@@ -39,10 +39,22 @@
         <app-icon name="heart" />
         @if (cart.wishlist().length) { <span class="count soft">{{ cart.wishlist().length }}</span> }
       </a>
-      <a [routerLink]="auth.user() ? '/orders' : '/account'" class="icon-btn hide-sm"
-         [attr.aria-label]="auth.user() ? 'My orders' : 'Sign in'">
-        <app-icon name="user" />
-      </a>
+      @if (auth.user()) {
+        <div class="account">
+          <button #hello class="hello" type="button" aria-controls="account-menu" [attr.aria-expanded]="accountOpen()" (click)="accountOpen.set(!accountOpen())">
+            <span>{{ greeting() }}</span>
+          </button>
+          @if (accountOpen()) {
+            <div class="account-menu" id="account-menu">
+              <a routerLink="/orders">My orders</a>
+              @if (auth.isAdmin()) { <a routerLink="/admin">Admin dashboard</a> }
+              <button type="button" class="link-btn" (click)="logout()">Sign out</button>
+            </div>
+          }
+        </div>
+      } @else if (auth.ready()) {
+        <a routerLink="/account" class="hello">Sign in</a>
+      }
       <button class="icon-btn bag-btn" type="button" (click)="cart.drawerOpen.set(true)"
               [attr.aria-label]="'Bag, ' + cart.count() + ' items'">
         <app-icon name="bag" />
@@ -81,6 +93,7 @@
     <div class="mm-foot">
       <a routerLink="/wishlist">Wishlist ({{ cart.wishlist().length }})</a>
       @if (auth.user()) {
+        <strong>{{ greeting() }}</strong>
         <a routerLink="/orders">My orders</a>
         @if (auth.isAdmin()) { <a routerLink="/admin">Admin dashboard</a> }
         <button type="button" class="link-btn" (click)="logout()">Sign out</button>

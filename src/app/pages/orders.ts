@@ -106,6 +106,9 @@ export class Orders {
               <span class="eyebrow">Thank you!</span>
               <h1 class="page-title">Your order is in.</h1>
               <p class="muted">We've saved order <strong>#{{ o.id.slice(0, 6).toUpperCase() }}</strong>. You can follow it here; this page updates by itself.</p>
+              @if (email(); as state) {
+                <p class="muted mail" role="status">{{ mailText[state] }}</p>
+              }
             </div>
           </div>
         } @else {
@@ -222,6 +225,15 @@ export class OrderDetail {
   protected readonly steps = STATUS_STEPS;
   protected readonly label = STATUS_LABEL;
   protected placed = () => this.placedParam() === '1';
+  protected email = () => {
+    const email = this.service.email();
+    return email?.orderId === this.id() ? email.state : null;
+  };
+  protected readonly mailText = {
+    sending: 'Sending the details to your email…',
+    sent: 'We’ve emailed you the details. If you can’t see the email, look in your spam folder.',
+    failed: 'We couldn’t send the email, but your order is safe and you can always find it here.',
+  };
   protected stepIndex = (o: Order) => STATUS_STEPS.indexOf(o.status);
 
   private stop: (() => void) | null = null;

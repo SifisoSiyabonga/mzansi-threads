@@ -37,7 +37,8 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 - Real photos (Pexels, credited), many from the front, back and side, in a swipeable, zoomable gallery
 - Colour filter: choose "Blue" and every card opens on its blue version
 - A slide-in bag with a free-delivery progress bar. The bag and wishlist survive a refresh
-- Accounts: sign up, sign in and password reset
+- Accounts: sign up, sign in and password reset, with a "Hi, name" menu at the top when you're signed in
+- An email with the order details after checkout (set up in [`email/`](email/README.md))
 - Checkout with a South African address form (no payment is taken yet)
 - Order history and a live order tracker that updates by itself when the shop moves the order along
 - Customers can cancel an order until it is packed
@@ -59,6 +60,7 @@ A full e-commerce web app built as a portfolio project with **Angular** and **Fi
 | Login | Firebase Authentication (email + password) |
 | Database | Cloud Firestore with live listeners |
 | Security | Firestore security rules (`firestore.rules`) |
+| Order emails | Google Apps Script |
 | Hosting | Firebase Hosting (free Spark plan) |
 
 ## 🔒 Security rules in short

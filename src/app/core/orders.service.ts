@@ -1,4 +1,4 @@
-import { Injectable, inject } from '@angular/core';
+import { Injectable, inject, signal } from '@angular/core';
 import {
   Unsubscribe,
   addDoc,
@@ -14,6 +14,7 @@ import {
 } from 'firebase/firestore';
 import { AuthService } from './auth.service';
 import { CartService } from './cart.service';
+import { ORDER_EMAIL_URL } from './email.config';
 import { db } from './firebase';
 import { Address, Order, OrderStatus } from './models';
 
@@ -25,6 +26,9 @@ function toOrder(id: string, data: Record<string, any>): Order {
 export class OrdersService {
   private readonly auth = inject(AuthService);
   private readonly cart = inject(CartService);
+
+  /** How the email for the order that was just placed is going. */
+  readonly email = signal<{ orderId: string; state: 'sending' | 'sent' | 'failed' } | null>(null);
 
   /** Saves the bag as an order. This is a demo checkout: no money changes hands. */
   async place(address: Address): Promise<string> {
@@ -45,7 +49,23 @@ export class OrdersService {
       createdAt: serverTimestamp(),
     });
     this.cart.clear();
+    void this.sendEmail(ref.id); // The customer doesn't wait for this, and the order is safe if it fails.
     return ref.id;
+  }
+
+  /** Asks the email script (email/order-email.gs) to email this order to the customer. */
+  private async sendEmail(orderId: string): Promise<void> {
+    if (!ORDER_EMAIL_URL) return;
+    this.email.set({ orderId, state: 'sending' });
+    let sent = false;
+    try {
+      // A fresh token, because the one from signing up was made before the name was saved.
+      const token = await this.auth.user()?.getIdToken(true);
+      // Sent as plain text, because Google's scripts can't answer the extra check browsers do for JSON.
+      const response = await fetch(ORDER_EMAIL_URL, { method: 'POST', body: JSON.stringify({ orderId, token }), signal: AbortSignal.timeout(40_000) });
+      sent = (await response.json()).ok === true;
+    } catch { /* No connection, or the script is off. */ }
+    this.email.set({ orderId, state: sent ? 'sent' : 'failed' });
   }
 
   async get(id: string): Promise<Order | null> {
